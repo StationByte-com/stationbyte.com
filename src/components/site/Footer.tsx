@@ -61,6 +61,7 @@ export default async function Footer({ locale }: { locale: Locale }) {
             © {year} {site.legalName}
           </span>
           <div className="flex flex-wrap gap-6">
+            <Link href="/terms" className="transition-colors hover:text-paper">{t("nav.terms")}</Link>
             <Link href="/privacy" className="transition-colors hover:text-paper">{t("nav.privacy")}</Link>
             <span aria-hidden="true" className="eyebrow text-[11px] text-fog/80">{t("footer.tagline")}</span>
           </div>

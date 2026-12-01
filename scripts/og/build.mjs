@@ -103,7 +103,9 @@ const pages = [
   { file: "product-design", eyebrow: "PRODUCT DESIGN", title: ["Designed by the", "people who build it."], image: "images/services/design.webp" },
   { file: "process", eyebrow: "HOW WE WORK", title: ["From idea", "to running."], image: "images/process-stacks.webp", position: "right" },
   { file: "studio", eyebrow: "STUDIO", title: ["Small studio.", "Senior hands."], image: "images/studio-stack.webp" },
+  { file: "websites", eyebrow: "WEBSITES FOR LOCAL BUSINESSES", title: ["Your website.", "No setup fee."], image: "images/websites/examples/reformas-b-en-mac.webp", fit: "contain-top" },
   { file: "contact", eyebrow: "START A PROJECT", title: ["Tell us what", "you're building."], image: "images/contact-slot.webp" },
+  { file: "terms", eyebrow: "TERMS", title: ["The terms,", "in plain words."], image: null },
   { file: "privacy", eyebrow: "PRIVACY", title: ["Your data,", "kept small."], image: null },
 ];
 
@@ -134,7 +136,7 @@ async function panel(p) {
   } else if (p.image) {
     img = await sharp(path.join(root, "public", p.image)).resize(PANEL.w, PANEL.h, { fit: "cover", position: p.position ?? "centre" }).png().toBuffer();
   } else {
-    // Privacy: no picture, just the mark large on graphite.
+    // Privacy and terms: no picture, just the mark large on graphite.
     const svg = `<svg width="${PANEL.w}" height="${PANEL.h}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#161618"/>${mark(110, 125, 82)}</svg>`;
     img = await sharp(Buffer.from(svg)).png().toBuffer();
   }
@@ -154,7 +156,9 @@ function localizedPages(m) {
     "product-design": service("product-design"),
     process: { eyebrow: m.pages.process.eyebrow, title: m.pages.process.heading },
     studio: { eyebrow: m.pages.studio.eyebrow, title: m.pages.studio.heading },
+    websites: { eyebrow: m.pages.websites.eyebrow, title: m.pages.websites.heading },
     contact: { eyebrow: m.pages.contact.eyebrow, title: m.pages.contact.heading },
+    terms: { eyebrow: m.pages.terms.current, title: m.pages.terms.heading },
     privacy: { eyebrow: m.pages.privacy.current, title: m.pages.privacy.heading },
   };
   // The homepage card: English has a hand-made one (public/opengraph-image.jpg); other languages get this.

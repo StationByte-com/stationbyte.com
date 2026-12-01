@@ -17,6 +17,8 @@ export default function Header({ suggestions }: { suggestions: Record<Locale, Su
   const button = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
   const current = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  // The websites landing page has one action (WhatsApp): the studio's navigation and project button step aside.
+  const landing = pathname === "/websites";
 
   useEffect(() => {
     let lastY = window.scrollY;
@@ -79,8 +81,8 @@ export default function Header({ suggestions }: { suggestions: Record<Locale, Su
           <Logo assemble shuffle className="h-[26px] w-auto" />
         </Link>
 
-        <nav aria-label={t("header.main")} className="hidden items-center gap-7 text-[15px] md:flex lg:gap-9">
-          {nav.map((item) => (
+        <nav aria-label={t("header.main")} className="hidden items-center gap-7 text-[15px] lg:flex xl:gap-9">
+          {!landing && nav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
@@ -98,12 +100,14 @@ export default function Header({ suggestions }: { suggestions: Record<Locale, Su
             </Link>
           ))}
           <LanguageMenu />
-          <Link
-            href="/contact"
-            className="rounded-full bg-ink px-5 py-3 font-medium text-paper transition-[background-color,transform] duration-300 ease-station hover:-translate-y-px hover:bg-signal"
-          >
-            {t("common.startProject")}
-          </Link>
+          {!landing && (
+            <Link
+              href="/contact"
+              className="rounded-full bg-ink px-5 py-3 font-medium text-paper transition-[background-color,transform] duration-300 ease-station hover:-translate-y-px hover:bg-signal"
+            >
+              {t("common.startProject")}
+            </Link>
+          )}
         </nav>
 
         <button
@@ -112,7 +116,7 @@ export default function Header({ suggestions }: { suggestions: Record<Locale, Su
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen((o) => !o)}
-          className={`relative z-10 grid size-11 place-items-center rounded-full border md:hidden ${
+          className={`relative z-10 grid size-11 place-items-center rounded-full border lg:hidden ${
             open ? "border-edge bg-graphite" : "border-line bg-white"
           }`}
         >
@@ -145,10 +149,10 @@ export default function Header({ suggestions }: { suggestions: Record<Locale, Su
 
       {!open && <LanguageSuggest suggestions={suggestions} placement="header" />}
 
-      <div id="mobile-menu" hidden={!open} className="fixed inset-0 top-[72px] bg-ink text-paper md:hidden">
+      <div id="mobile-menu" hidden={!open} className="fixed inset-0 top-[72px] bg-ink text-paper lg:hidden">
         <nav aria-label={t("header.mobile")} className="shell flex h-full flex-col justify-between gap-8 overflow-y-auto pb-10 pt-8">
           <ul className="flex flex-col">
-            {nav.map((item) => (
+            {!landing && nav.map((item) => (
               <li key={item.href} className="border-b border-edge">
                 <Link
                   href={item.href}
@@ -164,9 +168,11 @@ export default function Header({ suggestions }: { suggestions: Record<Locale, Su
           </ul>
           <div className="flex flex-col gap-6">
             {open && <LanguageChips onPick={close} />}
-            <Link href="/contact" onClick={close} className="rounded-full bg-paper px-6 py-4 text-center font-medium text-ink">
-              {t("common.startProject")}
-            </Link>
+            {!landing && (
+              <Link href="/contact" onClick={close} className="rounded-full bg-paper px-6 py-4 text-center font-medium text-ink">
+                {t("common.startProject")}
+              </Link>
+            )}
           </div>
         </nav>
       </div>

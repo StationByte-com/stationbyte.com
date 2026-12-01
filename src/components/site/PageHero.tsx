@@ -17,12 +17,14 @@ type PageHeroProps = {
   children?: React.ReactNode;
   /** Optional illustration beside the text from lg up, below it on smaller screens. */
   visual?: React.ReactNode;
+  /** Landing pages: the breadcrumb stays for screen readers and search, but takes no space on screen. */
+  compact?: boolean;
 };
 
 const delay = (ms: number) => ({ style: { "--reveal-delay": `${ms}ms` } as React.CSSProperties });
 
 /** Shared top of every inner page: breadcrumbs (with BreadcrumbList data), label, two-line masked headline, lede. */
-export default function PageHero({ trail = [], current, eyebrow, title, lede, children, visual }: PageHeroProps) {
+export default function PageHero({ trail = [], current, eyebrow, title, lede, children, visual, compact }: PageHeroProps) {
   const t = useTranslations("common");
   const locale = useLocale() as Locale;
   const crumbs = [{ href: "/", label: t("home") }, ...trail];
@@ -47,7 +49,7 @@ export default function PageHero({ trail = [], current, eyebrow, title, lede, ch
         }`}
       >
       <div className="flex min-w-0 flex-col gap-7">
-        <nav aria-label={t("breadcrumb")} data-reveal>
+        <nav aria-label={t("breadcrumb")} data-reveal className={compact ? "sr-only" : undefined}>
           <ol className="eyebrow flex flex-wrap items-center gap-2 text-steel">
             {crumbs.map((c) => (
               <li key={c.href} className="flex items-center gap-2">

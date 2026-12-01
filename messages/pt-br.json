@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "StationByte · Software house de IA, SaaS, web e mobile",
-    "description": "A StationByte é uma software house. Projetamos, desenvolvemos e operamos recursos de IA, plataformas SaaS e apps web e mobile, do protótipo à produção.",
-    "ogAlt": "StationByte: oito peças de vidro em grade, com a do centro brilhando em azul"
+    "description": "A StationByte é uma software house que projeta, desenvolve e mantém no ar recursos de IA, plataformas SaaS e apps web e mobile, do protótipo à produção.",
+    "ogAlt": "StationByte: software que sai do papel. Produtos de IA, plataformas SaaS, apps web e mobile."
   },
   "common": {
     "startProject": "Começar um projeto",
@@ -15,7 +15,7 @@
     "copyAddress": "Copiar endereço",
     "copied": "Copiado ✓",
     "emailCopied": "E-mail copiado",
-    "toolsLabel": "Ferramentas com que trabalhamos",
+    "toolsLabel": "Ferramentas que usamos",
     "playStrip": "Retomar a faixa de ferramentas",
     "pauseStrip": "Pausar a faixa de ferramentas",
     "nextStepEyebrow": "Próximo passo",
@@ -23,7 +23,7 @@
       "Conte o que",
       "você está criando."
     ],
-    "nextStepBody": "Algumas linhas bastam para começar. Respondemos em até 48 horas, com perguntas ou um horário para conversar.",
+    "nextStepBody": "Poucas linhas já bastam para começar. Respondemos em até 48 horas, com perguntas ou um horário para conversar.",
     "readCaseStudy": "Ler o case",
     "visitSkedez": "Acessar skedez.com",
     "aboutStudio": "Sobre o estúdio",
@@ -40,7 +40,8 @@
     "process": "Processo",
     "studio": "Estúdio",
     "contact": "Contato",
-    "privacy": "Privacidade"
+    "privacy": "Privacidade",
+    "terms": "Termos"
   },
   "header": {
     "homeLabel": "Página inicial da StationByte",
@@ -78,10 +79,10 @@
         "Produtos de IA",
         "Sistemas SaaS",
         "Apps mobile",
-        "Backoffice",
+        "Sistemas internos",
         "Dashboards"
       ],
-      "lede": "A StationByte é uma software house. Projetamos, desenvolvemos e operamos recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, do primeiro protótipo à produção.",
+      "lede": "A StationByte é uma software house. Projetamos, desenvolvemos e mantemos no ar recursos de IA, plataformas SaaS e apps web e mobile para founders e empresas em crescimento, do primeiro protótipo à produção.",
       "figure": "Fig. 01 · Oito peças, uma vaga aberta",
       "filmAlt": "Oito peças de vidro e grafite em grade sobre um piso espelhado, com a peça central brilhando em azul e um espaço vazio"
     },
@@ -91,7 +92,7 @@
         "Produtos que criamos",
         "e operamos."
       ],
-      "lede": "Manter um produto nosso em produção molda o jeito como construímos para clientes.",
+      "lede": "Ter um produto próprio no ar muda o jeito como construímos para os nossos clientes.",
       "cardLabel": "Ler o case do SkedEz",
       "desktopAlt": "Página inicial do SkedEz: seus clientes agendam 24/7. Você só precisa aparecer.",
       "mobileAlt": "SkedEz no celular: seus clientes agendam 24/7. Você só precisa aparecer.",
@@ -109,12 +110,12 @@
         },
         {
           "k": "Idiomas",
-          "v": "Clientes agendam em 6"
+          "v": "Agendamento em 6"
         }
       ],
       "clientEyebrow": "Projetos para clientes",
       "clientTitle": "Projetos como o seu, numa conversa.",
-      "clientBody": "Os projetos anteriores do Pablo estão na página do Estúdio. Conte o que você está criando e apresentamos os que mais se parecem com o seu.",
+      "clientBody": "Os projetos anteriores do Pablo estão na página do Estúdio. Conte o que você está criando e a gente mostra os que mais se parecem com o seu.",
       "clientCta": "Perguntar sobre projetos parecidos"
     },
     "puzzle": {
@@ -124,16 +125,16 @@
       ],
       "start": "Toque numa peça ao lado do espaço vazio",
       "solved": "Tudo no lugar",
-      "moves": "{count, plural, one {# jogada} other {# jogadas}}",
+      "moves": "{count, plural, one {# movimento} other {# movimentos}}",
       "group": "Quebra-cabeça de peças deslizantes",
       "tile": "{core, select, yes {Peça azul} other {Peça}}, linha {row}, coluna {col}{movable, select, yes {, pode deslizar} other {}}",
-      "footer": "A seguir no quadro"
+      "footer": "Próximo no quadro"
     },
     "services": {
       "eyebrow": "Serviços",
       "title": [
         "Quatro coisas,",
-        "bem-feitas."
+        "feitas direito."
       ],
       "all": "Todos os serviços",
       "detail": "{title} em detalhes"
@@ -141,7 +142,7 @@
     "process": {
       "eyebrow": "Processo",
       "title": "Da ideia ao produto no ar.",
-      "lede": "Você recebe um link funcionando logo no início, não um relatório de status. Cada etapa termina com algo que você pode usar."
+      "lede": "Você recebe um link funcionando logo no começo, não um relatório de status. Cada etapa termina com algo que você já pode usar."
     },
     "studio": {
       "eyebrow": "Estúdio",
@@ -158,19 +159,19 @@
         "Conte o que",
         "você está criando."
       ],
-      "body": "Respondemos em até 48 horas, no seu idioma. Conte o que você está criando, em que pé está hoje e para quando precisa, ou <link>use o formulário de projeto</link>."
+      "body": "Respondemos em até 48 horas, no seu idioma. Conte o que você está criando, em que pé está e para quando precisa, ou <link>use o formulário de projeto</link>."
     }
   },
   "studio": {
     "principles": [
       "Você trabalha com engenheiros, não com gerentes de conta.",
       "Entregas pequenas e fáceis de revisar, toda semana.",
-      "Continuamos com você depois do lançamento."
+      "A gente continua junto depois do lançamento."
     ],
     "principleNotes": [
-      "Ninguém entre você e o trabalho. As perguntas vão direto para quem sabe responder.",
-      "As mudanças saem em partes pequenas que você consegue revisar, então nada grande chega de surpresa.",
-      "O lançamento é o começo da vida do produto, então já planejamos o que vem depois."
+      "Ninguém no meio do caminho. Cada pergunta vai direto para quem sabe responder.",
+      "As mudanças saem em partes pequenas e fáceis de revisar, para nada grande chegar de surpresa.",
+      "O lançamento é o começo da vida do produto, por isso já planejamos o que vem depois."
     ]
   },
   "process": {
@@ -213,7 +214,7 @@
         "body": "Lançamento, monitoramento e evolução. Continuamos com você depois do go-live.",
         "happens": "Lançamento com monitoramento e alertas já configurados e, depois, correções e a próxima rodada de melhorias com base em como as pessoas realmente usam o produto.",
         "get": [
-          "Um checklist de lançamento, executado com você",
+          "Checklist de lançamento, feito junto com você",
           "Monitoramento, alertas e backups",
           "Documentação e vídeos explicativos para o seu time"
         ],
@@ -223,7 +224,7 @@
     "rhythm": [
       {
         "when": "Início da semana",
-        "what": "Alinhamos as metas da semana e o que estiver impedindo o avanço."
+        "what": "Alinhamos as metas da semana e o que estiver travando o avanço."
       },
       {
         "when": "Durante a semana",
@@ -248,7 +249,7 @@
       {
         "name": "Sustentação e evolução",
         "fit": "Seu produto está no ar e precisa de melhorias constantes, novas funcionalidades ou trabalho com IA.",
-        "shape": "Um contrato mensal com capacidade reservada, revisado em conjunto todo mês."
+        "shape": "Um contrato mensal com capacidade definida, revisado junto com você todo mês."
       }
     ],
     "agreements": [
@@ -269,7 +270,7 @@
   "founder": {
     "role": "Fundador · Engenheiro de IA e full-stack",
     "jobTitle": "Fundador, engenheiro de IA e full-stack",
-    "bio": "Pablo é engenheiro sênior de IA e full-stack, tech lead e CTO mão na massa. Fundou a StationByte para construir produtos do jeito que constrói os próprios: gente sênior no trabalho, entregas semanais e acompanhamento depois do lançamento.",
+    "bio": "Pablo é engenheiro sênior de IA e full-stack, tech lead e CTO mão na massa. Fundou a StationByte para construir produtos do jeito que constrói os próprios: gente sênior colocando a mão no código, entregas semanais e acompanhamento depois do lançamento.",
     "stats": [
       "projetos e plataformas em produção",
       "usuários no total",
@@ -546,7 +547,7 @@
         },
         {
           "title": "Protótipos navegáveis",
-          "body": "Algo que você pode clicar e colocar na frente de usuários antes de escrever código."
+          "body": "Algo para você clicar e mostrar a usuários antes de qualquer linha de código."
         },
         {
           "title": "Design de interface",
@@ -628,7 +629,7 @@
         "body": "Compartilhada como link na bio, no perfil do Google ou no site. O cliente escolhe um serviço e qualquer horário livre."
       },
       {
-        "title": "Lembretes que se enviam sozinhos",
+        "title": "Lembretes que saem sozinhos",
         "body": "E-mail 24 horas e 1 hora antes de cada agendamento em todos os planos, e WhatsApp nos planos pagos."
       },
       {
@@ -1201,7 +1202,7 @@
           "body": "Por escrito: escopo, prazo e preço. Normalmente, começando por um sprint de descoberta."
         }
       ],
-      "notReady": "Ainda não é hora de conversar? Veja <process>como trabalhamos</process> ou <product>um produto que criamos</product>."
+      "notReady": "Ainda não quer conversar? Veja <process>como trabalhamos</process> ou <product>um produto que criamos</product>."
     },
     "privacy": {
       "title": "Política de privacidade",
@@ -1267,12 +1268,383 @@
         }
       }
     },
+    "terms": {
+      "title": "Termos de Uso e informações legais",
+      "description": "Os termos dos sites da StationByte: planos, fidelidade de 12 meses, cobrança, cancelamento e quem somos. StationByte LLC, Delaware, operada de Barcelona.",
+      "ogAlt": "A marca de peças da StationByte ao lado das palavras Os termos, em palavras simples",
+      "current": "Termos",
+      "eyebrow": "Termos de Uso · Atualizado em {date}",
+      "heading": [
+        "Os termos,",
+        "em português claro."
+      ],
+      "lede": "O que você recebe, o que você paga e o que acontece se um de nós parar. Esta página também é o nosso aviso legal.",
+      "onThisPage": "Nesta página",
+      "translationNote": "Esta tradução é oferecida por conveniência; se houver diferença em relação à versão em inglês, prevalece a versão em inglês.",
+      "sections": {
+        "provider": {
+          "title": "Quem somos",
+          "p1": "Este serviço é prestado pela StationByte LLC (“StationByte” ou “nós”), uma sociedade de responsabilidade limitada constituída em Delaware, EUA. Ela é operada de Barcelona, na Espanha, por Pablo Italo.",
+          "p2": "Contato: <mail>contact@stationbyte.com</mail>. Respondemos em até 48 horas. Esta página também é o nosso aviso legal."
+        },
+        "service": {
+          "title": "O serviço",
+          "p1": "Criamos, hospedamos e mantemos o site do seu negócio. Você escolhe um plano: Essential (seu site em um endereço do stationbyte.com), Professional (domínio próprio, registrado em seu nome, com renovação incluída) ou o pacote Complete (Professional, mais um pagamento único por logo e identidade visual, configuração do Perfil da Empresa no Google e 3 páginas extras).",
+          "p2": "<link>A página de sites</link> mostra os planos, os preços e o que cada um inclui. Vale o plano que você confirmar conosco pelo WhatsApp ou por e-mail. Nossa meta é colocar o seu site no ar em até 48 horas úteis depois de recebermos o seu logo e as suas fotos. É uma meta, não uma garantia."
+        },
+        "term": {
+          "title": "Fidelidade e cancelamento",
+          "p1": "Cada plano tem fidelidade mínima de 12 meses. O prazo começa com a sua primeira mensalidade. Depois dele, o plano segue mês a mês e você pode cancelar quando quiser.",
+          "p2": "Se você cancelar durante a fidelidade de 12 meses, os meses que faltam para completá-la continuam devidos. Você pode pagá-los de uma vez ou seguir pagando mês a mês até o fim do prazo. Não há nenhuma outra taxa de cancelamento.",
+          "p3": "Não há taxa de adesão para o site em si.",
+          "p4": "Para cancelar, escreva para <mail>contact@stationbyte.com</mail> ou chame no WhatsApp. O cancelamento vale a partir do fim do mês em que você o pedir."
+        },
+        "billing": {
+          "title": "Preços e pagamento",
+          "p1": "A mensalidade é paga no cartão ou por débito automático, uma vez por mês. A primeira mensalidade só vence depois que o seu site estiver no ar e você o tiver aprovado. Se você não aprovar o site, não deve nenhuma mensalidade.",
+          "p2": "Os preços aparecem em dólares americanos, euros, libras ou reais. Emitimos a fatura pela StationByte LLC (EUA). Empresas da UE e do Reino Unido apuram o IVA por conta própria, pelo mecanismo de autoliquidação (reverse charge). Nos EUA, pode incidir sales tax conforme o seu estado. No Brasil, o seu banco ou cartão pode cobrar IOF em pagamentos internacionais. O seu contador pode confirmar o que vale para você.",
+          "p3": "Oferecemos este serviço a empresas e profissionais autônomos, não a consumidores."
+        },
+        "extras": {
+          "title": "Extras",
+          "p1": "Extras são o que você escolhe além do plano: páginas extras, um segundo idioma, a configuração do perfil do Google ou uma identidade visual. Cada extra é um pagamento único e nunca muda a sua mensalidade.",
+          "p2": "O extra é pago antes de começarmos esse trabalho. Depois que o trabalho começa, o pagamento não é reembolsado."
+        },
+        "content": {
+          "title": "O seu conteúdo",
+          "p1": "Você nos envia o seu logo, as suas fotos, os seus textos, os seus serviços e as regiões que atende. Você é responsável pelo que envia.",
+          "p2": "Você confirma que o material é seu ou que você tem o direito de usá-lo, incluindo logos e fotos, e que ele é lícito e não viola direitos de ninguém. Se alguém fizer uma reclamação sobre um conteúdo fornecido por você, a responsabilidade é sua."
+        },
+        "changes": {
+          "title": "Alterações no seu site",
+          "p1": "O seu plano inclui uma alteração pequena por mês: atualizar um texto, um preço, o seu horário de funcionamento ou algumas fotos. Alterações maiores, como uma página nova, são extras."
+        },
+        "stop": {
+          "title": "Se os pagamentos pararem",
+          "p1": "Se você parar de pagar, o seu site sai do ar.",
+          "p2": "Com o Professional ou o pacote Complete, o domínio está registrado em seu nome e continua sendo seu. Enviamos os seus textos e fotos para você usar onde quiser.",
+          "p3": "Um endereço Essential (seunegocio.stationbyte.com) é nosso e deixa de funcionar quando o site sai do ar.",
+          "p4": "Parar de pagar não é o mesmo que cancelar. Durante a fidelidade, os meses que faltam continuam devidos, como descrito acima."
+        },
+        "ip": {
+          "title": "Propriedade intelectual",
+          "p1": "Você mantém todos os direitos sobre o seu conteúdo, o seu logo e o nome do seu negócio. Se criarmos o seu logo ou a sua identidade visual como extra, os arquivos finais são seus depois que o extra for pago.",
+          "p2": "Nós mantemos os direitos sobre o código, os modelos, os designs e as ferramentas do site, que também usamos com outros clientes. Enquanto o seu plano estiver ativo, você pode usar o site no seu negócio. Essa permissão termina quando o plano termina."
+        },
+        "liability": {
+          "title": "Garantia e responsabilidade",
+          "p1": "Criamos e operamos o serviço com cuidado, mas o prestamos “no estado em que se encontra”. Não prometemos que o site ficará sem erros nem sempre disponível, nem que ele trará um número certo de clientes, posições em buscas ou vendas. Quem decide verificar o seu perfil do Google é o Google.",
+          "p2": "Na medida em que a lei permitir, a nossa responsabilidade total por qualquer reclamação se limita ao valor que você nos pagou nos 12 meses anteriores à reclamação. Não respondemos por prejuízos indiretos, como lucros cessantes, perda de negócios ou perda de dados.",
+          "p3": "Nada nestes termos limita uma responsabilidade que a lei não permite limitar."
+        },
+        "law": {
+          "title": "Lei aplicável",
+          "p1": "Estes termos são regidos pelas leis do Estado de Delaware, EUA, sem prejuízo de quaisquer direitos de consumidor que sejam obrigatórios.",
+          "p2": "Se algo der errado, escreva primeiro para <mail>contact@stationbyte.com</mail>. Preferimos resolver com você diretamente."
+        },
+        "updates": {
+          "title": "Alterações nestes termos",
+          "p1": "Podemos atualizar estes termos. A data no topo mostra a versão mais recente. Se uma alteração afetar um plano que você já tem, avisamos por e-mail antes de ela valer."
+        }
+      }
+    },
     "notFound": {
       "title": "Página não encontrada",
       "eyebrow": "Erro 404",
       "heading": "Esta vaga está vazia.",
       "body": "A página que você procurou não está aqui. Ela pode ter mudado de lugar quando reconstruímos o site.",
       "back": "Voltar para a página inicial"
+    },
+    "websites": {
+      "title": "Criação de sites para pequenos negócios",
+      "description": "Site profissional para autônomos e pequenos negócios, sem taxa de adesão. Seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79 por mês.",
+      "ogAlt": "Site de uma empresa de reformas em um notebook e em um celular",
+      "current": "Sites",
+      "eyebrow": "Sites para pequenos negócios",
+      "heading": [
+        "Seu site no ar.",
+        "Sem taxa de adesão."
+      ],
+      "lede": "A gente monta o site com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. Você só paga a mensalidade, com hospedagem, manutenção e uma alteração por mês já incluídas.",
+      "ctaPrimary": "Sim, quero meu site",
+      "ctaNote": "Abre o WhatsApp. Sem compromisso: a primeira mensalidade só vence depois que você aprovar o seu site.",
+      "ctaPrices": "Ver preços",
+      "chips": [
+        "Sem taxa de adesão",
+        "No ar em 48 h",
+        "A partir de {price}/mês"
+      ],
+      "waOpens": "(abre o WhatsApp)",
+      "tradesLabel": "Feito para",
+      "trades": [
+        "REFORMAS",
+        "ENCANADORES",
+        "ELETRICISTAS",
+        "PINTORES",
+        "E MUITO MAIS"
+      ],
+      "demoBadge": "Exemplo",
+      "demoDesktopAlt": "Exemplo de site para uma empresa de reformas, em um notebook",
+      "demoPhoneAlt": "O mesmo site de exemplo em um celular",
+      "promisesLabel": "Nossas promessas",
+      "promises": [
+        {
+          "title": "Sem taxa de adesão",
+          "body": "A primeira mensalidade só vence quando o site estiver no ar e aprovado por você."
+        },
+        {
+          "title": "No ar em 48 horas",
+          "body": "São 48 horas úteis depois que a gente recebe seu logo e suas fotos. Se a gente criar o seu logo, o site entra no ar assim que você aprovar."
+        },
+        {
+          "title": "Seu domínio, no seu nome",
+          "body": "No Profissional e no Pacote Completo, registrado no seu nome. Se um dia você sair, ele vai junto."
+        },
+        {
+          "title": "Uma pessoa só, no WhatsApp",
+          "body": "Você fala sempre com a mesma pessoa. Nada de call center."
+        }
+      ],
+      "gallery": {
+        "eyebrow": "Exemplos",
+        "title": [
+          "Escolha o visual.",
+          "Fica com a sua cara."
+        ],
+        "lede": "Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Veja como ficam no MacBook e no iPhone.",
+        "tabsLabel": "Exemplos por segmento",
+        "tabs": {
+          "reformas": "Reformas",
+          "fontaneria": "Hidráulica",
+          "electricidad": "Elétrica",
+          "pintura": "Pintura"
+        },
+        "design": "Modelo {n}",
+        "viewDemo": "Ver a demo",
+        "altMac": "Site de exemplo de {trade}, modelo {n}, em um MacBook",
+        "altPhone": "Site de exemplo de {trade}, modelo {n}, em um iPhone",
+        "note": "Empresas, textos e fotos meramente ilustrativos."
+      },
+      "founder": {
+        "eyebrow": "Quem está por trás",
+        "title": [
+          "Do outro lado tem uma pessoa,",
+          "não uma plataforma."
+        ],
+        "body": "Sou o Pablo, desenvolvedor web em Barcelona. Criei este serviço para que encanador, pintor ou quem trabalha com reforma tenha um site bom sem pagar uma taxa de adesão alta. Você me chama no WhatsApp e quem responde sou eu mesmo.",
+        "name": "Pablo Italo",
+        "role": "Desenvolvedor web · Barcelona",
+        "cta": "Chama no WhatsApp",
+        "photoAlt": "Pablo Italo, fundador da StationByte"
+      },
+      "plansEyebrow": "Planos",
+      "plansTitle": [
+        "Escolha um plano.",
+        "Suba de plano quando quiser."
+      ],
+      "plansLede": "Todos os planos usam a sua identidade: seu logo, suas cores e suas fotos. O que muda é o endereço do site e o que já vem incluído.",
+      "perMonth": "/mês",
+      "plusOnce": "+ {amount} pagamento único",
+      "separately": "Comprando avulso: {amount} · você economiza {saving}",
+      "recommended": "Recomendado",
+      "recommendedWhy": "Por só {amount} a mais, seu próprio domínio.",
+      "planFooter": "Fidelidade de 12 meses, depois mês a mês. Sem taxa de adesão nem custos escondidos. Se você cancelar nos primeiros 12 meses, as mensalidades restantes continuam devidas. Preço final, cobrado todo mês.",
+      "currencyLabel": "Moeda",
+      "currencyNotes": {
+        "EUR": "Preços finais em euros, faturados pela StationByte LLC (EUA). Empresas na UE declaram o IVA por conta própria, pelo mecanismo de autoliquidação.",
+        "BRL": "Preços finais em reais, faturados pela StationByte LLC (EUA). Por ser um pagamento internacional, seu banco ou cartão pode cobrar IOF.",
+        "USD": "Preços em dólares americanos, faturados pela StationByte LLC. Dependendo do estado, pode haver sales tax.",
+        "GBP": "Preços finais em libras, faturados pela StationByte LLC (EUA). Empresas no Reino Unido declaram o VAT por conta própria, pelo mecanismo de autoliquidação."
+      },
+      "plans": {
+        "essential": {
+          "name": "Essencial",
+          "for": "Para entrar no ar já, pelo menor preço.",
+          "address": "seunegocio.stationbyte.com",
+          "features": [
+            "Site completo com seu logo, suas cores e suas fotos",
+            "Botões de WhatsApp e de ligação",
+            "Formulário de pedido de orçamento",
+            "Hospedagem, certificado de segurança, termos de uso e política de privacidade",
+            "Uma pequena alteração por mês"
+          ],
+          "cta": "Escolher Essencial"
+        },
+        "professional": {
+          "name": "Profissional",
+          "for": "Seu próprio domínio, registrado no seu nome.",
+          "address": "seunegocio.com.br",
+          "features": [
+            "Tudo do plano Essencial",
+            "Domínio próprio, no seu nome",
+            "Renovação do domínio incluída",
+            "Mais credibilidade no cartão de visita, no carro e nos orçamentos"
+          ],
+          "cta": "Escolher Profissional"
+        },
+        "complete": {
+          "name": "Pacote Completo",
+          "for": "Mesma mensalidade do Profissional, mais {amount} uma única vez pelo logo, pelo perfil no Google e por 3 páginas.",
+          "address": "seunegocio.com.br",
+          "features": [
+            "Tudo do plano Profissional",
+            "Identidade visual: logo, cores e fontes",
+            "Perfil da Empresa no Google configurado",
+            "3 páginas extras, uma por serviço"
+          ],
+          "cta": "Escolher o pacote"
+        }
+      },
+      "extrasEyebrow": "Extras",
+      "extrasTitle": [
+        "Adicione o que precisar.",
+        "Pague uma vez só."
+      ],
+      "extrasLede": "Os extras são pagos uma vez só e nunca aumentam a sua mensalidade.",
+      "extras": {
+        "page": {
+          "name": "Página extra",
+          "body": "Uma página só para um serviço, como “Reforma de banheiro em Campinas”. Ajuda você a aparecer quando alguém procura esse serviço.",
+          "unit": "por página"
+        },
+        "language": {
+          "name": "Segundo idioma",
+          "body": "Seu site inteiro em espanhol, inglês ou outro idioma, com seletor de idioma.",
+          "unit": "por idioma"
+        },
+        "google": {
+          "name": "Perfil no Google",
+          "body": "Completamos seu perfil no Google Maps: categorias, serviços, horários, regiões atendidas, fotos, links para o seu site e WhatsApp, e um link e QR code para avaliações. A verificação depende do Google.",
+          "unit": "configuração única"
+        },
+        "brand": {
+          "name": "Identidade visual",
+          "body": "Ainda não tem logo? Duas ou três opções de logo, uma rodada de ajustes, uma paleta de cores e fontes. Você recebe os arquivos, e o seu site é feito a partir deles.",
+          "unit": "para quem ainda não tem logo"
+        }
+      },
+      "calc": {
+        "plan": "Plano",
+        "extras": "Extras, pagamento único",
+        "pages": "Páginas extras",
+        "languages": "Idiomas extras",
+        "add": "Adicionar",
+        "remove": "Remover",
+        "included": "Incluído",
+        "packPagesNote": "3 incluídas no pacote",
+        "summary": "Seu orçamento",
+        "once": "Pagamento único",
+        "onceNone": "Só se você adicionar extras",
+        "onceSome": "Pago antes de começar",
+        "monthly": "Mensalidade",
+        "monthlyNote": "Fidelidade de 12 meses, depois mês a mês",
+        "packLine": "Pacote Completo",
+        "cta": "Orçamento no WhatsApp"
+      },
+      "stepsEyebrow": "Como funciona",
+      "stepsTitle": [
+        "Do exemplo",
+        "ao site no ar."
+      ],
+      "stepsPause": "Pausar",
+      "stepsPlay": "Reproduzir",
+      "stepsVisual": {
+        "chatFrom": "Pablo · StationByte",
+        "chatText": "Olha o exemplo que a gente fez para o seu negócio:",
+        "time": "48 h",
+        "chatReply": "Ficou ótimo. Pode fazer!",
+        "files": [
+          "Logo",
+          "Fotos",
+          "Serviços",
+          "Regiões"
+        ],
+        "live": "No ar",
+        "care": [
+          "Hospedagem e segurança",
+          "Alteração mensal",
+          "Backups"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Veja o seu exemplo",
+          "body": "A gente manda um site de exemplo feito para o seu negócio, sem compromisso."
+        },
+        {
+          "title": "Feche pelo WhatsApp",
+          "body": "Mande seu logo, algumas fotos dos seus trabalhos, a lista de serviços e as regiões que você atende."
+        },
+        {
+          "title": "No ar em 48 horas",
+          "body": "Adaptamos o site à sua marca e colocamos no ar. Você recebe o link para divulgar."
+        },
+        {
+          "title": "A gente cuida",
+          "body": "Hospedagem, segurança e uma alteração por mês. Quer mais? Adicione extras quando quiser."
+        }
+      ],
+      "faqEyebrow": "Dúvidas",
+      "faqTitle": [
+        "Respostas claras,",
+        "sem letras miúdas."
+      ],
+      "faq": [
+        {
+          "q": "Tem fidelidade?",
+          "a": "Tem, de 12 meses. Depois disso, segue mês a mês e você cancela quando quiser. Se cancelar nos primeiros 12 meses, os meses que faltam continuam devidos: você paga tudo de uma vez ou segue pagando mês a mês até o fim do prazo. Não há taxa de adesão."
+        },
+        {
+          "q": "E se eu não gostar?",
+          "a": "A primeira mensalidade só vence depois que o site estiver no ar e aprovado por você. Se você não aprovar, nunca começa a pagar a mensalidade. Os extras que você escolher são pagos antes de começarmos esse trabalho."
+        },
+        {
+          "q": "O domínio é meu?",
+          "a": "Nos planos Profissional e Pacote Completo, sim. Ele fica registrado no seu nome e a gente paga a renovação enquanto o plano estiver ativo. Se um dia você sair, ele vai com você."
+        },
+        {
+          "q": "Posso começar no Essencial e mudar para o Profissional depois?",
+          "a": "Pode, quando quiser e sem custo. É o mesmo site: a gente conecta o seu domínio e o endereço antigo redireciona para o novo."
+        },
+        {
+          "q": "O que conta como uma pequena alteração por mês?",
+          "a": "Trocar um texto, um preço, o horário de atendimento ou algumas fotos. Mudanças maiores, como uma página nova, entram como extras."
+        },
+        {
+          "q": "O que eu preciso enviar?",
+          "a": "Seu logo, se tiver, algumas fotos dos seus trabalhos, a lista de serviços e as regiões que você atende. Não tem logo? A gente pode criar um."
+        },
+        {
+          "q": "Tem imposto à parte?",
+          "a": "Não, os preços são finais. Faturamos pela StationByte LLC, uma empresa dos EUA. Na UE e no Reino Unido, as empresas declaram o IVA por conta própria, pelo mecanismo de autoliquidação. No Brasil, seu banco pode cobrar IOF, e nos EUA o sales tax depende do estado. Seu contador confirma o que vale para o seu caso."
+        },
+        {
+          "q": "Como eu pago?",
+          "a": "A mensalidade é paga no cartão ou por débito automático, e a primeira só vence depois que o site estiver no ar e aprovado. Os extras são pagos uma vez, antes de começarmos esse trabalho."
+        },
+        {
+          "q": "O que acontece com o meu site se eu parar de pagar?",
+          "a": "O site sai do ar, mas o domínio continua sendo seu e a gente envia seus textos e fotos para você usar onde quiser."
+        },
+        {
+          "q": "Quem são vocês?",
+          "a": "A StationByte é um pequeno estúdio de software do Pablo Italo, desenvolvedor que mora em Barcelona. Faturamos pela StationByte LLC, nossa empresa nos EUA."
+        }
+      ],
+      "wa": {
+        "hero": "Oi! Vi o site de exemplo e quero o meu. Meu negócio: ",
+        "plan": "Oi! Tenho interesse no {plan} para o meu negócio: ",
+        "quote": "Oi! Quero este orçamento: {summary}. Meu negócio: ",
+        "sticky": "Oi! Quero meu site. Meu negócio: "
+      },
+      "sticky": "A partir de {price}/mês · sem taxa de adesão",
+      "stickyCta": "Quero meu site",
+      "closingTitle": [
+        "Vamos colocar o seu",
+        "no ar esta semana?"
+      ],
+      "closingBody": "Fechou? Chama no WhatsApp que a gente pede o que estiver faltando. Sem taxa de adesão.",
+      "termsLink": "Termos de Uso"
     }
   },
   "schema": {

@@ -46,6 +46,7 @@ export async function llmsIndex(locale: Locale) {
     "",
     `## ${l.optional}`,
     `- [${l.fullText}](${llmsUrl(locale, "llms-full.txt")})`,
+    `- [${copy.pages.terms.title}](${u("/terms")})`,
     `- [${copy.pages.privacy.title}](${u("/privacy")})`,
     `- [${l.sitemap}](${site.url}/sitemap.xml)`,
     "",

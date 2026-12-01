@@ -1,0 +1,62 @@
+import type { DemoBusiness, DemoLang } from "../types";
+
+/** The three fictional businesses behind this demo: local plumbers in Málaga, Tampa and Fortaleza (separate businesses). */
+export const business: Record<DemoLang, DemoBusiness> = {
+  es: {
+    name: "La Llave Azul",
+    tagline: "Tu fontanero de barrio en Málaga",
+    city: "Málaga",
+    phoneDisplay: "600 000 074",
+    rating: 5.0,
+    reviews: 29,
+    years: 22,
+    owner: "Rafa",
+    areas: ["Málaga", "Rincón de la Victoria", "Totalán", "Vélez-Málaga", "Torre del Mar"],
+    category: "Fontanero",
+    hours: "Lun–Vie 8:00–20:00 · Sáb 9:00–14:00",
+    reviewSamples: [
+      { name: "Concha R.", text: "Le mandé una foto del grifo que goteaba a Rafa por WhatsApp, me dio el precio al momento y esa tarde ya estaba cambiado.", when: "hace 1 semana" },
+      { name: "Alberto V.", text: "Rafa nos quitó la bañera y puso una ducha a ras de suelo para mi suegra. Trabajo limpio y muy cuidadoso con la casa.", when: "hace 1 mes" },
+      { name: "Silvia H.", text: "Atasco en el lavabo del baño un viernes. Vino en el día, lo resolvió y me explicó cómo evitar que vuelva a pasar.", when: "hace 4 meses" },
+    ],
+    brand: { primary: "#1D4ED8", onPrimary: "#FFFFFF", secondary: "#0B3A5B", ink: "#152433", paper: "#F8F6F1" },
+  },
+  en: {
+    name: "Porch Light Plumbing",
+    tagline: "Your neighborhood plumber in Tampa",
+    city: "Tampa",
+    phoneDisplay: "(813) 555-0186",
+    rating: 4.8,
+    reviews: 112,
+    years: 16,
+    owner: "Ray",
+    areas: ["Tampa", "Brandon", "Temple Terrace", "Riverview", "Lutz", "Westchase"],
+    category: "Plumber",
+    hours: "Mon–Fri 8am–6pm · Sat 9am–1pm",
+    reviewSamples: [
+      { name: "Lisa A.", text: "Texted Ray a photo of the leak under our bathroom vanity, got a price right back, and it was fixed that afternoon.", when: "1 week ago" },
+      { name: "Greg H.", text: "Ray turned our tub into a curbless shower for my dad in Seminole Heights. Careful, thoughtful, and he left the place spotless.", when: "1 month ago" },
+      { name: "Brianna K.", text: "Bathroom sink clogged on a Saturday morning. Ray came by, cleared it and showed me what caused it so it won’t happen again.", when: "4 months ago" },
+    ],
+    brand: { primary: "#0A5E9E", onPrimary: "#FFFFFF", secondary: "#0F2F5C", ink: "#12233A", paper: "#F3F7FA" },
+  },
+  pt: {
+    name: "Cacimba Encanamentos",
+    tagline: "Seu encanador de bairro em Fortaleza",
+    city: "Fortaleza",
+    phoneDisplay: "(85) 90000-0079",
+    rating: 4.9,
+    reviews: 96,
+    years: 19,
+    owner: "Chico",
+    areas: ["Fortaleza", "Caucaia", "Maracanaú", "Eusébio", "Aquiraz"],
+    category: "Encanador",
+    hours: "Seg–Sex 8h–19h · Sáb 8h–12h",
+    reviewSamples: [
+      { name: "Mariana C.", text: "Mandei foto da torneira pingando pro Chico no WhatsApp, ele passou o preço na hora e à tarde já estava trocada.", when: "há 1 semana" },
+      { name: "Paulo H.", text: "O Chico tirou o degrau do box e colocou barra de apoio pra minha mãe aqui na Aldeota. Trabalho caprichado.", when: "há 1 mês" },
+      { name: "Débora L.", text: "A caixa acoplada vazava sem parar. Ele veio no mesmo dia, trocou o reparo e ainda explicou como regular.", when: "há 4 meses" },
+    ],
+    brand: { primary: "#0A6B8C", onPrimary: "#FFFFFF", secondary: "#073B4C", ink: "#10243A", paper: "#F5F8F7" },
+  },
+};
