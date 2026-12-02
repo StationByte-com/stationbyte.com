@@ -1,7 +1,6 @@
 import type { Messages } from "next-intl";
 import { founder, site } from "./site";
 import { services, type ServiceSlug } from "./services";
-import { skedez } from "./work";
 import { absoluteUrl, ogImage } from "./seo";
 import { localeInfo, locales, type Locale } from "@/i18n/locales";
 
@@ -44,7 +43,6 @@ export const siteGraph = (locale: Locale, copy: Messages) => ({
       knowsAbout: copy.schema.knowsAbout,
       knowsLanguage: allLanguages,
       makesOffer: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: copy.services[s.slug].title, url: absoluteUrl(locale, `/services/${s.slug}`) } })),
-      owns: { "@type": "Product", name: skedez.name, url: skedez.url, category: copy.schema.skedezCategory },
     },
     {
       "@type": "WebSite",
