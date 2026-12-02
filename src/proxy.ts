@@ -8,6 +8,7 @@ import { routing } from "./i18n/routing";
 export default createMiddleware(routing);
 
 export const config = {
-  // Skip Next internals and anything with a file extension (images, video, sitemap.xml, robots.txt, llms.txt).
-  matcher: ["/((?!_next|_vercel|.*\\..*).*)"],
+  // Skip Next internals, the /demos sample sites (outside the [locale] routes, with their own languages and layout)
+  // and anything with a file extension (images, video, sitemap.xml, robots.txt, llms.txt).
+  matcher: ["/((?!_next|_vercel|demos/|demos$|.*\\..*).*)"],
 };

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "StationByte · Software studio for AI, SaaS, web and mobile products",
-    "description": "StationByte is a software studio. We design, build and run AI features, SaaS platforms, and web and mobile apps, from first prototype to production.",
+    "title": "StationByte · Software studio for AI, SaaS, web and mobile",
+    "description": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps, from first prototype to production.",
     "ogAlt": "StationByte: we build software that ships. AI products, SaaS platforms, web and mobile apps."
   },
   "common": {
@@ -21,7 +21,7 @@
     "nextStepEyebrow": "Next step",
     "nextStepTitle": [
       "Tell us what",
-      "you're building."
+      "you’re building."
     ],
     "nextStepBody": "A few lines are enough to start. We reply within 48 hours, with questions or a time to talk.",
     "readCaseStudy": "Read the case study",
@@ -40,7 +40,8 @@
     "process": "Process",
     "studio": "Studio",
     "contact": "Contact",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "terms": "Terms"
   },
   "header": {
     "homeLabel": "StationByte home",
@@ -81,9 +82,9 @@
         "Internal tools",
         "Dashboards"
       ],
-      "lede": "StationByte is a software studio. We design, build and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, from first prototype to production.",
+      "lede": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, from first prototype to production.",
       "figure": "Fig. 01 · Eight tiles, one open slot",
-      "filmAlt": "Eight glass and graphite tiles in a grid on a reflective floor, the centre tile glowing blue, one slot open"
+      "filmAlt": "Eight glass and graphite tiles in a grid on a reflective floor, the center tile glowing blue, one slot open"
     },
     "work": {
       "eyebrow": "Selected work",
@@ -97,7 +98,7 @@
       "mobileAlt": "SkedEz on a phone: Clients book you 24/7. You just show up.",
       "cursor": "Case study",
       "productEyebrow": "In-house product · Live",
-      "productBody": "Online booking for service businesses. Clients book any free time, reminders go out on their own, and on paid plans every booking lands in Google Calendar.",
+      "productBody": "Online booking for service businesses. Clients book any open time, reminders go out automatically, and on paid plans every booking lands in Google Calendar.",
       "facts": [
         {
           "k": "Plan",
@@ -114,7 +115,7 @@
       ],
       "clientEyebrow": "Client work",
       "clientTitle": "Work like yours, on a call.",
-      "clientBody": "Pablo's earlier projects are on the Studio page. Tell us what you're building and we'll walk you through the ones closest to it.",
+      "clientBody": "Pablo’s earlier projects are on the Studio page. Tell us what you’re building and we’ll walk you through the ones closest to it.",
       "clientCta": "Ask about similar work"
     },
     "puzzle": {
@@ -133,7 +134,7 @@
       "eyebrow": "Services",
       "title": [
         "Four things,",
-        "done properly."
+        "done right."
       ],
       "all": "All services",
       "detail": "{title} in detail"
@@ -156,9 +157,9 @@
       "eyebrow": "Start a project",
       "title": [
         "Tell us what",
-        "you're building."
+        "you’re building."
       ],
-      "body": "We reply within 48 hours, in your language. Include what you're building, where it stands today, and when you need it, or <link>use the project form</link>."
+      "body": "We reply within 48 hours, in your language. Include what you’re building, where it stands today, and when you need it, or <link>use the project form</link>."
     }
   },
   "studio": {
@@ -170,18 +171,18 @@
     "principleNotes": [
       "No layer between you and the work. Questions go to the person who can answer them.",
       "Changes ship in small pieces you can review, so nothing big lands as a surprise.",
-      "Launch is the start of the product's life, so we plan for what comes after it."
+      "Launch is the start of the product’s life, so we plan for what comes after it."
     ]
   },
   "process": {
     "stages": [
       {
         "title": "Discover",
-        "body": "We map the problem, the users and the constraints, and agree on what done looks like.",
-        "happens": "Conversations with you and, where possible, the people who'll use the product. We look at what exists today, the data and the systems it has to work with.",
+        "body": "We map the problem, the users, and the constraints, and agree on what done looks like.",
+        "happens": "Conversations with you and, where possible, the people who’ll use the product. We look at what exists today, the data and the systems it has to work with.",
         "get": [
           "A written scope and success criteria",
-          "The risks, and how we'll reduce them",
+          "The risks, and how we’ll reduce them",
           "A plan and an estimate"
         ],
         "need": "Time with the decision-maker, access to existing systems and data, and a few real users to talk to."
@@ -189,7 +190,7 @@
       {
         "title": "Design",
         "body": "Flows and screens you can click through before we write production code.",
-        "happens": "User flows, then a clickable prototype of the main tasks, tested with people who'll use it. The visual design and component system follow.",
+        "happens": "User flows, then a clickable prototype of the main tasks, tested with people who’ll use it. The visual design and component system follow.",
         "get": [
           "A prototype you can tap through",
           "Screens for every state, phone and desktop",
@@ -210,11 +211,11 @@
       },
       {
         "title": "Operate",
-        "body": "Launch, monitoring and iteration. We stay on after go-live.",
+        "body": "Launch, monitoring, and iteration. We stay on after go-live.",
         "happens": "Launch with monitoring and alerts in place, then fixes and the next round of improvements based on how people actually use it.",
         "get": [
           "A launch checklist, run with you",
-          "Monitoring, alerts and backups",
+          "Monitoring, alerts, and backups",
           "Docs and recorded walkthroughs for your team"
         ],
         "need": "A view on what to improve next, from your users and your numbers."
@@ -223,11 +224,11 @@
     "rhythm": [
       {
         "when": "Start of week",
-        "what": "Agree the week's goals and anything blocking them."
+        "what": "Agree on the week’s goals and anything blocking them."
       },
       {
         "when": "During the week",
-        "what": "Short written updates in a shared channel; questions answered the same working day."
+        "what": "Short written updates in a shared channel; questions answered the same business day."
       },
       {
         "when": "End of week",
@@ -238,11 +239,11 @@
       {
         "name": "Discovery sprint",
         "fit": "You have an idea or a problem, and need a plan you can trust.",
-        "shape": "Fixed scope and fixed price. Ends with a written plan, a clickable prototype and an estimate for the build."
+        "shape": "Fixed scope and fixed price. Ends with a written plan, a clickable prototype, and an estimate for the build."
       },
       {
         "name": "Product build",
-        "fit": "You know what to build and need senior people to design, build and launch it.",
+        "fit": "You know what to build and need senior people to design, build, and launch it.",
         "shape": "Planned in milestones, each ending with working software. Priced per milestone."
       },
       {
@@ -254,7 +255,7 @@
     "agreements": [
       {
         "title": "Your accounts",
-        "body": "Code, cloud, app stores and third-party services live in accounts you own from day one."
+        "body": "Code, cloud, app stores, and third-party services live in accounts you own from day one."
       },
       {
         "title": "Your code and designs",
@@ -262,7 +263,7 @@
       },
       {
         "title": "Clean handover",
-        "body": "Docs, runbooks and recorded walkthroughs, whether your own team takes over or we stay on."
+        "body": "Docs, runbooks, and recorded walkthroughs, whether your own team takes over or we stay on."
       }
     ]
   },
@@ -276,7 +277,7 @@
       "brands using ElevateAB, one of those platforms"
     ],
     "projects": [
-      "A controlled AI assistant with model routing, content filters and multi-channel access",
+      "A controlled AI assistant with model routing, content filters, and multi-channel access",
       "Architecture and development for an early-stage climate and energy analysis platform",
       "A compliance-focused e-signature SaaS, from early build to production",
       "A Shopify experimentation platform used by 1,200+ brands"
@@ -285,9 +286,9 @@
   "services": {
     "ai-product-engineering": {
       "title": "AI product engineering",
-      "body": "LLM features, agents, retrieval and automations designed around real user tasks, with cost, latency and evaluation measured from the first release.",
+      "body": "LLM features, agents, retrieval, and automations designed around real user tasks, with cost, latency, and evaluation measured from the first release.",
       "metaTitle": "AI product engineering",
-      "description": "LLM features, agents, retrieval and automations built into your product, with evaluation, cost and latency measured from the first release.",
+      "description": "LLM features, agents, retrieval, and automations built into your product, with evaluation, cost, and latency measured from the first release.",
       "headline": [
         "AI features your",
         "customers rely on."
@@ -297,11 +298,11 @@
         "How a feature",
         "earns its release."
       ],
-      "problem": "Most AI features stall between a good demo and something customers trust. What closes the gap is rarely the model: it's an evaluation set, cost and latency budgets, permissions, fallbacks and monitoring.",
+      "problem": "Most AI features stall between a good demo and something customers trust. What closes the gap is rarely the model: it’s an evaluation set, cost and latency budgets, permissions, fallbacks, and monitoring.",
       "deliverables": [
         {
           "title": "LLM features in your product",
-          "body": "Assistants, search, drafting, extraction and classification, built into the screens people already use."
+          "body": "Assistants, search, drafting, extraction, and classification, built into the screens people already use."
         },
         {
           "title": "Agents and automations",
@@ -317,11 +318,11 @@
         },
         {
           "title": "Cost and latency budgets",
-          "body": "Model routing, caching and limits per task, with spend and response time tracked in production."
+          "body": "Model routing, caching, and limits per task, with spend and response time tracked in production."
         },
         {
           "title": "Guardrails",
-          "body": "Content filters, personal-data handling and audit logs, designed in from the start."
+          "body": "Content filters, personal-data handling, and audit logs, designed in from the start."
         }
       ],
       "approach": [
@@ -339,22 +340,22 @@
         },
         {
           "title": "Measure, then widen",
-          "body": "Quality, cost per task and latency decide when it reaches everyone."
+          "body": "Quality, cost per task, and latency decide when it reaches everyone."
         }
       ],
       "proof": {
-        "label": "From our founder's work",
-        "body": "Our founder, Pablo Italo, built a controlled AI assistant for Iluy.ai with model routing, content filters and access across several channels.",
+        "label": "From our founder’s work",
+        "body": "Our founder, Pablo Italo, built a controlled AI assistant for Iluy.ai with model routing, content filters, and access across several channels.",
         "cta": "About the studio"
       },
       "questions": [
         {
           "q": "Which model should we use?",
-          "a": "Usually more than one. We choose per task on measured quality, cost and latency, and keep the choice swappable so a better or cheaper model is a configuration change, not a rewrite."
+          "a": "Usually more than one. We choose per task on measured quality, cost, and latency, and keep the choice swappable so a better or cheaper model is a configuration change, not a rewrite."
         },
         {
           "q": "Will our data be used to train models?",
-          "a": "We build on the providers' business APIs, which don't train on your data by default. When data can't leave your infrastructure, we design for self-hosted models."
+          "a": "We build on the providers’ business APIs, which don’t train on your data by default. When data can’t leave your infrastructure, we design for self-hosted models."
         },
         {
           "q": "How do we know it works?",
@@ -364,9 +365,9 @@
     },
     "saas-platforms": {
       "title": "SaaS platforms",
-      "body": "Multi-tenant apps, dashboards, billing, APIs and the cloud infrastructure underneath them, built to grow without a rewrite.",
+      "body": "Multi-tenant apps, dashboards, billing, APIs, and the cloud infrastructure underneath them, built to grow without a rewrite.",
       "metaTitle": "SaaS platform development",
-      "description": "Multi-tenant SaaS apps with accounts, teams, billing, APIs and admin tools, on cloud infrastructure built to grow without a rewrite.",
+      "description": "Multi-tenant SaaS apps with accounts, teams, billing, APIs, and admin tools, on cloud infrastructure built to grow without a rewrite.",
       "headline": [
         "SaaS that grows",
         "without a rewrite."
@@ -376,27 +377,27 @@
         "One request,",
         "every layer."
       ],
-      "problem": "A SaaS product is the feature customers see plus a lot they don't: accounts, teams, roles, billing, emails, admin tools, backups. Getting those foundations right early is what lets the product grow without starting over.",
+      "problem": "A SaaS product is the feature customers see plus a lot they don’t: accounts, teams, roles, billing, emails, admin tools, backups. Getting those foundations right early is what lets the product grow without starting over.",
       "deliverables": [
         {
           "title": "Accounts, teams and roles",
-          "body": "Multi-tenant data model, sign-in with email or Google, invitations and permissions."
+          "body": "Multi-tenant data model, sign-in with email or Google, invitations, and permissions."
         },
         {
           "title": "Subscriptions and billing",
-          "body": "Plans, trials, upgrades, failed payments and invoices on Stripe, tested end to end."
+          "body": "Plans, trials, upgrades, failed payments, and invoices on Stripe, tested end to end."
         },
         {
           "title": "APIs and integrations",
-          "body": "Public APIs, webhooks and connections to the tools your customers use, from calendars to WhatsApp."
+          "body": "Public APIs, webhooks, and connections to the tools your customers use, from calendars to WhatsApp."
         },
         {
           "title": "Dashboards and admin",
-          "body": "Reporting for your customers and internal tools for support, so your team doesn't need a developer to help a user."
+          "body": "Reporting for your customers and internal tools for support, so your team doesn’t need a developer to help a user."
         },
         {
           "title": "Infrastructure",
-          "body": "Containers, CI/CD, staging, backups and monitoring on AWS or the provider you already use."
+          "body": "Containers, CI/CD, staging, backups, and monitoring on AWS or the provider you already use."
         },
         {
           "title": "Security basics, done",
@@ -406,7 +407,7 @@
       "approach": [
         {
           "title": "Data model first",
-          "body": "Tenancy, permissions and billing shape everything else, so we design them before the first screen."
+          "body": "Tenancy, permissions, and billing shape everything else, so we design them before the first screen."
         },
         {
           "title": "One deployable app",
@@ -418,7 +419,7 @@
         },
         {
           "title": "Observability before launch",
-          "body": "Errors, logs and key metrics are wired up before real customers arrive."
+          "body": "Errors, logs, and key metrics are wired up before real customers arrive."
         }
       ],
       "proof": {
@@ -429,23 +430,23 @@
       "questions": [
         {
           "q": "How do you avoid a rewrite later?",
-          "a": "By getting tenancy, permissions and billing right first, keeping the codebase modular, and adding complexity such as queues or separate services only when there's a measured need."
+          "a": "By getting tenancy, permissions, and billing right first, keeping the codebase modular, and adding complexity such as queues or separate services only when there’s a measured need."
         },
         {
           "q": "Which cloud do you use?",
-          "a": "AWS or the provider you already use. Everything runs in containers, so the product isn't tied to one host."
+          "a": "AWS or the provider you already use. Everything runs in containers, so the product isn’t tied to one host."
         },
         {
           "q": "What does billing actually involve?",
-          "a": "Plans, trials, upgrades and downgrades, failed payments and retries, invoices and taxes, plus the webhooks that keep your database in step with Stripe. We test those paths end to end."
+          "a": "Plans, trials, upgrades and downgrades, failed payments and retries, invoices and taxes, plus the webhooks that keep your database in sync with Stripe. We test those paths end to end."
         }
       ]
     },
     "web-and-mobile-apps": {
       "title": "Web and mobile apps",
-      "body": "Fast websites, web apps, and iOS and Android apps, sharing one codebase where it makes sense and going native where it doesn't.",
+      "body": "Fast websites, web apps, and iOS and Android apps, sharing one codebase where it makes sense and going native where it doesn’t.",
       "metaTitle": "Web and mobile app development",
-      "description": "Websites, web apps and iOS and Android apps, sharing one codebase where it helps and going native where it matters.",
+      "description": "Websites, web apps, and iOS and Android apps, sharing one codebase where it helps and going native where it matters.",
       "headline": [
         "On the web and",
         "in every pocket."
@@ -467,25 +468,25 @@
         },
         {
           "title": "Native where it matters",
-          "body": "Native modules for camera, sensors, widgets or anything performance-critical."
+          "body": "Native modules for camera, sensors, widgets, or anything performance-critical."
         },
         {
           "title": "Sign-in, payments, notifications",
-          "body": "Google and Apple sign-in, in-app purchases and subscriptions, push notifications."
+          "body": "Google and Apple sign-in, in-app purchases and subscriptions, and push notifications."
         },
         {
           "title": "Store release",
-          "body": "App Store and Google Play builds, listings and over-the-air updates for fixes between releases."
+          "body": "App Store and Google Play builds, listings, and over-the-air updates for fixes between releases."
         },
         {
           "title": "Performance and accessibility",
-          "body": "Fast first load, smooth scrolling, screen-reader labels and touch targets that fit a thumb."
+          "body": "Fast first load, smooth scrolling, screen-reader labels, and touch targets that fit a thumb."
         }
       ],
       "approach": [
         {
           "title": "Share what helps",
-          "body": "Business logic, design system and most screens are shared; platform conventions are respected."
+          "body": "Business logic, the design system, and most screens are shared; platform conventions are respected."
         },
         {
           "title": "Go native when needed",
@@ -493,7 +494,7 @@
         },
         {
           "title": "Release pipeline early",
-          "body": "Builds, test devices and update channels are set up in the first weeks, not the last."
+          "body": "Builds, test devices, and update channels are set up in the first weeks, not the last."
         },
         {
           "title": "Test on real devices",
@@ -502,29 +503,29 @@
       ],
       "proof": {
         "label": "Case study",
-        "body": "SkedEz's app is one cross-platform codebase, built for the web first and ready for the app stores, alongside a Next.js marketing site.",
+        "body": "SkedEz’s app is one cross-platform codebase, built for the web first and ready for the app stores, alongside a Next.js marketing site.",
         "cta": "Read the SkedEz case study"
       },
       "questions": [
         {
           "q": "Native or cross-platform?",
-          "a": "Cross-platform for most products, because one codebase is faster to build and cheaper to maintain. Native for apps that live on device features or need the last bit of performance. Often it's a mix."
+          "a": "Cross-platform for most products, because one codebase is faster to build and cheaper to maintain. Native for apps that live on device features or need the last bit of performance. Often it’s a mix."
         },
         {
           "q": "Do you handle the app store release?",
-          "a": "Yes: builds, signing, store listings and review submissions, set up under your own developer accounts."
+          "a": "Yes: builds, signing, store listings, and review submissions, set up under your own developer accounts."
         },
         {
           "q": "Can the website and the app share code?",
-          "a": "Yes. Types, API clients, validation and the design tokens are shared, so a change lands everywhere at once."
+          "a": "Yes. Types, API clients, validation, and the design tokens are shared, so a change lands everywhere at once."
         }
       ]
     },
     "product-design": {
       "title": "Product design",
-      "body": "Research, flows, interface design and design systems, done by the people who build them, so nothing gets lost in handoff.",
+      "body": "Research, flows, interface design, and design systems, done by the people who build them, so nothing gets lost in handoff.",
       "metaTitle": "Product design",
-      "description": "Research, user flows, interface design and design systems, by the people who also build them, so nothing gets lost in handoff.",
+      "description": "Research, user flows, interface design, and design systems, by the people who also build them, so nothing gets lost in handoff.",
       "headline": [
         "Designed by the people",
         "who build it."
@@ -542,7 +543,7 @@
         },
         {
           "title": "Flows and wireframes",
-          "body": "The path through each task, agreed before anyone argues about colours."
+          "body": "The path through each task, agreed before anyone argues about colors."
         },
         {
           "title": "Clickable prototypes",
@@ -550,21 +551,21 @@
         },
         {
           "title": "Interface design",
-          "body": "Every screen and state, including empty, loading and error, at phone and desktop sizes."
+          "body": "Every screen and state, including empty, loading, and error, at phone and desktop sizes."
         },
         {
           "title": "Design systems",
-          "body": "Tokens, components and guidelines kept in step in Figma and in code."
+          "body": "Tokens, components, and guidelines kept in sync in Figma and in code."
         },
         {
           "title": "Brand for products",
-          "body": "Logos, colour, type and motion that work inside an interface, like this site's."
+          "body": "Logos, color, type, and motion that work inside an interface, like this site’s."
         }
       ],
       "approach": [
         {
           "title": "Map the task",
-          "body": "Who uses it, what they're trying to get done, and where it goes wrong today."
+          "body": "Who uses it, what they’re trying to get done, and where it goes wrong today."
         },
         {
           "title": "Prototype before code",
@@ -572,11 +573,11 @@
         },
         {
           "title": "Finish details in the browser",
-          "body": "Spacing, motion and responsive behaviour are tuned in the real thing."
+          "body": "Spacing, motion, and responsive behavior are tuned in the real thing."
         },
         {
           "title": "One system",
-          "body": "Design tokens drive both Figma and the codebase, so they don't drift apart."
+          "body": "Design tokens drive both Figma and the codebase, so they don’t drift apart."
         }
       ],
       "proof": {
@@ -587,11 +588,11 @@
       "questions": [
         {
           "q": "Can you work from our existing brand?",
-          "a": "Yes. We extend what you have into a product design system, and only suggest changes where the brand doesn't hold up on screen."
+          "a": "Yes. We extend what you have into a product design system, and only suggest changes where the brand doesn’t hold up on screen."
         },
         {
           "q": "Do we get the design files?",
-          "a": "Yes. Figma files, components and tokens are handed over with the code, in your accounts."
+          "a": "Yes. Figma files, components, and tokens are handed over with the code, in your accounts."
         },
         {
           "q": "Do you test with real users?",
@@ -601,8 +602,8 @@
     }
   },
   "skedez": {
-    "description": "How StationByte designed, built and runs SkedEz, online booking for service businesses: booking pages, reminders, Google Calendar, teams and subscriptions.",
-    "summary": "Online booking for service businesses. We designed, built and run it, from the database to the reminders.",
+    "description": "How StationByte designed, built, and runs SkedEz, online booking for service businesses: booking pages, reminders, Google Calendar, teams, and subscriptions.",
+    "summary": "Online booking for service businesses. We designed, built, and run it, from the database to the reminders.",
     "facts": [
       {
         "k": "Type",
@@ -621,11 +622,11 @@
         "v": "Live at skedez.com"
       }
     ],
-    "problem": "Hair salons, physiotherapists, personal trainers and consultants lose hours to back-and-forth messages about times, and to clients who forget. Many booking tools take a commission on each booking or charge per client. We wanted one that does neither, and that a business can set up on its own.",
+    "problem": "Hair salons, physical therapists, personal trainers, and consultants lose hours to back-and-forth messages about times, and to clients who forget. Many booking tools take a commission on each booking or charge per client. We wanted one that does neither, and that a business can set up on its own.",
     "built": [
       {
         "title": "A booking page per business",
-        "body": "Shared as a link in a bio, a Google profile or a website. Clients pick a service and any free time."
+        "body": "Shared as a link in a bio, a Google profile, or a website. Clients pick a service and any free time."
       },
       {
         "title": "Reminders that send themselves",
@@ -641,15 +642,15 @@
       },
       {
         "title": "Clients",
-        "body": "A client list with CSV import, export any time, and a dashboard of bookings, cancellations and clients."
+        "body": "A client list with CSV import, export anytime, and a dashboard of bookings, cancellations, and clients."
       },
       {
         "title": "Six languages",
-        "body": "Booking pages in English, Portuguese, Spanish, French, German and Italian."
+        "body": "Booking pages in English, Portuguese, Spanish, French, German, and Italian."
       },
       {
         "title": "Plans and billing",
-        "body": "Free, Pro and Teams plans with a 15-day trial on paid plans, no commission on bookings."
+        "body": "Free, Pro, and Teams plans with a 15-day trial on paid plans, no commission on bookings."
       },
       {
         "title": "Privacy built in",
@@ -658,8 +659,8 @@
     ],
     "notes": [
       {
-        "title": "Billing tested like it's money, because it is",
-        "body": "Checkout, plan changes and failed payments are covered by end-to-end tests, so money never depends on a manual check."
+        "title": "Billing tested like it’s money, because it is",
+        "body": "Checkout, plan changes, and failed payments are covered by end-to-end tests, so money never depends on a manual check."
       },
       {
         "title": "One codebase for the app",
@@ -711,16 +712,16 @@
       "unsure": "Not sure yet"
     },
     "message": "Tell us about it",
-    "placeholder": "What you're building, where it stands today, and when you need it.",
+    "placeholder": "What you’re building, where it stands today, and when you need it.",
     "errors": {
       "name": "Tell us your name.",
       "email": "Enter an email address we can reply to, like name@company.com.",
-      "message": "A sentence or two about what you're building is enough.",
+      "message": "A sentence or two about what you’re building is enough.",
       "summary": "A couple of fields need a look before we can send this."
     },
     "failed": "Something went wrong sending the form. Your message is ready to send by email instead.",
-    "limited": "That's a few messages in a short time, so the form is paused for now. Your message is ready to send by email.",
-    "unconfigured": "The form can't send messages right now, but your message is ready to send by email.",
+    "limited": "That’s a few messages in a short time, so the form is paused for now. Your message is ready to send by email.",
+    "unconfigured": "The form can’t send messages right now, but your message is ready to send by email.",
     "openMail": "Open it in your email app",
     "orWrite": "Or write to {email} directly.",
     "privacy": "We use these details only to reply to you. See our <link>privacy policy</link>.",
@@ -743,7 +744,7 @@
       "ready": "Ready to send",
       "answered": "{count} of 5 answered",
       "start": "Start anywhere",
-      "hint": "Name, email and a few lines are all we need."
+      "hint": "Name, email, and a few lines are all we need."
     }
   },
   "visuals": {
@@ -790,19 +791,19 @@
       "steps": [
         {
           "title": "Choose a service",
-          "body": "Clients open the booking link from a bio, a Google profile or a website, and pick what they need."
+          "body": "Clients open the booking link from a bio, a Google profile, or a website, and pick what they need."
         },
         {
           "title": "Pick a free time",
-          "body": "Only real free slots show, worked out from each person's hours and existing bookings."
+          "body": "Only real free slots show, worked out from each person’s hours and existing bookings."
         },
         {
           "title": "Booked",
-          "body": "The booking is confirmed straight away. On paid plans it lands in Google Calendar, with a Google Meet link if the service is online."
+          "body": "The booking is confirmed right away. On paid plans it lands in Google Calendar, with a Google Meet link if the service is online."
         },
         {
           "title": "Reminded",
-          "body": "Email 24 hours and 1 hour before, and WhatsApp on paid plans, so nobody has to chase."
+          "body": "Email 24 hours and 1 hour before, and WhatsApp on paid plans, so nobody has to follow up."
         }
       ],
       "business": "Studio Lumière",
@@ -811,7 +812,7 @@
       "choose": "Choose a service",
       "services": [
         {
-          "name": "Cut and blow-dry",
+          "name": "Cut and blowout",
           "time": "1 hr"
         },
         {
@@ -819,11 +820,11 @@
           "time": "2 hr 30 min"
         },
         {
-          "name": "Men's cut",
+          "name": "Men’s cut",
           "time": "30 min"
         },
         {
-          "name": "Colour refresh",
+          "name": "Color refresh",
           "time": "1 hr 30 min"
         }
       ],
@@ -837,7 +838,7 @@
         {
           "channel": "Email",
           "when": "Mon 9:30",
-          "text": "Reminder: Cut and blow-dry tomorrow at 9:30."
+          "text": "Reminder: Cut and blowout tomorrow at 9:30."
         },
         {
           "channel": "WhatsApp",
@@ -887,7 +888,7 @@
       "week": "Week {n}",
       "monitoring": "Monitoring",
       "checks": "All checks passing",
-      "monitoringNote": "Response time, errors and backups, with alerts when something drifts."
+      "monitoringNote": "Response time, errors, and backups, with alerts when something drifts."
     },
     "week": {
       "days": [
@@ -907,7 +908,7 @@
       "stages": [
         {
           "k": "Task",
-          "v": "Summarise this support ticket"
+          "v": "Summarize this support ticket"
         },
         {
           "k": "Context",
@@ -979,7 +980,7 @@
           ]
         }
       ],
-      "note": "Every row of data carries its team. A request from <b>{team}</b> only ever sees {team}'s data.",
+      "note": "Every row of data carries its team. A request from <b>{team}</b> only ever sees {team}’s data.",
       "caption": "Illustration · one request through the platform"
     },
     "apps": {
@@ -1036,13 +1037,13 @@
         "that runs itself."
       ],
       "disclaimerBold": "SkedEz is our own product, not client work.",
-      "disclaimer": "We show it because it's the one product we can open up completely: the decisions and the live app.",
+      "disclaimer": "We show it because it’s the one product we can open up completely: the decisions and the live app.",
       "problemEyebrow": "The problem",
       "problemTitle": [
         "Time lost to",
         "messages and no-shows."
       ],
-      "flowEyebrow": "From the client's side",
+      "flowEyebrow": "From the client’s side",
       "flowTitle": [
         "A booking in",
         "four steps."
@@ -1052,14 +1053,14 @@
         "Everything a small",
         "business needs to be booked."
       ],
-      "howEyebrow": "How it's built",
+      "howEyebrow": "How it’s built",
       "howTitle": [
         "Decisions that",
         "keep it running."
       ],
       "stackEyebrow": "Stack",
       "stackTitle": "What it runs on",
-      "stackNote": "How a booking moves from the client's screen to a reminder. The highlight follows one through.",
+      "stackNote": "How a booking moves from the client’s screen to a reminder. The highlight follows one through.",
       "liveEyebrow": "Live today",
       "liveTitle": [
         "Three plans,",
@@ -1099,14 +1100,14 @@
     },
     "process": {
       "title": "Process",
-      "description": "How StationByte works: discover, design, build and operate, with weekly releases, three ways to engage, and code and accounts that are yours from day one.",
+      "description": "How StationByte works: discover, design, build, and operate, with weekly releases, three ways to engage, and code and accounts that are yours from day one.",
       "ogAlt": "Stacks of ceramic tiles growing into a full grid, beside the words From idea to running",
       "eyebrow": "How we work",
       "heading": [
         "From idea",
         "to running."
       ],
-      "lede": "You get a working link early, not a status report. Every stage ends with something you can use, and you can stop after any of them with everything we've made.",
+      "lede": "You get a working link early, not a status report. Every stage ends with something you can use, and you can stop after any of them with everything we’ve made.",
       "waysLink": "Ways to work with us",
       "stage": "Stage {n}",
       "happens": "What happens",
@@ -1117,15 +1118,15 @@
         "A rhythm you",
         "can plan around."
       ],
-      "weekNote": "The same three moments every week, so you always know what's happening without asking.",
-      "figAlt": "Four stacks of off-white ceramic tiles growing from one tile to a full grid with a blue tile in the centre",
+      "weekNote": "The same three moments every week, so you always know what’s happening without asking.",
+      "figAlt": "Four stacks of off-white ceramic tiles growing from one tile to a full grid with a blue tile in the center",
       "figCaption": "Fig. 03 · Every stage adds to the byte",
       "waysEyebrow": "Ways to work with us",
       "waysTitle": [
         "Three shapes,",
         "one team."
       ],
-      "waysNote": "A discovery sprint is the usual first step. Every proposal is written, with scope, timeline and price agreed before work starts.",
+      "waysNote": "A discovery sprint is the usual first step. Every proposal is written, with scope, timeline, and price agreed before work starts.",
       "fits": "Fits when",
       "how": "How it works",
       "agreementsEyebrow": "Working agreements",
@@ -1140,14 +1141,14 @@
     },
     "studio": {
       "title": "Studio",
-      "description": "StationByte is a small software studio founded by Pablo Italo, a senior AI and full-stack engineer. The people you talk to are the people who write your code.",
+      "description": "StationByte is a small software studio founded by Pablo Italo, a senior AI and full-stack engineer. The people you talk to write your code.",
       "ogAlt": "Ceramic tiles in morning light, one blue, beside the words Small studio. Senior hands.",
       "eyebrow": "Studio",
       "heading": [
         "Small studio.",
         "Senior hands."
       ],
-      "lede": "StationByte LLC is a software studio. We design, build and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and we run a product of our own, <link>SkedEz</link>.",
+      "lede": "StationByte LLC is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and we run a product of our own, <link>SkedEz</link>.",
       "videoAlt": "Off-white ceramic tiles stacked in a grid under morning window light, one blue tile on the tallest stack",
       "figCaption": "Fig. 02 · Morning light, one blue",
       "howEyebrow": "How we work",
@@ -1158,7 +1159,7 @@
       "fullProcess": "The full process",
       "founderEyebrow": "Founder",
       "portraitAlt": "Portrait of Pablo Italo",
-      "trackRecord": "Pablo's track record",
+      "trackRecord": "Pablo’s track record",
       "projectsNote": "Projects Pablo led, built or worked on, as listed on pabloitalo.com.",
       "companyEyebrow": "The company",
       "companyTitle": [
@@ -1175,17 +1176,17 @@
     },
     "contact": {
       "title": "Start a project",
-      "description": "Tell StationByte what you're building. Use the form or email contact@stationbyte.com; we reply within 48 hours, in your language.",
-      "ogAlt": "Ceramic tiles with the blue one in the last slot, beside the words Tell us what you're building",
+      "description": "Tell StationByte what you’re building. Use the form or email contact@stationbyte.com; we reply within 48 hours, in your language.",
+      "ogAlt": "Ceramic tiles with the blue one in the last slot, beside the words Tell us what you’re building",
       "eyebrow": "Start a project",
       "heading": [
         "Tell us what",
-        "you're building."
+        "you’re building."
       ],
       "lede": "A few lines are enough to start, in whichever language you prefer. We reply within 48 hours, and the person who answers is an engineer, not a salesperson.",
       "videoAlt": "Eight off-white ceramic tiles in a grid on linen, a blue tile settling into the one open slot",
-      "ratherEmail": "Rather email?",
-      "emailTip": "Include what you're building, where it stands today, and when you need it.",
+      "ratherEmail": "Prefer email?",
+      "emailTip": "Include what you’re building, where it stands today, and when you need it.",
       "whatNext": "What happens next",
       "steps": [
         {
@@ -1194,18 +1195,18 @@
         },
         {
           "title": "We talk",
-          "body": "A call about what you're building, where it stands and what done looks like."
+          "body": "A call about what you’re building, where it stands, and what done looks like."
         },
         {
           "title": "You get a proposal",
-          "body": "In writing: scope, timeline and price. Usually a discovery sprint first."
+          "body": "In writing: scope, timeline, and price. Usually a discovery sprint first."
         }
       ],
       "notReady": "Not ready to talk yet? See <process>how we work</process> or <product>a product we built</product>."
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "How StationByte LLC collects, uses and protects personal data on stationbyte.com and when you contact us.",
+      "description": "How StationByte LLC collects, uses, and protects personal data on stationbyte.com, and when you contact us or ask for a proposal.",
       "ogAlt": "The StationByte tile mark beside the words Your data, kept small",
       "current": "Privacy",
       "eyebrow": "Privacy policy · Updated {date}",
@@ -1213,45 +1214,45 @@
         "Your data,",
         "kept small."
       ],
-      "lede": "We collect only what we need to reply to you and to run this site. No cookies, no analytics, no tracking.",
+      "lede": "We collect only what we need to reply to you, bill you, and run this site. No cookies, no analytics, no tracking.",
       "onThisPage": "On this page",
       "translationNote": "",
       "sections": {
         "who": {
           "title": "Who we are",
-          "p1": "This website is run by StationByte LLC (“StationByte”, “we”). We are the controller of the personal data described here. For anything about this policy or your data, write to <mail>contact@stationbyte.com</mail>."
+          "p1": "This website is run by StationByte LLC (“StationByte,” “we”). We are the controller of the personal data described here. For anything about this policy or your data, write to <mail>contact@stationbyte.com</mail>."
         },
         "collect": {
           "title": "What we collect",
-          "p1": "<b>When you contact us.</b> If you use the <form>project form</form> or email us, we receive your name, email address, what you're building, a budget range if you choose one, your message, and anything else you decide to include.",
-          "p2": "<b>When you visit.</b> Like most websites, our server records standard technical details for each request: IP address, browser and device type, the page requested and the time. We don't use them to identify you.",
-          "p3": "<b>Cookies and tracking.</b> This site sets no cookies and uses no analytics, advertising or tracking tools. Fonts, images and video are served from our own server. If you choose a language or close the language suggestion bar, your browser remembers that choice in its own storage; it is never sent to us."
+          "p1": "<b>When you contact us.</b> If you use the <form>project form</form> or email us, we receive your name, email address, what you’re building, a budget range if you choose one, your message, and anything else you decide to include. If you message us on WhatsApp, we receive the number you write from and the content of your messages. WhatsApp is run by Meta Platforms, which processes those messages under its own privacy policy. <b>When you pay.</b> Card and bank payments are handled by Stripe, which processes those payment details directly. We receive only what we need to bill you and manage your subscription.",
+          "p2": "<b>When you visit.</b> Like most websites, our server records standard technical details for each request: IP address, browser and device type, the page requested, and the time. We don’t use them to identify you.",
+          "p3": "<b>Cookies and tracking.</b> This site sets no cookies and uses no analytics, advertising, or tracking tools. Fonts, images, and video are served from our own server. If you choose a language or a currency, or close the language suggestion bar, your browser remembers that choice in its own storage; it is never sent to us."
         },
         "use": {
           "title": "Why we use it, and on what basis",
           "i1": "<b>To reply and to prepare a proposal</b> you asked for: steps taken at your request before a possible contract (GDPR Art. 6(1)(b)).",
-          "i2": "<b>To deliver a project</b> if we work together: performance of our contract (Art. 6(1)(b)).",
+          "i2": "<b>To deliver a project and bill your plan</b> if we work together: performance of our contract (Art. 6(1)(b)).",
           "i3": "<b>To keep the site secure and working</b>, using server logs: our legitimate interest in protecting the site and its visitors (Art. 6(1)(f))."
         },
         "never": {
           "title": "What we never do",
-          "p1": "We don't sell your data, share it for advertising, add you to a newsletter, or use it to train AI models."
+          "p1": "We don’t sell your data, share it for advertising, add you to a newsletter, or use it to train AI models."
         },
         "share": {
           "title": "Who else handles it",
-          "p1": "Only the providers we need to run the site and answer you: our hosting provider, which stores server logs; our team chat (Slack), which receives project-form submissions; and our email provider, which stores the messages you send us. They process data on our instructions and may not use it for their own purposes.",
+          "p1": "Only the providers we need to run the site and answer you: our hosting provider, which stores server logs; our team chat (Slack), which receives project-form submissions; our email provider, which stores the messages you send us by email; Meta Platforms, which runs WhatsApp and carries the messages you send us there; and Stripe, which handles card and bank payments. Our hosting, chat, and email providers process data on our instructions and may not use it for their own purposes. Meta and Stripe process the data described above under their own privacy policies.",
           "p2": "Your data may be processed outside the country where you live. Where the law requires it, we use the safeguards it provides, such as standard contractual clauses."
         },
         "keep": {
           "title": "How long we keep it",
-          "i1": "Enquiries that don't lead to a project: deleted within 12 months of our last message.",
+          "i1": "Inquiries that don’t lead to a project: deleted within 12 months of our last message.",
           "i2": "Client correspondence: for as long as the work and any legal record-keeping duties require.",
           "i3": "Server logs: only as long as needed to keep the site secure, then deleted."
         },
         "rights": {
           "title": "Your rights",
-          "p1": "You can ask us to access, correct, delete or export your data, to restrict how we use it, or object to our use of it. Email <mail>contact@stationbyte.com</mail> and we'll answer within one month. We may need to confirm it's you before acting.",
-          "p2": "If you're in the EU, the UK or another country with data-protection law, you can also complain to your local data-protection authority. We'd appreciate the chance to fix it first."
+          "p1": "You can ask us to access, correct, delete, or export your data, to restrict how we use it, or object to our use of it. Email <mail>contact@stationbyte.com</mail> and we’ll answer within one month. We may need to confirm it’s you before acting.",
+          "p2": "If you’re in the EU, the UK, or another country with data-protection law, you can also complain to your local data-protection authority. We’d appreciate the chance to fix it first."
         },
         "security": {
           "title": "Security",
@@ -1259,11 +1260,91 @@
         },
         "children": {
           "title": "Children",
-          "p1": "This site is for businesses. It isn't aimed at children, and we don't knowingly collect their data."
+          "p1": "This site is for businesses. It isn’t aimed at children, and we don’t knowingly collect their data."
         },
         "changes": {
           "title": "Changes",
-          "p1": "If we change how we handle data, we'll update this page and the date at the top."
+          "p1": "If we change how we handle data, we’ll update this page and the date at the top."
+        }
+      }
+    },
+    "terms": {
+      "title": "Terms of Service and legal notice",
+      "description": "The terms for StationByte websites: plans, 12-month minimum, billing, cancellation, and who we are. StationByte LLC, Delaware, run from Barcelona.",
+      "ogAlt": "The StationByte tile mark beside the words The terms, in plain words",
+      "current": "Terms",
+      "eyebrow": "Terms of Service · Updated {date}",
+      "heading": [
+        "The terms,",
+        "in plain words."
+      ],
+      "lede": "What you get, what you pay, and what happens if either of us stops. This page is also our legal notice.",
+      "onThisPage": "On this page",
+      "translationNote": "",
+      "sections": {
+        "provider": {
+          "title": "Who we are",
+          "p1": "This service is provided by StationByte LLC (“StationByte,” “we”), a limited liability company organized in Delaware, USA. It is operated from Barcelona, Spain, by Pablo Italo.",
+          "p2": "Contact: <mail>contact@stationbyte.com</mail>. We reply within 48 hours. This page is also our legal notice."
+        },
+        "service": {
+          "title": "The service",
+          "p1": "We build, host, and maintain a website for your business. You choose a plan: Essential (your site at an address on stationbyte.com), Professional (your own domain, registered in your name, renewal included), or the Complete pack (Professional, plus a one-time fee for a logo and brand identity, a Google Business Profile setup, and 3 extra pages).",
+          "p2": "<link>The websites page</link> shows the plans, prices, and what each includes. The plan you confirm with us on WhatsApp or by email is the one that applies. We aim to put your site live within 48 business hours of receiving your logo and photos. This is a target, not a guarantee."
+        },
+        "term": {
+          "title": "Minimum term and cancellation",
+          "p1": "Each plan has a minimum term of 12 months. The term starts with your first monthly payment. After it ends, the plan continues month to month and you can cancel at any time.",
+          "p2": "If you cancel during the 12-month minimum term, the remaining months of that term are still due. You can pay them as one amount, or pay the remaining months in monthly installments.",
+          "p3": "There is no setup fee for the website itself.",
+          "p4": "To cancel, write to us at <mail>contact@stationbyte.com</mail> or on WhatsApp. Cancelling takes effect at the end of the month you cancel in."
+        },
+        "billing": {
+          "title": "Prices and payment",
+          "p1": "The monthly fee is paid by card or automatic bank payment, once a month. Your first monthly payment is due only after your site is live and you have approved it. If you don’t approve the site, you owe no monthly fee, and any extras you have paid are refunded.",
+          "p2": "Prices are shown in US dollars, euros, pounds, or Brazilian reais. We invoice from StationByte LLC (USA). Business customers in the EU and the UK account for VAT themselves under the reverse charge. In the US, sales tax may apply depending on your state. In Brazil, your bank or card may add IOF on international payments. Your accountant can confirm what applies to you.",
+          "p3": "We offer this service to businesses and self-employed professionals, not to consumers."
+        },
+        "extras": {
+          "title": "Extras",
+          "p1": "Extras are things you choose on top of your plan: extra pages, a second language, a Google profile setup, or a brand identity. Each extra is a one-time payment. It never changes your monthly fee.",
+          "p2": "You pay for an extra before we start that work. If you don’t approve the site, the extras you paid are refunded. Once you approve the site, extras are not refunded."
+        },
+        "content": {
+          "title": "Your content",
+          "p1": "You send us your logo, photos, text, services, and the areas you serve. You are responsible for what you send.",
+          "p2": "You confirm that you own it or have the right to use it, including logos and photos, and that it is lawful and does not infringe anyone’s rights. If someone makes a claim about content you provided, you are responsible for it."
+        },
+        "changes": {
+          "title": "Changes to your site",
+          "p1": "Your plan includes one small change a month: updating some text, a price, your business hours, or a few photos. Bigger changes, such as a new page, are extras."
+        },
+        "stop": {
+          "title": "If payments stop",
+          "p1": "If you stop paying, your site goes offline.",
+          "p2": "With Professional or the Complete pack, the domain is registered in your name and stays yours. We send you your text and photos so you can use them anywhere.",
+          "p3": "An Essential address (yourbusiness.stationbyte.com) belongs to us and stops working when the site goes offline.",
+          "p4": "Stopping payments is not the same as cancelling. During the minimum term, the remaining months are still due, as described above."
+        },
+        "ip": {
+          "title": "Intellectual property",
+          "p1": "You keep all rights to your content, your logo, and your business name. If we design your logo or brand identity as an extra, you own the final files once the extra is paid.",
+          "p2": "We keep the rights to the website’s code, templates, designs, and tools, which we also use for other customers. While your plan is active, you may use the website for your business. This permission ends when the plan ends."
+        },
+        "liability": {
+          "title": "Warranty and liability",
+          "p1": "We build and run the service with care, but we provide it “as is.” We do not promise that the site will be error-free or always available, or that it will bring you a certain number of customers, search rankings, or sales. Google decides whether to verify your Google profile.",
+          "p2": "As far as the law allows, our total liability for any claim is limited to the amount you paid us in the 12 months before the claim. We are not liable for indirect losses, such as lost profit, lost business, or lost data.",
+          "p3": "Nothing in these terms limits liability that the law does not allow us to limit."
+        },
+        "law": {
+          "title": "Governing law",
+          "p1": "These terms are governed by the laws of the State of Delaware, USA, without prejudice to any mandatory consumer rights.",
+          "p2": "If something goes wrong, write to <mail>contact@stationbyte.com</mail> first. We would rather solve it with you directly."
+        },
+        "updates": {
+          "title": "Changes to these terms",
+          "p1": "We may update these terms. The date at the top shows the latest version. If a change affects a plan you already have, we tell you by email before it applies."
         }
       }
     },
@@ -1271,8 +1352,304 @@
       "title": "Page not found",
       "eyebrow": "Error 404",
       "heading": "This slot is empty.",
-      "body": "The page you asked for isn't here. It may have moved when we rebuilt the site.",
+      "body": "The page you asked for isn’t here. It may have moved when we rebuilt the site.",
       "back": "Back to the homepage"
+    },
+    "websites": {
+      "title": "Websites for contractors and local businesses",
+      "description": "A professional website for your business with no hidden fees. Your logo, colors, and photos, live in 48 hours. From $29 a month.",
+      "ogAlt": "A local remodeling company’s website on a laptop and a phone",
+      "current": "Websites",
+      "eyebrow": "Websites for local businesses",
+      "heading": [
+        "Your website.",
+        "No hidden fees."
+      ],
+      "lede": "We build it with your logo, photos, and services and have it live in 48 hours. You just pay a monthly fee that covers hosting, maintenance, and one change every month.",
+      "ctaPrimary": "Yes, build my website",
+      "ctaNote": "Opens WhatsApp. No obligation: your first monthly payment is due only after you approve your site.",
+      "ctaPrices": "See prices",
+      "chips": [
+        "No hidden fees",
+        "Live in 48 hrs",
+        "From {price}/month"
+      ],
+      "waOpens": "(opens WhatsApp)",
+      "tradesLabel": "Made for",
+      "trades": [
+        "CONTRACTORS",
+        "PLUMBERS",
+        "ELECTRICIANS",
+        "PAINTERS",
+        "AND MORE"
+      ],
+      "demoBadge": "Example",
+      "demoDesktopAlt": "Example website for a remodeling company, on a laptop",
+      "demoPhoneAlt": "The same example website on a phone",
+      "promisesLabel": "Our promises",
+      "promises": [
+        {
+          "title": "No hidden fees",
+          "body": "Every price is shown before you choose. Your first monthly payment isn’t due until your site is live and you’ve approved it."
+        },
+        {
+          "title": "Live in 48 hours",
+          "body": "48 business hours from when we get your logo and photos. If we design your logo, the site goes live once you approve it."
+        },
+        {
+          "title": "Your own domain",
+          "body": "Included with Professional and the pack, registered in your name. If you ever leave, you keep it."
+        },
+        {
+          "title": "One person, on WhatsApp",
+          "body": "You always deal with the same person. No call centers."
+        }
+      ],
+      "gallery": {
+        "eyebrow": "Examples",
+        "title": [
+          "Pick a look.",
+          "We make it yours."
+        ],
+        "lede": "Three designs per trade, ready to customize with your name, logo, colors, and photos. Shown as they look on a MacBook and an iPhone.",
+        "tabsLabel": "Examples by trade",
+        "tabs": {
+          "reformas": "Remodeling",
+          "fontaneria": "Plumbing",
+          "electricidad": "Electrical",
+          "pintura": "Painting"
+        },
+        "design": "Design {n}",
+        "viewDemo": "See the live demo",
+        "newTab": "(opens in a new tab)",
+        "altMac": "{trade} example website, design {n}, on a MacBook",
+        "altPhone": "{trade} example website, design {n}, on an iPhone",
+        "note": "Sample businesses, text, and photos."
+      },
+      "founder": {
+        "eyebrow": "Who’s behind it",
+        "title": [
+          "There’s a person behind this,",
+          "not a platform."
+        ],
+        "body": "I’m Pablo, a web developer in Barcelona. I started this service so a plumber, a painter, or a remodeling contractor can have a good website without paying a big setup fee. You message me on WhatsApp and I answer personally.",
+        "name": "Pablo Italo",
+        "role": "Web developer · Barcelona",
+        "cta": "Message me on WhatsApp",
+        "photoAlt": "Pablo Italo, founder of StationByte"
+      },
+      "plansEyebrow": "Plans",
+      "plansTitle": [
+        "Pick a plan.",
+        "Upgrade anytime."
+      ],
+      "plansLede": "Every plan uses your own branding: your logo, colors, and photos. What changes is the web address and what’s included.",
+      "perMonth": "/month",
+      "plusOnce": "+ {amount} one-time",
+      "separately": "Bought separately: {amount} · you save {saving}",
+      "recommended": "Recommended",
+      "recommendedWhy": "For {amount} more, your own domain.",
+      "planFooter": "12-month minimum, then month to month. No hidden fees. If you cancel during the first 12 months, you pay the remaining months in monthly installments. Billed monthly.",
+      "currencyLabel": "Currency",
+      "currencyNotes": {
+        "EUR": "Final prices in euros, invoiced by StationByte LLC (USA). Businesses in the EU account for VAT themselves under the reverse charge.",
+        "BRL": "Final prices in Brazilian reais, invoiced by StationByte LLC (USA). Your bank or card may add IOF on international payments.",
+        "USD": "Prices in US dollars, invoiced by StationByte LLC. Sales tax may apply depending on your state.",
+        "GBP": "Final prices in pounds, invoiced by StationByte LLC (USA). UK businesses account for VAT themselves under the reverse charge."
+      },
+      "plans": {
+        "essential": {
+          "name": "Essential",
+          "for": "Get online fast, for the lowest cost.",
+          "address": "yourbusiness.stationbyte.com",
+          "features": [
+            "Full website with your logo, colors, and photos",
+            "Call and WhatsApp buttons",
+            "Estimate request form",
+            "Hosting, SSL certificate, and legal pages",
+            "One small change every month"
+          ],
+          "cta": "Choose Essential"
+        },
+        "professional": {
+          "name": "Professional",
+          "for": "Your own domain, registered in your name.",
+          "address": "yourbusiness.com",
+          "features": [
+            "Everything in Essential",
+            "Your own domain, in your name",
+            "Domain renewal included",
+            "More credibility on business cards, trucks, and estimates"
+          ],
+          "cta": "Choose Professional"
+        },
+        "complete": {
+          "name": "Complete pack",
+          "for": "Same monthly price as Professional, plus a one-time {amount} for a logo, your Google profile, and 3 pages.",
+          "address": "yourbusiness.com",
+          "features": [
+            "Everything in Professional",
+            "Brand identity: logo, colors, and fonts",
+            "Google Business Profile setup",
+            "3 extra pages, one per service"
+          ],
+          "cta": "Choose the pack"
+        }
+      },
+      "extrasEyebrow": "Extras",
+      "extrasTitle": [
+        "Add what you need.",
+        "Pay once."
+      ],
+      "extrasLede": "Extras are a one-time payment. They never raise your monthly fee.",
+      "extras": {
+        "page": {
+          "name": "Extra page",
+          "body": "A dedicated page for one service, like “Bathroom remodeling in Austin.” It helps you show up when people search for that service.",
+          "unit": "per page"
+        },
+        "language": {
+          "name": "Second language",
+          "body": "Your whole website in Spanish or another language, with a language switcher.",
+          "unit": "per language"
+        },
+        "google": {
+          "name": "Google profile",
+          "body": "We complete your Google Maps profile: categories, services, hours, service areas, photos, links to your website and WhatsApp, and a link and QR code for reviews. Verification is up to Google.",
+          "unit": "one-time setup"
+        },
+        "brand": {
+          "name": "Brand identity",
+          "body": "No logo yet? Two or three logo options, one round of revisions, a color palette, and fonts. You get the files, and your website is built on them.",
+          "unit": "for businesses without a logo"
+        }
+      },
+      "calc": {
+        "plan": "Plan",
+        "extras": "One-time extras",
+        "pages": "Extra pages",
+        "languages": "Extra languages",
+        "add": "Add one",
+        "remove": "Remove one",
+        "included": "Included",
+        "packPagesNote": "3 included in the pack",
+        "summary": "Your quote",
+        "once": "One-time",
+        "onceNone": "Only if you add extras",
+        "onceSome": "Paid before we start",
+        "monthly": "Monthly fee",
+        "monthlyNote": "12-month minimum, then month to month",
+        "packLine": "Complete pack",
+        "cta": "Get this quote on WhatsApp"
+      },
+      "stepsEyebrow": "How it works",
+      "stepsTitle": [
+        "From example",
+        "to live site."
+      ],
+      "stepsPause": "Pause",
+      "stepsPlay": "Play",
+      "stepsVisual": {
+        "chatFrom": "Pablo · StationByte",
+        "chatText": "Here’s the example we made for your business:",
+        "time": "48 hrs",
+        "chatReply": "Looks great. Let’s do it.",
+        "files": [
+          "Logo",
+          "Photos",
+          "Services",
+          "Areas"
+        ],
+        "live": "Live",
+        "care": [
+          "Hosting and security",
+          "Monthly change",
+          "Backups"
+        ]
+      },
+      "steps": [
+        {
+          "title": "See your example",
+          "body": "We send you an example website made for your business. No commitment."
+        },
+        {
+          "title": "Say yes on WhatsApp",
+          "body": "Send your logo, a few photos of your work, your services, and the areas you serve."
+        },
+        {
+          "title": "Live in 48 hours",
+          "body": "We tailor it to your brand and launch it. You get a link to share."
+        },
+        {
+          "title": "We take care of it",
+          "body": "Hosting, security, and one change a month. Add extras anytime."
+        }
+      ],
+      "faqEyebrow": "Questions",
+      "faqTitle": [
+        "Straight answers,",
+        "no fine print."
+      ],
+      "faq": [
+        {
+          "q": "Is there a minimum term?",
+          "a": "Yes, 12 months. There are no setup fees for the website itself. After 12 months, you go month to month and can cancel any time. If you cancel earlier, you pay the remaining months in monthly installments."
+        },
+        {
+          "q": "What if I don’t like it?",
+          "a": "Your first monthly payment is due only after your site is live and you’ve approved it. If you don’t approve it, you never start paying the monthly fee, and any extras you paid are refunded. Once you approve the site, extras are not refunded."
+        },
+        {
+          "q": "Is the domain mine?",
+          "a": "With Professional and the Complete pack, yes. It’s registered in your name, and we pay the renewal while you’re on the plan. If you ever leave, you take it with you."
+        },
+        {
+          "q": "Can I start on Essential and move to Professional?",
+          "a": "Yes, anytime, at no cost. It’s the same website: we connect your domain, and the old address redirects to the new one."
+        },
+        {
+          "q": "What counts as one small change a month?",
+          "a": "Updating some text, a price, your business hours, or a few photos. Bigger changes, like a new page, are extras."
+        },
+        {
+          "q": "What do I need to send you?",
+          "a": "Your logo if you have one, a few photos of your work, your list of services, and the areas you serve. No logo? We can design one."
+        },
+        {
+          "q": "Is tax added on top?",
+          "a": "In the US, sales tax may apply depending on your state. Otherwise, prices are final: in the EU and the UK, businesses account for VAT themselves under the reverse charge, and in Brazil your bank may add IOF. We invoice from StationByte LLC, a US company. Your accountant can confirm what applies to you."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "The monthly fee is paid by card or automatic bank payment. The first one is due after your site is live and approved. Extras are paid once, before we start that work."
+        },
+        {
+          "q": "What happens to my site if I stop paying?",
+          "a": "The site goes offline, but the domain stays yours, and we send you your text and photos so you can use them anywhere."
+        },
+        {
+          "q": "Who are you?",
+          "a": "StationByte is a small software studio run by Pablo Italo, a developer based in Barcelona. We invoice from StationByte LLC, our US company."
+        },
+        {
+          "q": "Are there hidden fees?",
+          "a": "No. Every price is shown before you choose. The only one-time amounts are the extras you pick, including the Complete pack’s one-time fee, which you see on its card and in your quote."
+        }
+      ],
+      "wa": {
+        "hero": "Hi, I saw the example website and I’d like one of my own. My business: ",
+        "plan": "Hi, I’m interested in {plan} for my business: ",
+        "quote": "Hi, I’d like this quote: {summary}. My business: ",
+        "sticky": "Hi, I’d like my website. My business: "
+      },
+      "sticky": "From {price}/month · no hidden fees",
+      "stickyCta": "Get my site",
+      "closingTitle": [
+        "Want yours live",
+        "this week?"
+      ],
+      "closingBody": "Say yes on WhatsApp and we’ll ask for whatever’s missing. No hidden fees.",
+      "termsLink": "Terms of Service"
     }
   },
   "schema": {
@@ -1289,12 +1666,12 @@
     "whatYouGet": "{title}: what you get"
   },
   "llms": {
-    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site's languages.",
+    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). It also builds websites for local businesses, on a monthly plan with no hidden fees, plus optional one-time extras. Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site’s languages.",
     "pages": "Pages",
     "homeLink": "Home",
-    "home": "what the studio does, selected work, services, process, studio and contact.",
-    "work": "SkedEz, the studio's own product, and how to see work close to yours.",
-    "skedez": "problem, what was built, how it is engineered, stack and live plans.",
+    "home": "what the studio does, selected work, services, process, studio, and contact.",
+    "work": "SkedEz, the studio’s own product, and how to see work close to yours.",
+    "skedez": "problem, what was built, how it is engineered, stack, and live plans.",
     "services": "the four services and what each delivers.",
     "process": "discover, design, build, operate; the weekly rhythm; ways to engage; working agreements.",
     "studio": "how the studio works and who it is.",
@@ -1303,7 +1680,6 @@
     "fullText": "Full text for language models",
     "sitemap": "Sitemap",
     "languages": "Other languages",
-    "languagesNote": "The same site in other languages:",
     "whatYouGet": "What you get:",
     "approach": "How it is approached:",
     "questions": "Questions buyers ask:",
@@ -1316,7 +1692,7 @@
     "howItWorks": "How it works:",
     "agreements": "Working agreements:",
     "workHeading": "Work: SkedEz case study",
-    "skedezIntro": "URL: {url}. Live at {live}. SkedEz is the studio's own product, not client work.",
+    "skedezIntro": "URL: {url}. Live at {live}. SkedEz is the studio’s own product, not client work.",
     "built": "What was built:",
     "notes": "Engineering notes:",
     "plans": "Plans (as published on skedez.com):",

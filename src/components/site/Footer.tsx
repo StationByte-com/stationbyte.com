@@ -6,7 +6,7 @@ import { nav, services, site } from "@/content/site";
 import type { Locale } from "@/i18n/locales";
 import { LanguageList } from "./LanguageSwitcher";
 
-const linkClass = "text-paper transition-colors hover:text-signal-ink";
+const linkClass = "inline-flex min-h-6 items-center text-paper transition-colors hover:text-signal-ink";
 
 export default async function Footer({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale });
@@ -61,7 +61,8 @@ export default async function Footer({ locale }: { locale: Locale }) {
             © {year} {site.legalName}
           </span>
           <div className="flex flex-wrap gap-6">
-            <Link href="/privacy" className="transition-colors hover:text-paper">{t("nav.privacy")}</Link>
+            <Link href="/terms" className="inline-flex min-h-6 items-center transition-colors hover:text-paper">{t("nav.terms")}</Link>
+            <Link href="/privacy" className="inline-flex min-h-6 items-center transition-colors hover:text-paper">{t("nav.privacy")}</Link>
             <span aria-hidden="true" className="eyebrow text-[11px] text-fog/80">{t("footer.tagline")}</span>
           </div>
         </div>

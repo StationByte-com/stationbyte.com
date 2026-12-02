@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "StationByte · Softwareontwikkeling voor AI, SaaS en apps",
-    "description": "StationByte is een softwarestudio. We ontwerpen, bouwen en beheren AI-functies, SaaS-platforms en web- en mobiele apps, van eerste prototype tot productie.",
-    "ogAlt": "StationByte: acht glazen tegels in een raster, de middelste licht blauw op"
+    "description": "Softwarestudio voor AI-functies, SaaS-platforms en web- en mobiele apps. We ontwerpen, bouwen en beheren ze, van eerste prototype tot productie.",
+    "ogAlt": "StationByte: we bouwen software die live gaat. AI-producten, SaaS-platforms, web- en mobiele apps."
   },
   "common": {
     "startProject": "Start een project",
@@ -40,7 +40,8 @@
     "process": "Werkwijze",
     "studio": "Studio",
     "contact": "Contact",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "terms": "Voorwaarden"
   },
   "header": {
     "homeLabel": "StationByte homepage",
@@ -91,7 +92,7 @@
         "Producten die we",
         "bouwen en beheren."
       ],
-      "lede": "Ons eigen product draait in productie. Dat bepaalt hoe we voor klanten bouwen.",
+      "lede": "We draaien ons eigen product in productie. Dat bepaalt hoe we voor klanten bouwen.",
       "cardLabel": "Lees de SkedEz-case",
       "desktopAlt": "Homepage van SkedEz met de tekst “Clients book you 24/7. You just show up.”",
       "mobileAlt": "SkedEz op een telefoon met de tekst “Clients book you 24/7. You just show up.”",
@@ -113,8 +114,8 @@
         }
       ],
       "clientEyebrow": "Klantwerk",
-      "clientTitle": "Werk zoals het jouwe, in een call.",
-      "clientBody": "De eerdere projecten van Pablo staan op de Studio-pagina. Vertel wat je bouwt, dan lopen we de projecten met je door die er het dichtst bij liggen.",
+      "clientTitle": "Vergelijkbaar werk laten we zien in een call.",
+      "clientBody": "Pablo’s eerdere projecten staan op de Studio-pagina. Vertel wat je bouwt, dan lopen we samen de projecten door die er het meest op lijken.",
       "clientCta": "Vraag naar vergelijkbaar werk"
     },
     "puzzle": {
@@ -168,9 +169,9 @@
       "Na de lancering blijven we erbij."
     ],
     "principleNotes": [
-      "Geen tussenlaag tussen jou en het werk. Vragen gaan naar degene die ze kan beantwoorden.",
-      "Wijzigingen gaan in kleine stukken live die je kunt nalopen, dus niets groots komt als verrassing.",
-      "De lancering is het begin van het leven van een product, dus we plannen ook wat daarna komt."
+      "Geen tussenlaag tussen jou en het werk. Vragen gaan rechtstreeks naar wie ze kan beantwoorden.",
+      "Wijzigingen gaan in kleine stukjes live die je kunt nalopen. Zo krijg je nooit een grote verrassing.",
+      "Met de lancering begint een product pas, dus we plannen ook wat daarna komt."
     ]
   },
   "process": {
@@ -182,7 +183,7 @@
         "get": [
           "Een uitgeschreven scope met succescriteria",
           "De risico’s, en hoe we ze verkleinen",
-          "Een planning en een inschatting"
+          "Een planning en een begroting"
         ],
         "need": "Tijd met degene die beslist, toegang tot bestaande systemen en data, en een paar echte gebruikers om mee te praten."
       },
@@ -269,7 +270,7 @@
   "founder": {
     "role": "Oprichter · AI- en full-stack engineer",
     "jobTitle": "Oprichter, AI- en full-stack engineer",
-    "bio": "Pablo is senior AI- en full-stack engineer, hands-on tech lead en CTO. Hij richtte StationByte op om producten te bouwen zoals hij zijn eigen producten bouwt: senior mensen aan het werk, elke week een release, en betrokken blijven na de lancering.",
+    "bio": "Pablo is senior AI- en full-stack engineer, hands-on tech lead en CTO. Hij richtte StationByte op om producten te bouwen zoals hij zijn eigen producten bouwt: senior mensen die zelf het werk doen, elke week een release, en betrokken blijven na de lancering.",
     "stats": [
       "projecten en productieplatforms",
       "gebruikers in totaal",
@@ -418,7 +419,7 @@
         },
         {
           "title": "Observability vóór de lancering",
-          "body": "Errors, logs en de belangrijkste metrics zijn gekoppeld voordat de eerste echte klanten binnenkomen."
+          "body": "Fouten, logs en de belangrijkste metrics zijn gekoppeld voordat de eerste echte klanten binnenkomen."
         }
       ],
       "proof": {
@@ -718,9 +719,9 @@
       "message": "Een zin of twee over wat je bouwt is genoeg.",
       "summary": "Een paar velden hebben nog aandacht nodig voordat we dit kunnen versturen."
     },
-    "failed": "Er ging iets mis bij het versturen van het formulier. Je bericht staat klaar, zodat je het ook per e-mail kunt versturen.",
-    "limited": "Dat zijn veel berichten in korte tijd, dus het formulier is even gepauzeerd. Je bericht staat klaar om per e-mail te versturen.",
-    "unconfigured": "Het formulier kan op dit moment geen berichten versturen, maar je bericht staat klaar om per e-mail te versturen.",
+    "failed": "Er ging iets mis bij het versturen. Je bericht staat klaar, zodat je het per e-mail kunt sturen.",
+    "limited": "Dat zijn veel berichten in korte tijd, dus het formulier staat even op pauze. Je bericht staat klaar om per e-mail te sturen.",
+    "unconfigured": "Het formulier kan nu geen berichten versturen, maar je bericht staat klaar om per e-mail te sturen.",
     "openMail": "Open het in je e-mailapp",
     "orWrite": "Of mail direct naar {email}.",
     "privacy": "We gebruiken deze gegevens alleen om je te antwoorden. Lees ons <link>privacybeleid</link>.",
@@ -823,7 +824,7 @@
           "time": "30 min"
         },
         {
-          "name": "Uitgroei kleuren",
+          "name": "Uitgroei bijkleuren",
           "time": "1 uur 30 min"
         }
       ],
@@ -887,7 +888,7 @@
       "week": "Week {n}",
       "monitoring": "Monitoring",
       "checks": "Alle checks geslaagd",
-      "monitoringNote": "Responstijd, errors en back-ups, met alerts als er iets afwijkt."
+      "monitoringNote": "Responstijd, fouten en back-ups, met alerts zodra er iets afwijkt."
     },
     "week": {
       "days": [
@@ -1027,7 +1028,7 @@
       ]
     },
     "skedez": {
-      "title": "Case SkedEz: online boekingssysteem",
+      "title": "Case SkedEz: online afspraken boeken",
       "ogAlt": "De homepage van SkedEz naast de woorden Afspraken die zichzelf regelen",
       "articleHeadline": "SkedEz: afspraken die zichzelf regelen",
       "eyebrow": "Case · Eigen product",
@@ -1140,7 +1141,7 @@
     },
     "studio": {
       "title": "Over de studio",
-      "description": "StationByte is een kleine softwarestudio, opgericht door Pablo Italo, senior AI- en full-stack engineer. De mensen met wie je praat, schrijven ook je code.",
+      "description": "StationByte is een kleine softwarestudio van Pablo Italo, senior AI- en full-stack engineer. De mensen met wie je praat, schrijven ook je code.",
       "ogAlt": "Keramische tegels in ochtendlicht, één blauw, naast de woorden Kleine studio. Senior vakwerk.",
       "eyebrow": "Studio",
       "heading": [
@@ -1158,7 +1159,7 @@
       "fullProcess": "De hele werkwijze",
       "founderEyebrow": "Oprichter",
       "portraitAlt": "Portret van Pablo Italo",
-      "trackRecord": "Het trackrecord van Pablo",
+      "trackRecord": "Pablo’s trackrecord",
       "projectsNote": "Projecten die Pablo leidde, bouwde of waaraan hij meewerkte, zoals vermeld op pabloitalo.com.",
       "companyEyebrow": "Het bedrijf",
       "companyTitle": [
@@ -1213,7 +1214,7 @@
         "Zo min mogelijk",
         "van je data."
       ],
-      "lede": "We verzamelen alleen wat we nodig hebben om je te antwoorden en deze site te laten draaien. Geen cookies, geen analytics, geen tracking.",
+      "lede": "We verzamelen alleen wat we nodig hebben om je te antwoorden, je te factureren en deze site te laten draaien. Geen cookies, geen analytics, geen tracking.",
       "onThisPage": "Op deze pagina",
       "translationNote": "Dit is een vertaling voor het gemak; als deze afwijkt van de Engelse versie, geldt de Engelse versie.",
       "sections": {
@@ -1223,14 +1224,14 @@
         },
         "collect": {
           "title": "Wat we verzamelen",
-          "p1": "<b>Als je contact met ons opneemt.</b> Als je het <form>projectformulier</form> gebruikt of ons mailt, ontvangen we je naam, je e-mailadres, wat je bouwt, een budgetindicatie als je die kiest, je bericht en alles wat je verder besluit mee te sturen.",
+          "p1": "<b>Als je contact met ons opneemt.</b> Als je het <form>projectformulier</form> gebruikt of ons mailt, ontvangen we je naam, je e-mailadres, wat je bouwt, een budgetindicatie als je die kiest, je bericht en alles wat je verder besluit mee te sturen. Als je ons via WhatsApp een bericht stuurt, ontvangen we het nummer waarmee je schrijft en de inhoud van je berichten. WhatsApp wordt geleverd door Meta Platforms, dat die berichten verwerkt volgens zijn eigen privacybeleid. <b>Als je betaalt.</b> Betalingen met kaart en automatische incasso worden verwerkt door Stripe, dat die betaalgegevens rechtstreeks verwerkt. Wij ontvangen alleen wat nodig is om je te factureren en je abonnement te beheren.",
           "p2": "<b>Als je de site bezoekt.</b> Zoals de meeste websites registreert onze server bij elk verzoek standaard technische gegevens: IP-adres, type browser en apparaat, de opgevraagde pagina en het tijdstip. We gebruiken die niet om je te identificeren.",
-          "p3": "<b>Cookies en tracking.</b> Deze site plaatst geen cookies en gebruikt geen analyse-, advertentie- of trackingtools. Lettertypen, afbeeldingen en video komen van onze eigen server. Als je een taal kiest of de balk met de taalsuggestie sluit, onthoudt je browser die keuze in zijn eigen opslag; die keuze wordt nooit naar ons verstuurd."
+          "p3": "<b>Cookies en tracking.</b> Deze site plaatst geen cookies en gebruikt geen analyse-, advertentie- of trackingtools. Lettertypen, afbeeldingen en video komen van onze eigen server. Als je een taal of valuta kiest, of de balk met de taalsuggestie sluit, onthoudt je browser die keuze in zijn eigen opslag; die keuze wordt nooit naar ons verstuurd."
         },
         "use": {
           "title": "Waarom we ze gebruiken en op welke grondslag",
           "i1": "<b>Om je te antwoorden en een voorstel op te stellen</b> waar je om hebt gevraagd: maatregelen op jouw verzoek voorafgaand aan een mogelijke overeenkomst (AVG art. 6(1)(b)).",
-          "i2": "<b>Om een project uit te voeren</b> als we samenwerken: uitvoering van onze overeenkomst (art. 6(1)(b)).",
+          "i2": "<b>Om een project uit te voeren en je abonnement te factureren</b> als we samenwerken: uitvoering van onze overeenkomst (art. 6(1)(b)).",
           "i3": "<b>Om de site veilig en werkend te houden</b>, met behulp van serverlogs: ons gerechtvaardigd belang bij het beschermen van de site en haar bezoekers (art. 6(1)(f))."
         },
         "never": {
@@ -1239,7 +1240,7 @@
         },
         "share": {
           "title": "Wie er verder mee werkt",
-          "p1": "Alleen de leveranciers die we nodig hebben om de site te laten draaien en je te antwoorden: onze hostingprovider, die serverlogs opslaat; onze teamchat (Slack), die inzendingen van het projectformulier ontvangt; en onze e-mailprovider, die de berichten opslaat die je ons stuurt. Zij verwerken gegevens volgens onze instructies en mogen ze niet voor eigen doeleinden gebruiken.",
+          "p1": "Alleen de leveranciers die we nodig hebben om de site te laten draaien en je te antwoorden: onze hostingprovider, die serverlogs opslaat; onze teamchat (Slack), die inzendingen van het projectformulier ontvangt; onze e-mailprovider, die de berichten opslaat die je ons per e-mail stuurt; Meta Platforms, dat WhatsApp levert en de berichten die je ons via WhatsApp stuurt doorgeeft; en Stripe, dat betalingen met kaart en automatische incasso verwerkt. Onze hosting-, chat- en e-mailleveranciers verwerken gegevens volgens onze instructies en mogen ze niet voor eigen doeleinden gebruiken. Meta en Stripe verwerken de hierboven beschreven gegevens volgens hun eigen privacybeleid.",
           "p2": "Je gegevens kunnen worden verwerkt buiten het land waar je woont. Waar de wet dat vereist, gebruiken we de waarborgen die de wet biedt, zoals standaardcontractbepalingen."
         },
         "keep": {
@@ -1267,12 +1268,388 @@
         }
       }
     },
+    "terms": {
+      "title": "Algemene voorwaarden en bedrijfsgegevens",
+      "description": "De voorwaarden voor StationByte-websites: abonnementen, 12 maanden minimaal, betaling, opzeggen en wie we zijn. StationByte LLC, Delaware.",
+      "ogAlt": "Het tegelmerk van StationByte naast de woorden De voorwaarden, in gewone woorden",
+      "current": "Voorwaarden",
+      "eyebrow": "Algemene voorwaarden · Bijgewerkt op {date}",
+      "heading": [
+        "De voorwaarden,",
+        "in gewone taal."
+      ],
+      "lede": "Wat je krijgt, wat je betaalt en wat er gebeurt als een van ons stopt. Deze pagina is ook onze bedrijfsinformatie.",
+      "onThisPage": "Op deze pagina",
+      "translationNote": "Deze vertaling is ter gemak; als ze afwijkt van de Engelse versie, geldt de Engelse versie.",
+      "sections": {
+        "provider": {
+          "title": "Wie we zijn",
+          "p1": "Deze dienst wordt geleverd door StationByte LLC (“StationByte”, “wij”), een besloten vennootschap (limited liability company) naar het recht van Delaware, VS. Ze wordt vanuit Barcelona, Spanje, gerund door Pablo Italo.",
+          "p2": "Contact: <mail>contact@stationbyte.com</mail>. We antwoorden binnen 48 uur. Deze pagina is ook onze bedrijfsinformatie."
+        },
+        "service": {
+          "title": "De dienst",
+          "p1": "Wij bouwen, hosten en onderhouden de website van je bedrijf. Je kiest een abonnement: Essential (je site op een adres onder stationbyte.com), Professional (een eigen domein, op jouw naam geregistreerd, verlenging inbegrepen) of het Complete pakket (Professional, plus eenmalig een logo en huisstijl, het inrichten van je Google Bedrijfsprofiel en 3 extra pagina’s).",
+          "p2": "<link>De pagina over websites</link> toont de abonnementen, de prijzen en wat elk bevat. Het abonnement dat je met ons bevestigt via WhatsApp of e-mail, is het abonnement dat geldt. We streven ernaar je site binnen 48 werkuren na ontvangst van je logo en foto’s live te zetten. Dat is een streven, geen garantie."
+        },
+        "term": {
+          "title": "Minimale looptijd en opzeggen",
+          "p1": "Elk abonnement heeft een minimale looptijd van 12 maanden. Die begint met je eerste maandbetaling. Daarna loopt het abonnement maandelijks door en kun je op elk moment opzeggen.",
+          "p2": "Zeg je op tijdens de minimale looptijd van 12 maanden, dan blijven de resterende maanden van die looptijd verschuldigd. Je kunt ze in één keer betalen, of de resterende maanden in maandelijkse termijnen.",
+          "p3": "Voor de website zelf zijn er geen opstartkosten.",
+          "p4": "Om op te zeggen, schrijf je ons via <mail>contact@stationbyte.com</mail> of op WhatsApp. De opzegging gaat in aan het einde van de maand waarin je opzegt."
+        },
+        "billing": {
+          "title": "Prijzen en betaling",
+          "p1": "De maandelijkse bijdrage betaal je met kaart of automatische incasso, één keer per maand. Je eerste maandbetaling is pas verschuldigd als je site live staat en je hem hebt goedgekeurd. Keur je de site niet goed, dan ben je geen maandbijdrage verschuldigd, en de extra’s die je al hebt betaald krijg je terug.",
+          "p2": "Prijzen staan in Amerikaanse dollars, euro’s, ponden of Braziliaanse real. We factureren vanuit StationByte LLC (VS). Bedrijven in de EU en het Verenigd Koninkrijk dragen zelf btw af via de verleggingsregeling. In de VS kan sales tax gelden, afhankelijk van je staat. In Brazilië kan je bank of kaart IOF rekenen op internationale betalingen. Je boekhouder kan bevestigen wat voor jou geldt.",
+          "p3": "We bieden deze dienst aan bedrijven en zelfstandigen, niet aan consumenten."
+        },
+        "extras": {
+          "title": "Extra’s",
+          "p1": "Extra’s kies je boven op je abonnement: extra pagina’s, een tweede taal, het inrichten van je Google-profiel of een huisstijl. Elk extra is een eenmalige betaling en verandert je maandbijdrage nooit.",
+          "p2": "Een extra betaal je voordat we met dat werk beginnen. Keur je de site niet goed, dan krijg je de betaalde extra’s terug. Als je de site hebt goedgekeurd, worden extra’s niet terugbetaald."
+        },
+        "content": {
+          "title": "Jouw inhoud",
+          "p1": "Je stuurt ons je logo, foto’s, teksten, diensten en de gebieden waar je werkt. Je bent verantwoordelijk voor wat je ons stuurt.",
+          "p2": "Je bevestigt dat het van jou is of dat je het mag gebruiken, inclusief logo’s en foto’s, en dat het rechtmatig is en niemands rechten schendt. Stelt iemand een claim in over inhoud die jij hebt aangeleverd, dan ben jij daarvoor verantwoordelijk."
+        },
+        "changes": {
+          "title": "Wijzigingen aan je site",
+          "p1": "In je abonnement zit één kleine wijziging per maand: wat tekst, een prijs, je openingstijden of een paar foto’s bijwerken. Grotere wijzigingen, zoals een nieuwe pagina, zijn extra’s."
+        },
+        "stop": {
+          "title": "Als betalingen stoppen",
+          "p1": "Stop je met betalen, dan gaat je site offline.",
+          "p2": "Bij Professional of het Complete pakket staat het domein op jouw naam en blijft het van jou. We sturen je je teksten en foto’s, zodat je ze overal kunt gebruiken.",
+          "p3": "Een Essential-adres (jouwbedrijf.stationbyte.com) is van ons en werkt niet meer zodra de site offline is.",
+          "p4": "Stoppen met betalen is niet hetzelfde als opzeggen. Tijdens de minimale looptijd blijven de resterende maanden verschuldigd, zoals hierboven beschreven."
+        },
+        "ip": {
+          "title": "Intellectueel eigendom",
+          "p1": "Je houdt alle rechten op je inhoud, je logo en je bedrijfsnaam. Ontwerpen wij je logo of huisstijl als extra, dan zijn de definitieve bestanden van jou zodra het extra is betaald.",
+          "p2": "Wij houden de rechten op de code, sjablonen, ontwerpen en tools van de website, die we ook voor andere klanten gebruiken. Zolang je abonnement loopt, mag je de website voor je bedrijf gebruiken. Die toestemming eindigt als het abonnement eindigt."
+        },
+        "liability": {
+          "title": "Garantie en aansprakelijkheid",
+          "p1": "We bouwen en beheren de dienst zorgvuldig, maar leveren hem “zoals hij is”. We beloven niet dat de site foutloos of altijd bereikbaar is, of dat hij je een bepaald aantal klanten, zoekposities of verkopen oplevert. Google bepaalt of je Google-profiel wordt geverifieerd.",
+          "p2": "Voor zover de wet het toestaat, is onze totale aansprakelijkheid voor een claim beperkt tot het bedrag dat je ons in de 12 maanden vóór de claim hebt betaald. We zijn niet aansprakelijk voor indirecte schade, zoals gederfde winst, gemiste opdrachten of verlies van gegevens.",
+          "p3": "Niets in deze voorwaarden beperkt aansprakelijkheid die de wet niet toestaat te beperken."
+        },
+        "law": {
+          "title": "Toepasselijk recht",
+          "p1": "Op deze voorwaarden is het recht van de staat Delaware, VS, van toepassing, onverminderd dwingende consumentenrechten.",
+          "p2": "Gaat er iets mis, schrijf dan eerst naar <mail>contact@stationbyte.com</mail>. We lossen het liever direct met je op."
+        },
+        "updates": {
+          "title": "Wijzigingen in deze voorwaarden",
+          "p1": "We kunnen deze voorwaarden bijwerken. De datum bovenaan toont de nieuwste versie. Raakt een wijziging een abonnement dat je al hebt, dan laten we dat je per e-mail weten voordat ze ingaat."
+        }
+      }
+    },
     "notFound": {
       "title": "Pagina niet gevonden",
       "eyebrow": "Fout 404",
       "heading": "Deze plek is leeg.",
       "body": "De pagina die je zoekt is er niet. Misschien is hij verhuisd toen we de site opnieuw bouwden.",
       "back": "Terug naar de homepage"
+    },
+    "websites": {
+      "title": "Website laten maken voor lokale bedrijven",
+      "description": "Een professionele website voor je bedrijf, zonder verborgen kosten. Met je eigen logo, kleuren en foto’s, binnen 48 uur online. Vanaf € 25 per maand.",
+      "ogAlt": "De website van een lokaal renovatiebedrijf op een laptop en een telefoon",
+      "current": "Websites",
+      "eyebrow": "Websites voor lokale bedrijven",
+      "heading": [
+        "Je eigen website.",
+        "Geen verborgen kosten."
+      ],
+      "lede": "We bouwen hem met je logo, foto’s en diensten en zetten hem binnen 48 uur online. Je betaalt alleen een vast bedrag per maand, met hosting, onderhoud en elke maand één wijziging inbegrepen.",
+      "ctaPrimary": "Ja, ik wil mijn website",
+      "ctaNote": "Opent WhatsApp. Vrijblijvend: je eerste maandbetaling is pas verschuldigd nadat je je website hebt goedgekeurd.",
+      "ctaPrices": "Bekijk de prijzen",
+      "chips": [
+        "Geen verborgen kosten",
+        "Binnen 48 u online",
+        "Vanaf {price}/maand"
+      ],
+      "waOpens": "(opent WhatsApp)",
+      "tradesLabel": "Gemaakt voor",
+      "trades": [
+        "AANNEMERS",
+        "LOODGIETERS",
+        "ELEKTRICIENS",
+        "SCHILDERS",
+        "EN MEER"
+      ],
+      "demoBadge": "Voorbeeld",
+      "demoDesktopAlt": "Voorbeeldwebsite voor een renovatiebedrijf, op een laptop",
+      "demoPhoneAlt": "Dezelfde voorbeeldwebsite op een telefoon",
+      "promisesLabel": "Onze beloftes",
+      "promises": [
+        {
+          "title": "Geen verborgen kosten",
+          "body": "Elke prijs zie je voordat je kiest. Je eerste maandbetaling volgt pas als je site live staat en je hem hebt goedgekeurd."
+        },
+        {
+          "title": "Binnen 48 uur live",
+          "body": "48 werkuren vanaf het moment dat we je logo en foto’s hebben. Ontwerpen wij je logo, dan gaat de site live zodra je het goedkeurt."
+        },
+        {
+          "title": "Je eigen domeinnaam",
+          "body": "Bij Professioneel en het Compleet pakket geregistreerd op jouw naam. Stap je ooit over, dan neem je het mee."
+        },
+        {
+          "title": "Eén persoon, via WhatsApp",
+          "body": "Je spreekt altijd dezelfde persoon. Geen callcenter."
+        }
+      ],
+      "gallery": {
+        "eyebrow": "Voorbeelden",
+        "title": [
+          "Kies een stijl.",
+          "Wij maken ’m van jou."
+        ],
+        "lede": "Drie ontwerpen per branche, klaar om aan te passen met je naam, logo, kleuren en foto’s. Zo zien ze eruit op een MacBook en een iPhone.",
+        "tabsLabel": "Voorbeelden per branche",
+        "tabs": {
+          "reformas": "Renovatie",
+          "fontaneria": "Loodgieterswerk",
+          "electricidad": "Elektra",
+          "pintura": "Schilderwerk"
+        },
+        "design": "Ontwerp {n}",
+        "viewDemo": "Bekijk de demo",
+        "newTab": "(opent in een nieuw tabblad)",
+        "altMac": "Voorbeeldwebsite ({trade}), ontwerp {n}, op een MacBook",
+        "altPhone": "Voorbeeldwebsite ({trade}), ontwerp {n}, op een iPhone",
+        "note": "Bedrijven, teksten en foto’s zijn fictief."
+      },
+      "founder": {
+        "eyebrow": "Wie erachter zit",
+        "title": [
+          "Hier zit een mens achter,",
+          "geen platform."
+        ],
+        "body": "Ik ben Pablo, webdeveloper in Barcelona. Ik ben deze dienst begonnen zodat een loodgieter, een schilder of een renovatiebedrijf een goede website kan hebben zonder hoge opstartkosten te betalen. Je stuurt me een WhatsApp en ik antwoord zelf.",
+        "name": "Pablo Italo",
+        "role": "Webdeveloper · Barcelona",
+        "cta": "Stuur me een WhatsApp",
+        "photoAlt": "Pablo Italo, oprichter van StationByte"
+      },
+      "plansEyebrow": "Pakketten",
+      "plansTitle": [
+        "Kies een pakket.",
+        "Upgraden kan altijd."
+      ],
+      "plansLede": "Elk pakket gebruikt je eigen huisstijl: je logo, kleuren en foto’s. Het verschil zit in het webadres en wat er is inbegrepen.",
+      "perMonth": "/maand",
+      "plusOnce": "+ {amount} eenmalig",
+      "separately": "Los gekocht: {amount} · je bespaart {saving}",
+      "recommended": "Aanbevolen",
+      "recommendedWhy": "Voor {amount} meer je eigen domeinnaam.",
+      "planFooter": "Minimaal 12 maanden, daarna maandelijks opzegbaar. Geen verborgen kosten. Zeg je in de eerste 12 maanden op, dan betaal je de resterende maanden in maandelijkse termijnen. Eindprijs, maandelijks gefactureerd.",
+      "currencyLabel": "Valuta",
+      "currencyNotes": {
+        "EUR": "Eindprijzen in euro, gefactureerd door StationByte LLC (VS). Bedrijven in de EU geven de btw zelf aan via de verleggingsregeling.",
+        "BRL": "Eindprijzen in Braziliaanse real, gefactureerd door StationByte LLC (VS). Je bank of creditcard kan IOF rekenen bij internationale betalingen.",
+        "USD": "Prijzen in Amerikaanse dollars, gefactureerd door StationByte LLC. Afhankelijk van je staat kan er sales tax bijkomen.",
+        "GBP": "Eindprijzen in Britse ponden, gefactureerd door StationByte LLC (VS). Britse bedrijven geven de btw (VAT) zelf aan via de verleggingsregeling."
+      },
+      "plans": {
+        "essential": {
+          "name": "Basis",
+          "for": "Nu online, tegen de laagste kosten.",
+          "address": "jouwbedrijf.stationbyte.com",
+          "features": [
+            "Complete website met je logo, kleuren en foto’s",
+            "WhatsApp- en belknoppen",
+            "Offerteformulier",
+            "Hosting, beveiligingscertificaat en juridische teksten",
+            "Elke maand één kleine wijziging"
+          ],
+          "cta": "Kies Basis"
+        },
+        "professional": {
+          "name": "Professioneel",
+          "for": "Je eigen domeinnaam, op jouw naam.",
+          "address": "jouwbedrijf.nl",
+          "features": [
+            "Alles uit Basis",
+            "Eigen domeinnaam, op jouw naam",
+            "Verlenging van het domein inbegrepen",
+            "Meer vertrouwen op visitekaartjes, bus en offertes"
+          ],
+          "cta": "Kies Professioneel"
+        },
+        "complete": {
+          "name": "Compleet pakket",
+          "for": "Zelfde maandbedrag als Professioneel, plus eenmalig {amount} voor een logo, je Google-profiel en 3 pagina’s.",
+          "address": "jouwbedrijf.nl",
+          "features": [
+            "Alles uit Professioneel",
+            "Huisstijl: logo, kleuren en lettertypes",
+            "Google Bedrijfsprofiel ingericht",
+            "3 extra pagina’s, één per dienst"
+          ],
+          "cta": "Kies het pakket"
+        }
+      },
+      "extrasEyebrow": "Extra’s",
+      "extrasTitle": [
+        "Voeg toe wat nodig is.",
+        "Betaal één keer."
+      ],
+      "extrasLede": "Extra’s betaal je één keer. Je maandbedrag gaat er nooit door omhoog.",
+      "extras": {
+        "page": {
+          "name": "Extra pagina",
+          "body": "Een eigen pagina voor één dienst, zoals ‘Badkamerrenovatie in Utrecht’. Zo word je beter gevonden als mensen op die dienst zoeken.",
+          "unit": "per pagina"
+        },
+        "language": {
+          "name": "Tweede taal",
+          "body": "Je hele website in het Engels, Duits of een andere taal, met een taalkeuzemenu.",
+          "unit": "per taal"
+        },
+        "google": {
+          "name": "Google-profiel",
+          "body": "We vullen je Google Maps-profiel aan: categorieën, diensten, openingstijden, werkgebied, foto’s, links naar je website en WhatsApp, plus een link en QR-code voor reviews. De verificatie ligt bij Google.",
+          "unit": "eenmalig ingericht"
+        },
+        "brand": {
+          "name": "Huisstijl",
+          "body": "Nog geen logo? Twee of drie logovoorstellen, één correctieronde, een kleurenpalet en lettertypes. Je krijgt de bestanden en je website wordt erop gebouwd.",
+          "unit": "voor bedrijven zonder logo"
+        }
+      },
+      "calc": {
+        "plan": "Pakket",
+        "extras": "Extra’s, eenmalig",
+        "pages": "Extra pagina’s",
+        "languages": "Extra talen",
+        "add": "Eén toevoegen",
+        "remove": "Eén verwijderen",
+        "included": "Inbegrepen",
+        "packPagesNote": "3 inbegrepen in het pakket",
+        "summary": "Jouw offerte",
+        "once": "Eenmalig",
+        "onceNone": "Alleen als je extra’s toevoegt",
+        "onceSome": "Te betalen voordat we beginnen",
+        "monthly": "Maandbedrag",
+        "monthlyNote": "Minimaal 12 maanden, daarna maandelijks opzegbaar",
+        "packLine": "Compleet pakket",
+        "cta": "Vraag deze offerte aan via WhatsApp"
+      },
+      "stepsEyebrow": "Zo werkt het",
+      "stepsTitle": [
+        "Van voorbeeld",
+        "naar live site."
+      ],
+      "stepsPause": "Pauzeren",
+      "stepsPlay": "Afspelen",
+      "stepsVisual": {
+        "chatFrom": "Pablo · StationByte",
+        "chatText": "Hier is het voorbeeld dat we voor je bedrijf hebben gemaakt:",
+        "time": "48 u",
+        "chatReply": "Ziet er top uit. Gaan we doen.",
+        "files": [
+          "Logo",
+          "Foto’s",
+          "Diensten",
+          "Werkgebied"
+        ],
+        "live": "Live",
+        "care": [
+          "Hosting en beveiliging",
+          "Maandelijkse wijziging",
+          "Back-ups"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Bekijk je voorbeeld",
+          "body": "We sturen je een voorbeeldwebsite die we voor jouw bedrijf hebben gemaakt. Geheel vrijblijvend."
+        },
+        {
+          "title": "Zeg ja via WhatsApp",
+          "body": "Stuur je logo en een paar foto’s van je werk, je diensten en je werkgebied."
+        },
+        {
+          "title": "Binnen 48 uur live",
+          "body": "We passen hem aan je huisstijl aan en zetten hem online. Jij krijgt de link om te delen."
+        },
+        {
+          "title": "Wij houden het bij",
+          "body": "Hosting, beveiliging en één wijziging per maand. Extra’s voeg je toe wanneer je wilt."
+        }
+      ],
+      "faqEyebrow": "Vragen",
+      "faqTitle": [
+        "Heldere antwoorden,",
+        "zonder kleine letters."
+      ],
+      "faq": [
+        {
+          "q": "Is er een minimale looptijd?",
+          "a": "Ja, 12 maanden. Er zijn geen opstartkosten voor de website zelf. Daarna loopt het maandelijks door en kun je opzeggen wanneer je wilt. Zeg je eerder op, dan betaal je de resterende maanden in maandelijkse termijnen."
+        },
+        {
+          "q": "En als ik het niet mooi vind?",
+          "a": "Je eerste maandbetaling is pas verschuldigd als je site live staat en je hem hebt goedgekeurd. Keur je hem niet goed, dan begin je nooit met betalen, en de extra’s die je al hebt betaald krijg je terug. Als je de site eenmaal hebt goedgekeurd, zijn extra’s niet terug te krijgen."
+        },
+        {
+          "q": "Is de domeinnaam van mij?",
+          "a": "Bij Professioneel en het Compleet pakket wel. Hij staat op jouw naam en wij betalen de verlenging zolang je het pakket hebt. Stap je ooit over, dan neem je hem mee."
+        },
+        {
+          "q": "Kan ik met Basis beginnen en overstappen naar Professioneel?",
+          "a": "Ja, wanneer je wilt en zonder kosten. Het is dezelfde website: we koppelen je domeinnaam en het oude adres stuurt door naar het nieuwe."
+        },
+        {
+          "q": "Wat valt onder één kleine wijziging per maand?",
+          "a": "Een tekst, een prijs, je openingstijden of een paar foto’s aanpassen. Grotere wijzigingen, zoals een nieuwe pagina, zijn extra’s."
+        },
+        {
+          "q": "Wat moet ik aanleveren?",
+          "a": "Je logo als je er een hebt, een paar foto’s van je werk, je lijst met diensten en je werkgebied. Geen logo? Dan ontwerpen we er een."
+        },
+        {
+          "q": "Komen er nog belastingen bij?",
+          "a": "Nee, de prijzen zijn eindprijzen. We factureren vanuit StationByte LLC, een Amerikaans bedrijf. In de EU en het Verenigd Koninkrijk geven bedrijven de btw zelf aan via de verleggingsregeling. In Brazilië kan je bank IOF rekenen, en in de VS hangt sales tax af van je staat. Je boekhouder kan bevestigen wat voor jou geldt."
+        },
+        {
+          "q": "Hoe betaal ik?",
+          "a": "De maandelijkse bijdrage betaal je met kaart of automatische incasso. De eerste is verschuldigd zodra je site live staat en is goedgekeurd. Extra’s betaal je eenmalig, voordat we met dat werk beginnen."
+        },
+        {
+          "q": "Wat gebeurt er met mijn site als ik stop met betalen?",
+          "a": "De site gaat offline, maar de domeinnaam blijft van jou en we sturen je je teksten en foto’s, zodat je ze overal kunt gebruiken."
+        },
+        {
+          "q": "Wie zijn jullie?",
+          "a": "StationByte is een kleine softwarestudio van Pablo Italo, een developer in Barcelona. We factureren vanuit StationByte LLC, ons Amerikaanse bedrijf."
+        },
+        {
+          "q": "Zijn er verborgen kosten?",
+          "a": "Nee. Elke prijs zie je voordat je kiest. De enige eenmalige bedragen zijn de extra’s die je kiest, inclusief het eenmalige bedrag van het Compleet pakket, dat je op de kaart en in je offerte ziet."
+        }
+      ],
+      "wa": {
+        "hero": "Hoi, ik heb de voorbeeldwebsite gezien en wil er ook een. Mijn bedrijf: ",
+        "plan": "Hoi, ik heb interesse in {plan} voor mijn bedrijf: ",
+        "quote": "Hoi, ik wil graag deze offerte: {summary}. Mijn bedrijf: ",
+        "sticky": "Hoi, ik wil graag mijn website. Mijn bedrijf: "
+      },
+      "sticky": "Vanaf {price}/maand · geen verborgen kosten",
+      "stickyCta": "Site aanvragen",
+      "closingTitle": [
+        "Zetten we de jouwe",
+        "deze week live?"
+      ],
+      "closingBody": "Zeg ja via WhatsApp en we vragen wat er nog ontbreekt. Geen verborgen kosten.",
+      "termsLink": "Algemene voorwaarden"
     }
   },
   "schema": {
@@ -1289,7 +1666,7 @@
     "whatYouGet": "{title}: wat je krijgt"
   },
   "llms": {
-    "about": "StationByte LLC is een kleine softwarestudio, opgericht door Pablo Italo. De studio ontwerpt, bouwt en beheert AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en heeft een eigen product, SkedEz (online afspraken boeken voor dienstverleners). Contact: contact@stationbyte.com. De studio reageert binnen 48 uur, in elke taal van deze site.",
+    "about": "StationByte LLC is een kleine softwarestudio, opgericht door Pablo Italo. De studio ontwerpt, bouwt en beheert AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en heeft een eigen product, SkedEz (online afspraken boeken voor dienstverleners). Daarnaast bouwt de studio websites voor lokale bedrijven, met een maandabonnement zonder verborgen kosten, plus optionele extra’s die je eenmalig betaalt. Contact: contact@stationbyte.com. De studio reageert binnen 48 uur, in elke taal van deze site.",
     "pages": "Pagina’s",
     "homeLink": "Home",
     "home": "wat de studio doet, geselecteerd werk, diensten, werkwijze, studio en contact.",
@@ -1303,7 +1680,6 @@
     "fullText": "Volledige tekst voor taalmodellen",
     "sitemap": "Sitemap",
     "languages": "Andere talen",
-    "languagesNote": "Dezelfde site in andere talen:",
     "whatYouGet": "Wat je krijgt:",
     "approach": "Aanpak:",
     "questions": "Vragen van opdrachtgevers:",

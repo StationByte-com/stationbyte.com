@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { services, site } from "@/content/site";
 import { absoluteUrl, languageAlternates, ogImage } from "@/content/seo";
+import { demoLangFor, exampleShot, heroExample } from "@/content/websites";
 import { defaultLocale, locales, type Locale } from "@/i18n/locales";
 
 const img = (path: string) => `${site.url}${path}`;
@@ -14,7 +15,9 @@ const pages: { path: string; priority: number; images?: (locale: Locale) => stri
   ...services.map((s) => ({ path: `/services/${s.slug}`, priority: 0.8, images: (l: Locale) => [img(s.image), img(ogImage(l, s.slug))] })),
   { path: "/process", priority: 0.7, images: () => [img("/images/process-stacks.webp")] },
   { path: "/studio", priority: 0.7, images: () => [img("/images/studio-stack.webp"), img("/images/studio-bench.webp")] },
+  { path: "/websites", priority: 0.8, images: (l) => [img(exampleShot(heroExample.id, demoLangFor(l), "mac")), img(exampleShot(heroExample.id, demoLangFor(l), "iphone"))] },
   { path: "/contact", priority: 0.8, images: () => [img("/images/contact-slot.webp")] },
+  { path: "/terms", priority: 0.2 },
   { path: "/privacy", priority: 0.2 },
 ];
 

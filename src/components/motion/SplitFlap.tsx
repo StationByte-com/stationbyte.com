@@ -16,11 +16,13 @@ type SplitFlapProps = {
   words: string[];
   /** Milliseconds each word stays on the board. */
   hold?: number;
+  /** Stop on the first word after one full cycle (no endless motion). */
+  once?: boolean;
   className?: string;
 };
 
 /** A departure-board line that flips through `words`, one character cell at a time. */
-export default function SplitFlap({ words, hold = 2600, className }: SplitFlapProps) {
+export default function SplitFlap({ words, hold = 2600, className, once }: SplitFlapProps) {
   const size = Math.max(...words.map((w) => chars(w).length));
   const pad = (w: string) => [...chars(w), ...Array(size - chars(w).length).fill(" ")];
   // Full-width scripts need wider cells.
@@ -61,6 +63,7 @@ export default function SplitFlap({ words, hold = 2600, className }: SplitFlapPr
       if (!visible || document.hidden) return;
       index = (index + 1) % words.length;
       flipTo(words[index]);
+      if (once && index === 0) clearInterval(tick);
     }, hold);
 
     return () => {
@@ -69,7 +72,7 @@ export default function SplitFlap({ words, hold = 2600, className }: SplitFlapPr
       io.disconnect();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [words.join("|"), hold]);
+  }, [words.join("|"), hold, once]);
 
   return (
     <span ref={root} className={className} role="img" aria-label={words.join(", ")}>

@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "StationByte · Softwareentwicklung für KI, SaaS, Web & Apps",
-    "description": "StationByte ist ein Softwarestudio: Wir konzipieren, entwickeln und betreiben KI-Funktionen, SaaS-Plattformen, Web- & Mobile-Apps bis in die Produktion.",
-    "ogAlt": "StationByte: acht Glaskacheln in einem Raster, die mittlere leuchtet blau"
+    "description": "Softwarestudio für KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps: Wir konzipieren, entwickeln und betreiben sie bis in den Live-Betrieb.",
+    "ogAlt": "StationByte: Wir bauen Software, die live geht. KI-Produkte, SaaS-Plattformen, Web- und Mobile-Apps."
   },
   "common": {
     "startProject": "Projekt starten",
@@ -20,8 +20,8 @@
     "pauseStrip": "Technologieleiste anhalten",
     "nextStepEyebrow": "Nächster Schritt",
     "nextStepTitle": [
-      "Erzählen Sie uns,",
-      "was Sie bauen."
+      "Erzählen Sie uns",
+      "von Ihrem Vorhaben."
     ],
     "nextStepBody": "Ein paar Zeilen reichen für den Anfang. Wir melden uns innerhalb von 48 Stunden – mit Rückfragen oder einem Terminvorschlag.",
     "readCaseStudy": "Zur Case Study",
@@ -40,7 +40,8 @@
     "process": "Prozess",
     "studio": "Studio",
     "contact": "Kontakt",
-    "privacy": "Datenschutz"
+    "privacy": "Datenschutz",
+    "terms": "AGB"
   },
   "header": {
     "homeLabel": "StationByte – zur Startseite",
@@ -91,7 +92,7 @@
         "Produkte, die wir",
         "bauen und betreiben."
       ],
-      "lede": "Weil wir ein eigenes Produkt in Produktion betreiben, wissen wir, worauf es bei Kundenprojekten ankommt.",
+      "lede": "Wir betreiben ein eigenes Produkt im Live-Betrieb. Das prägt, wie wir für Kunden entwickeln.",
       "cardLabel": "Zur Case Study über SkedEz",
       "desktopAlt": "SkedEz-Startseite: „Kunden buchen rund um die Uhr. Sie müssen nur noch da sein.“",
       "mobileAlt": "SkedEz auf dem Smartphone: „Kunden buchen rund um die Uhr. Sie müssen nur noch da sein.“",
@@ -113,9 +114,9 @@
         }
       ],
       "clientEyebrow": "Kundenprojekte",
-      "clientTitle": "Ähnliche Projekte – im Gespräch.",
-      "clientBody": "Pablos frühere Projekte finden Sie auf der Studio-Seite. Erzählen Sie uns, was Sie bauen, und wir stellen Ihnen die Projekte vor, die Ihrem am nächsten kommen.",
-      "clientCta": "Nach ähnlichen Projekten fragen"
+      "clientTitle": "Vergleichbare Projekte zeigen wir im Gespräch.",
+      "clientBody": "Pablos frühere Projekte stehen auf der Studio-Seite. Erzählen Sie uns von Ihrem Vorhaben, dann gehen wir mit Ihnen die Projekte durch, die ihm am nächsten kommen.",
+      "clientCta": "Ähnliche Projekte anfragen"
     },
     "puzzle": {
       "title": [
@@ -149,28 +150,28 @@
         "Kleines Studio.",
         "Große Erfahrung."
       ],
-      "lede": "Die StationByte LLC ist ein Softwarestudio, gegründet von <link>Pablo Italo</link> – Senior Engineer für KI und Full-Stack sowie Hands-on-CTO. Wer mit Ihnen spricht, schreibt auch Ihren Code.",
+      "lede": "Die StationByte LLC ist ein Softwarestudio, gegründet von <link>Pablo Italo</link>: erfahrener KI- und Full-Stack-Entwickler und CTO, der selbst programmiert. Wer mit Ihnen spricht, schreibt auch Ihren Code.",
       "imageAlt": "Gebrochen weiße Keramikkacheln, im Morgenlicht zu einem Raster gestapelt, eine blaue Kachel auf dem höchsten Stapel"
     },
     "contact": {
       "eyebrow": "Projekt starten",
       "title": [
-        "Erzählen Sie uns,",
-        "was Sie bauen."
+        "Erzählen Sie uns",
+        "von Ihrem Vorhaben."
       ],
-      "body": "Wir antworten innerhalb von 48 Stunden, in Ihrer Sprache. Schreiben Sie uns, was Sie bauen, wo das Projekt heute steht und bis wann Sie es brauchen – oder <link>nutzen Sie das Projektformular</link>."
+      "body": "Wir antworten innerhalb von 48 Stunden, in Ihrer Sprache. Schreiben Sie uns, woran Sie arbeiten, wo das Projekt heute steht und bis wann Sie es brauchen – oder <link>nutzen Sie das Projektformular</link>."
     }
   },
   "studio": {
     "principles": [
-      "Sie arbeiten direkt mit dem Entwicklungsteam, nicht mit Account Managern.",
-      "Kleine, prüfbare Releases – jede Woche.",
-      "Wir bleiben auch nach dem Launch an Bord."
+      "Sie arbeiten direkt mit dem Entwicklungsteam, nicht mit Account-Managern.",
+      "Jede Woche kleine Releases, die Sie prüfen können.",
+      "Nach dem Launch bleiben wir an Bord."
     ],
     "principleNotes": [
-      "Niemand steht zwischen Ihnen und der Arbeit. Fragen gehen direkt an die Person, die sie beantworten kann.",
-      "Änderungen kommen in kleinen, prüfbaren Schritten. So gibt es keine großen Überraschungen.",
-      "Mit dem Launch beginnt das Leben eines Produkts. Deshalb planen wir von Anfang an für die Zeit danach."
+      "Niemand steht zwischen Ihnen und der Arbeit. Ihre Fragen landen direkt bei der Person, die sie beantworten kann.",
+      "Änderungen kommen in kleinen Schritten, die Sie prüfen können. Große Überraschungen gibt es so nicht.",
+      "Mit dem Launch fängt ein Produkt erst an. Deshalb planen wir die Zeit danach von Anfang an mit."
     ]
   },
   "process": {
@@ -269,7 +270,7 @@
   "founder": {
     "role": "Gründer · KI- und Full-Stack-Engineer",
     "jobTitle": "Gründer, KI- und Full-Stack-Engineer",
-    "bio": "Pablo ist Senior Engineer für KI und Full-Stack, Tech Lead und Hands-on-CTO. Er hat StationByte gegründet, um Produkte so zu bauen wie seine eigenen: mit erfahrenen Leuten, die selbst Hand anlegen, wöchentlichen Releases und Betreuung über den Launch hinaus.",
+    "bio": "Pablo ist erfahrener KI- und Full-Stack-Entwickler, Tech Lead und CTO, der selbst mitentwickelt. Er hat StationByte gegründet, um Produkte so zu bauen wie seine eigenen: erfahrene Leute direkt am Code, wöchentliche Releases und Betreuung über den Launch hinaus.",
     "stats": [
       "Projekte und Plattformen im Live-Betrieb",
       "Nutzer insgesamt",
@@ -285,7 +286,7 @@
   "services": {
     "ai-product-engineering": {
       "title": "KI-Produktentwicklung",
-      "body": "LLM-Funktionen, Agenten, Retrieval und Automatisierungen, ausgerichtet an echten Aufgaben Ihrer Nutzer – mit Kosten, Latenz und Evaluierung im Blick ab dem ersten Release.",
+      "body": "LLM-Funktionen, Agenten, Retrieval und Automatisierungen, ausgerichtet an echten Aufgaben Ihrer Nutzer. Kosten, Latenz und Qualität messen wir ab dem ersten Release.",
       "metaTitle": "KI-Entwicklung & LLM-Integration",
       "description": "LLM-Funktionen, KI-Agenten, RAG und Automatisierungen direkt in Ihrem Produkt – Qualität, Kosten und Latenz gemessen ab dem ersten Release.",
       "headline": [
@@ -297,7 +298,7 @@
         "Wie ein Feature",
         "live gehen darf."
       ],
-      "problem": "Die meisten KI-Funktionen bleiben irgendwo zwischen überzeugender Demo und echtem Kundenvertrauen stecken. Die Lücke schließt selten das Modell, sondern ein Eval-Set, Budgets für Kosten und Latenz, Berechtigungen, Fallbacks und Monitoring.",
+      "problem": "Die meisten KI-Funktionen bleiben zwischen überzeugender Demo und echtem Kundenvertrauen stecken. Die Lücke schließt selten das Modell, sondern ein Eval-Set, Budgets für Kosten und Latenz, Berechtigungen, Fallbacks und Monitoring.",
       "deliverables": [
         {
           "title": "LLM-Funktionen in Ihrem Produkt",
@@ -399,7 +400,7 @@
           "body": "Container, CI/CD, Staging, Backups und Monitoring auf AWS oder bei dem Anbieter, den Sie bereits nutzen."
         },
         {
-          "title": "Sicherheit, solide umgesetzt",
+          "title": "Sicherheit von Anfang an",
           "body": "Minimale Zugriffsrechte, Secrets-Management, Audit-Trails sowie Datenexport und Löschung für Ihre Nutzer."
         }
       ],
@@ -455,7 +456,7 @@
         "Zwei Oberflächen,",
         "ein Kern."
       ],
-      "problem": "Sie brauchen Ihr Produkt im Web und auf dem Smartphone – ohne es dreimal zu bauen und zu pflegen und ohne eine App, die sich wie eine Website im Rahmen anfühlt.",
+      "problem": "Sie brauchen Ihr Produkt im Web und auf dem Smartphone – ohne es dreimal zu bauen und zu pflegen und ohne eine App, die sich wie eine Website im App-Gewand anfühlt.",
       "deliverables": [
         {
           "title": "Websites und Web-Apps",
@@ -485,7 +486,7 @@
       "approach": [
         {
           "title": "Teilen, was hilft",
-          "body": "Geschäftslogik, Designsystem und die meisten Screens werden geteilt, die Konventionen jeder Plattform respektiert."
+          "body": "Geschäftslogik, Designsystem und die meisten Screens nutzen beide Plattformen gemeinsam; die Konventionen jeder Plattform bleiben gewahrt."
         },
         {
           "title": "Nativ, wenn nötig",
@@ -621,7 +622,7 @@
         "v": "Live auf skedez.com"
       }
     ],
-    "problem": "Friseursalons, Physiotherapiepraxen, Personal Trainer und Beratungen verlieren Stunden mit Hin-und-her-Nachrichten über Termine und mit Kunden, die ihren Termin vergessen. Viele Buchungstools nehmen eine Provision pro Buchung oder rechnen pro Kunde ab. Wir wollten eines, das beides nicht tut und das ein Betrieb selbst einrichten kann.",
+    "problem": "Friseursalons, Physiotherapiepraxen, Personal Trainer und Beratungen verlieren Stunden mit dem Hin und Her um Termine und mit Kunden, die ihren Termin vergessen. Viele Buchungstools nehmen eine Provision pro Buchung oder rechnen pro Kunde ab. Wir wollten eines, das beides nicht tut und das ein Betrieb selbst einrichten kann.",
     "built": [
       {
         "title": "Eine Buchungsseite pro Betrieb",
@@ -718,9 +719,9 @@
       "message": "Ein, zwei Sätze zu Ihrem Vorhaben reichen.",
       "summary": "Bitte prüfen Sie noch ein paar Felder, bevor wir das Formular senden können."
     },
-    "failed": "Beim Senden ist etwas schiefgelaufen. Ihre Nachricht ist bereit zum Versand per E-Mail.",
-    "limited": "Das waren einige Nachrichten in kurzer Zeit, daher ist das Formular vorübergehend pausiert. Ihre Nachricht ist bereit zum Versand per E-Mail.",
-    "unconfigured": "Das Formular kann gerade keine Nachrichten senden, aber Ihre Nachricht ist bereit zum Versand per E-Mail.",
+    "failed": "Beim Senden ist etwas schiefgelaufen. Ihre Nachricht liegt bereit, sodass Sie sie per E-Mail schicken können.",
+    "limited": "Das waren mehrere Nachrichten in kurzer Zeit, deshalb ist das Formular kurz pausiert. Ihre Nachricht liegt zum Versand per E-Mail bereit.",
+    "unconfigured": "Das Formular kann gerade keine Nachrichten senden. Ihre Nachricht liegt aber zum Versand per E-Mail bereit.",
     "openMail": "Im E-Mail-Programm öffnen",
     "orWrite": "Oder schreiben Sie direkt an {email}.",
     "privacy": "Wir verwenden diese Angaben nur, um Ihnen zu antworten. Mehr dazu in unserer <link>Datenschutzerklärung</link>.",
@@ -1027,7 +1028,7 @@
       ]
     },
     "skedez": {
-      "title": "SkedEz – Case Study",
+      "title": "SkedEz: Case Study Online-Terminbuchung",
       "ogAlt": "Die SkedEz-Startseite neben den Worten „Buchungen, die von selbst laufen“",
       "articleHeadline": "SkedEz: Buchungen, die von selbst laufen",
       "eyebrow": "Case Study · Eigenes Produkt",
@@ -1065,7 +1066,7 @@
         "Drei Tarife,",
         "keine Provision."
       ],
-      "liveNote": "Preise wie auf skedez.com veröffentlicht. Kostenpflichtige Tarife starten mit einer 15-tägigen Testphase (Kreditkarte erforderlich); für den kostenlosen Tarif ist keine Karte nötig.",
+      "liveNote": "Preise wie auf skedez.com veröffentlicht. Kostenpflichtige Tarife starten mit einer 15-tägigen Testphase (Karte erforderlich); für den kostenlosen Tarif ist keine Karte nötig.",
       "seeLive": "Live ansehen auf skedez.com",
       "nextStep": [
         "Sie planen etwas",
@@ -1073,7 +1074,7 @@
       ]
     },
     "services": {
-      "title": "Leistungen",
+      "title": "Leistungen: KI, SaaS, Web und Apps",
       "description": "KI-Entwicklung, SaaS-Plattformen, Web- und App-Entwicklung sowie Produktdesign: was StationByte baut, was Sie bekommen und wie wir arbeiten.",
       "ogAlt": "Vier Renderings von Glaskacheln, eines pro Leistung von StationByte",
       "eyebrow": "Leistungen",
@@ -1098,7 +1099,7 @@
       "others": "Weitere Leistungen"
     },
     "process": {
-      "title": "Prozess",
+      "title": "Prozess: So arbeiten wir",
       "description": "So arbeitet StationByte: Analyse, Design, Entwicklung, Betrieb. Wöchentliche Releases, drei Kooperationsmodelle, Code und Accounts ab Tag eins bei Ihnen.",
       "ogAlt": "Stapel aus Keramikkacheln, die zu einem vollen Raster wachsen, neben den Worten „Von der Idee in den Betrieb“",
       "eyebrow": "So arbeiten wir",
@@ -1117,7 +1118,7 @@
         "Ein Rhythmus,",
         "auf den Sie bauen."
       ],
-      "weekNote": "Jede Woche dieselben drei Termine. So wissen Sie immer, was läuft, ohne nachfragen zu müssen.",
+      "weekNote": "Jede Woche dieselben drei Fixpunkte. So wissen Sie immer, was läuft, ohne nachfragen zu müssen.",
       "figAlt": "Vier Stapel aus gebrochen weißen Keramikkacheln, die von einer Kachel zu einem vollen Raster mit einer blauen Kachel in der Mitte wachsen",
       "figCaption": "Abb. 03 · Jede Phase ergänzt das Byte",
       "waysEyebrow": "Modelle der Zusammenarbeit",
@@ -1140,7 +1141,7 @@
     },
     "studio": {
       "title": "Studio",
-      "description": "StationByte ist ein kleines Softwarestudio, gegründet von Pablo Italo, Senior Engineer für KI und Full-Stack. Wer mit Ihnen spricht, schreibt Ihren Code.",
+      "description": "StationByte ist ein kleines Softwarestudio, gegründet vom KI- und Full-Stack-Entwickler Pablo Italo. Wer mit Ihnen spricht, schreibt auch Ihren Code.",
       "ogAlt": "Keramikkacheln im Morgenlicht, eine davon blau, neben den Worten „Kleines Studio. Große Erfahrung.“",
       "eyebrow": "Studio",
       "heading": [
@@ -1175,12 +1176,12 @@
     },
     "contact": {
       "title": "Projekt starten",
-      "description": "Erzählen Sie uns, was Sie bauen – per Formular oder an contact@stationbyte.com. Wir antworten innerhalb von 48 Stunden, in Ihrer Sprache.",
-      "ogAlt": "Keramikkacheln, die blaue im letzten freien Feld, neben den Worten „Erzählen Sie uns, was Sie bauen“",
+      "description": "Erzählen Sie uns von Ihrem Vorhaben – per Formular oder an contact@stationbyte.com. Wir antworten innerhalb von 48 Stunden, in Ihrer Sprache.",
+      "ogAlt": "Keramikkacheln, die blaue im letzten freien Feld, neben den Worten „Erzählen Sie uns von Ihrem Vorhaben“",
       "eyebrow": "Projekt starten",
       "heading": [
-        "Erzählen Sie uns,",
-        "was Sie bauen."
+        "Erzählen Sie uns",
+        "von Ihrem Vorhaben."
       ],
       "lede": "Ein paar Zeilen reichen für den Anfang, in der Sprache Ihrer Wahl. Wir antworten innerhalb von 48 Stunden – und zwar aus der Entwicklung, nicht aus dem Vertrieb.",
       "videoAlt": "Acht gebrochen weiße Keramikkacheln in einem Raster auf Leinen, eine blaue Kachel gleitet in das letzte freie Feld",
@@ -1213,7 +1214,7 @@
         "Ihre Daten,",
         "so wenig wie nötig."
       ],
-      "lede": "Wir erheben nur, was wir brauchen, um Ihnen zu antworten und diese Website zu betreiben. Keine Cookies, keine Analyse-Tools, kein Tracking.",
+      "lede": "Wir erheben nur, was wir brauchen, um Ihnen zu antworten, Sie abzurechnen und diese Website zu betreiben. Keine Cookies, keine Analyse-Tools, kein Tracking.",
       "onThisPage": "Auf dieser Seite",
       "translationNote": "Diese Übersetzung dient nur der besseren Verständlichkeit; bei Abweichungen ist die englische Fassung maßgeblich.",
       "sections": {
@@ -1223,14 +1224,14 @@
         },
         "collect": {
           "title": "Welche Daten wir erheben",
-          "p1": "<b>Wenn Sie uns kontaktieren.</b> Wenn Sie das <form>Projektformular</form> nutzen oder uns eine E-Mail schreiben, erhalten wir Ihren Namen, Ihre E-Mail-Adresse, Angaben zu Ihrem Vorhaben, einen Budgetrahmen, sofern Sie einen auswählen, Ihre Nachricht und alles, was Sie darüber hinaus mitteilen.",
+          "p1": "<b>Wenn Sie uns kontaktieren.</b> Wenn Sie das <form>Projektformular</form> nutzen oder uns eine E-Mail schreiben, erhalten wir Ihren Namen, Ihre E-Mail-Adresse, Angaben zu Ihrem Vorhaben, einen Budgetrahmen, sofern Sie einen auswählen, Ihre Nachricht und alles, was Sie darüber hinaus mitteilen. Wenn Sie uns per WhatsApp schreiben, erhalten wir die Nummer, von der Sie schreiben, und den Inhalt Ihrer Nachrichten. WhatsApp wird von Meta Platforms betrieben, das diese Nachrichten nach seiner eigenen Datenschutzrichtlinie verarbeitet. <b>Wenn Sie bezahlen.</b> Kartenzahlungen und Lastschriften wickelt Stripe ab, das diese Zahlungsdaten direkt verarbeitet. Wir erhalten nur, was wir für die Abrechnung und Verwaltung Ihres Abonnements brauchen.",
           "p2": "<b>Wenn Sie die Website besuchen.</b> Wie die meisten Websites protokolliert unser Server bei jedem Aufruf übliche technische Angaben: IP-Adresse, Browser- und Gerätetyp, die aufgerufene Seite und den Zeitpunkt. Wir verwenden diese Angaben nicht, um Sie zu identifizieren.",
-          "p3": "<b>Cookies und Tracking.</b> Diese Website setzt keine Cookies und verwendet keine Analyse-, Werbe- oder Tracking-Tools. Schriften, Bilder und Videos werden von unserem eigenen Server ausgeliefert. Wenn Sie eine Sprache wählen oder die Leiste mit dem Sprachvorschlag schließen, speichert Ihr Browser diese Auswahl in seinem eigenen Speicher; sie wird nie an uns übermittelt."
+          "p3": "<b>Cookies und Tracking.</b> Diese Website setzt keine Cookies und verwendet keine Analyse-, Werbe- oder Tracking-Tools. Schriften, Bilder und Videos werden von unserem eigenen Server ausgeliefert. Wenn Sie eine Sprache oder eine Währung wählen oder die Leiste mit dem Sprachvorschlag schließen, speichert Ihr Browser diese Auswahl in seinem eigenen Speicher; sie wird nie an uns übermittelt."
         },
         "use": {
           "title": "Wofür wir die Daten verwenden und auf welcher Rechtsgrundlage",
           "i1": "<b>Um Ihnen zu antworten und ein von Ihnen angefragtes Angebot zu erstellen</b>: Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO).",
-          "i2": "<b>Um ein Projekt umzusetzen</b>, wenn wir zusammenarbeiten: Erfüllung unseres Vertrags (Art. 6 Abs. 1 lit. b DSGVO).",
+          "i2": "<b>Um ein Projekt umzusetzen und Ihren Tarif abzurechnen</b>, wenn wir zusammenarbeiten: Erfüllung unseres Vertrags (Art. 6 Abs. 1 lit. b DSGVO).",
           "i3": "<b>Um die Website sicher und funktionsfähig zu halten</b>, anhand von Serverprotokollen: unser berechtigtes Interesse am Schutz der Website und ihrer Besucher (Art. 6 Abs. 1 lit. f DSGVO)."
         },
         "never": {
@@ -1239,7 +1240,7 @@
         },
         "share": {
           "title": "Wer die Daten außerdem verarbeitet",
-          "p1": "Nur die Dienstleister, die wir für den Betrieb der Website und die Beantwortung Ihrer Anfrage benötigen: unser Hosting-Anbieter, der die Serverprotokolle speichert; unser Team-Chat (Slack), der die Einsendungen über das Projektformular empfängt; und unser E-Mail-Anbieter, der die Nachrichten speichert, die Sie uns senden. Sie verarbeiten die Daten nach unseren Weisungen und dürfen sie nicht für eigene Zwecke verwenden.",
+          "p1": "Nur die Dienstleister, die wir für den Betrieb der Website und die Beantwortung Ihrer Anfragen benötigen: unser Hosting-Anbieter, der die Serverprotokolle speichert; unser Team-Chat (Slack), der die Einsendungen über das Projektformular empfängt; unser E-Mail-Anbieter, der die Nachrichten speichert, die Sie uns per E-Mail senden; Meta Platforms, das WhatsApp betreibt und Ihre WhatsApp-Nachrichten übermittelt; sowie Stripe, das Karten- und Lastschriftzahlungen abwickelt. Hosting-, Chat- und E-Mail-Anbieter verarbeiten die Daten nach unseren Weisungen und dürfen sie nicht für eigene Zwecke verwenden. Meta und Stripe verarbeiten die oben beschriebenen Daten nach ihren eigenen Datenschutzrichtlinien.",
           "p2": "Ihre Daten können außerhalb des Landes verarbeitet werden, in dem Sie leben. Wo das Gesetz es verlangt, nutzen wir die dort vorgesehenen Garantien, etwa Standardvertragsklauseln."
         },
         "keep": {
@@ -1267,12 +1268,388 @@
         }
       }
     },
+    "terms": {
+      "title": "AGB und Impressum",
+      "description": "Die Bedingungen für StationByte-Websites: Tarife, 12 Monate Mindestlaufzeit, Abrechnung, Kündigung und wer wir sind. StationByte LLC, Delaware.",
+      "ogAlt": "Das Kachel-Zeichen von StationByte neben den Worten Die Bedingungen, in einfachen Worten",
+      "current": "AGB",
+      "eyebrow": "AGB und Impressum · Stand: {date}",
+      "heading": [
+        "Die Bedingungen,",
+        "in klaren Worten."
+      ],
+      "lede": "Was Sie bekommen, was Sie zahlen und was passiert, wenn einer von uns aufhört. Diese Seite ist zugleich unser Impressum.",
+      "onThisPage": "Auf dieser Seite",
+      "translationNote": "Diese Übersetzung dient nur der besseren Verständlichkeit; bei Abweichungen ist die englische Fassung maßgeblich.",
+      "sections": {
+        "provider": {
+          "title": "Wer wir sind",
+          "p1": "Dieser Service wird von der StationByte LLC („StationByte“, „wir“) erbracht, einer Limited Liability Company nach dem Recht von Delaware, USA. Sie wird von Pablo Italo aus Barcelona, Spanien, betrieben.",
+          "p2": "Kontakt: <mail>contact@stationbyte.com</mail>. Wir antworten innerhalb von 48 Stunden. Diese Seite ist zugleich unser Impressum."
+        },
+        "service": {
+          "title": "Der Service",
+          "p1": "Wir erstellen, hosten und pflegen die Website Ihres Unternehmens. Sie wählen einen Tarif: Essential (Ihre Website unter einer Adresse auf stationbyte.com), Professional (eigene Domain, auf Ihren Namen registriert, Verlängerung inklusive) oder das Komplettpaket Complete (Professional, dazu gegen eine Einmalzahlung Logo und Markenauftritt, Einrichtung des Google-Unternehmensprofils und 3 zusätzliche Seiten).",
+          "p2": "<link>Die Seite zu den Websites</link> zeigt die Tarife, die Preise und den Umfang jedes Tarifs. Es gilt der Tarif, den Sie mit uns per WhatsApp oder E-Mail bestätigen. Wir streben an, Ihre Website innerhalb von 48 Geschäftsstunden nach Erhalt Ihres Logos und Ihrer Fotos online zu stellen. Das ist ein Ziel, keine Zusage."
+        },
+        "term": {
+          "title": "Mindestlaufzeit und Kündigung",
+          "p1": "Jeder Tarif hat eine Mindestlaufzeit von 12 Monaten. Sie beginnt mit Ihrer ersten Monatszahlung. Danach läuft der Tarif monatlich weiter, und Sie können jederzeit kündigen.",
+          "p2": "Kündigen Sie während der Mindestlaufzeit von 12 Monaten, sind die restlichen Monate dieser Laufzeit weiterhin fällig. Sie können sie als Einmalbetrag zahlen oder die restlichen Monate in monatlichen Raten begleichen.",
+          "p3": "Für die Website selbst fällt keine Setup-Gebühr an.",
+          "p4": "Zur Kündigung schreiben Sie uns an <mail>contact@stationbyte.com</mail> oder per WhatsApp. Die Kündigung wird zum Ende des Monats wirksam, in dem Sie kündigen."
+        },
+        "billing": {
+          "title": "Preise und Zahlung",
+          "p1": "Die Monatsgebühr zahlen Sie per Karte oder Lastschrift, einmal im Monat. Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben. Geben Sie die Website nicht frei, schulden Sie keine Monatsgebühr, und bereits bezahlte Zusatzleistungen werden erstattet.",
+          "p2": "Die Preise werden in US-Dollar, Euro, Pfund oder brasilianischen Real angezeigt. Wir stellen Rechnungen als StationByte LLC (USA). Unternehmen in der EU und im Vereinigten Königreich führen die Umsatzsteuer selbst ab (Reverse-Charge-Verfahren). In den USA kann je nach Bundesstaat Sales Tax anfallen. In Brasilien kann Ihre Bank oder Karte bei internationalen Zahlungen IOF berechnen. Ihre Steuerberatung kann bestätigen, was für Sie gilt.",
+          "p3": "Wir bieten diesen Service Unternehmen und Selbstständigen an, nicht Verbrauchern."
+        },
+        "extras": {
+          "title": "Zusatzleistungen",
+          "p1": "Zusatzleistungen wählen Sie zusätzlich zu Ihrem Tarif: weitere Seiten, eine zweite Sprache, die Einrichtung des Google-Profils oder ein Markenauftritt. Jede Zusatzleistung ist eine Einmalzahlung und ändert Ihre Monatsgebühr nie.",
+          "p2": "Eine Zusatzleistung zahlen Sie, bevor wir mit dieser Arbeit beginnen. Geben Sie die Website nicht frei, erstatten wir die bezahlten Zusatzleistungen. Nach Ihrer Freigabe werden Zusatzleistungen nicht erstattet."
+        },
+        "content": {
+          "title": "Ihre Inhalte",
+          "p1": "Sie senden uns Ihr Logo, Ihre Fotos, Ihre Texte, Ihre Leistungen und Ihr Einsatzgebiet. Für das, was Sie senden, sind Sie verantwortlich.",
+          "p2": "Sie bestätigen, dass die Inhalte Ihnen gehören oder dass Sie sie nutzen dürfen, einschließlich Logos und Fotos, und dass sie rechtmäßig sind und keine Rechte Dritter verletzen. Erhebt jemand Ansprüche wegen Inhalten, die Sie geliefert haben, liegt die Verantwortung bei Ihnen."
+        },
+        "changes": {
+          "title": "Änderungen an Ihrer Website",
+          "p1": "Ihr Tarif enthält eine kleine Änderung pro Monat: einen Text, einen Preis, Ihre Öffnungszeiten oder ein paar Fotos aktualisieren. Größere Änderungen, etwa eine neue Seite, sind Zusatzleistungen."
+        },
+        "stop": {
+          "title": "Wenn die Zahlungen enden",
+          "p1": "Zahlen Sie nicht mehr, geht Ihre Website offline.",
+          "p2": "Bei Professional oder dem Komplettpaket Complete ist die Domain auf Ihren Namen registriert und bleibt Ihre. Wir schicken Ihnen Ihre Texte und Fotos, damit Sie sie überall verwenden können.",
+          "p3": "Eine Essential-Adresse (ihrbetrieb.stationbyte.com) gehört uns und funktioniert nicht mehr, sobald die Website offline ist.",
+          "p4": "Nicht mehr zahlen ist nicht dasselbe wie kündigen. Während der Mindestlaufzeit sind die restlichen Monate weiterhin fällig, wie oben beschrieben."
+        },
+        "ip": {
+          "title": "Geistiges Eigentum",
+          "p1": "Alle Rechte an Ihren Inhalten, Ihrem Logo und Ihrem Firmennamen bleiben bei Ihnen. Gestalten wir Ihr Logo oder Ihren Markenauftritt als Zusatzleistung, gehören Ihnen die fertigen Dateien, sobald die Zusatzleistung bezahlt ist.",
+          "p2": "Wir behalten die Rechte an Code, Vorlagen, Designs und Werkzeugen der Website, die wir auch für andere Kunden nutzen. Solange Ihr Tarif aktiv ist, dürfen Sie die Website für Ihr Unternehmen nutzen. Diese Erlaubnis endet mit dem Tarif."
+        },
+        "liability": {
+          "title": "Gewährleistung und Haftung",
+          "p1": "Wir erstellen und betreiben den Service sorgfältig, stellen ihn aber „wie besehen“ bereit. Wir versprechen nicht, dass die Website fehlerfrei oder immer erreichbar ist oder dass sie Ihnen eine bestimmte Zahl an Kunden, Suchplatzierungen oder Verkäufen bringt. Ob Ihr Google-Profil verifiziert wird, entscheidet Google.",
+          "p2": "Soweit gesetzlich zulässig, ist unsere Haftung für jeden Anspruch insgesamt auf den Betrag begrenzt, den Sie uns in den 12 Monaten vor dem Anspruch gezahlt haben. Wir haften nicht für mittelbare Schäden, etwa entgangenen Gewinn, entgangene Geschäfte oder Datenverlust.",
+          "p3": "Nichts in diesen Bedingungen beschränkt eine Haftung, die sich gesetzlich nicht beschränken lässt."
+        },
+        "law": {
+          "title": "Anwendbares Recht",
+          "p1": "Für diese Bedingungen gilt das Recht des US-Bundesstaats Delaware, unbeschadet zwingender Verbraucherrechte.",
+          "p2": "Wenn etwas schiefgeht, schreiben Sie uns zuerst an <mail>contact@stationbyte.com</mail>. Wir klären das lieber direkt mit Ihnen."
+        },
+        "updates": {
+          "title": "Änderungen dieser Bedingungen",
+          "p1": "Wir können diese Bedingungen aktualisieren. Das Datum oben zeigt die neueste Fassung. Betrifft eine Änderung einen Tarif, den Sie bereits haben, informieren wir Sie per E-Mail, bevor sie gilt."
+        }
+      }
+    },
     "notFound": {
       "title": "Seite nicht gefunden",
       "eyebrow": "Fehler 404",
       "heading": "Dieses Feld ist leer.",
       "body": "Die angefragte Seite gibt es hier nicht. Vielleicht ist sie beim Umbau der Website umgezogen.",
       "back": "Zur Startseite"
+    },
+    "websites": {
+      "title": "Website für Handwerker und lokale Betriebe",
+      "description": "Eine professionelle Website für Ihren Betrieb, ohne versteckte Kosten. Mit Ihrem Logo, Ihren Farben und Fotos, in 48 Stunden online. Ab 25 € im Monat.",
+      "ogAlt": "Website eines lokalen Renovierungsbetriebs auf Laptop und Smartphone",
+      "current": "Websites",
+      "eyebrow": "Websites für lokale Betriebe",
+      "heading": [
+        "Ihre Website.",
+        "Keine versteckten Kosten."
+      ],
+      "lede": "Wir bauen sie mit Ihrem Logo, Ihren Fotos und Leistungen und stellen sie in 48 Stunden online. Sie zahlen nur eine Monatsgebühr – Hosting, Pflege und eine Änderung pro Monat inklusive.",
+      "ctaPrimary": "Ja, ich will meine Website",
+      "ctaNote": "Öffnet WhatsApp. Unverbindlich: Die erste Monatszahlung wird erst fällig, wenn Sie Ihre Website freigegeben haben.",
+      "ctaPrices": "Preise ansehen",
+      "chips": [
+        "Keine versteckten Kosten",
+        "In 48 h online",
+        "Ab {price}/Monat"
+      ],
+      "waOpens": "(öffnet WhatsApp)",
+      "tradesLabel": "Gemacht für",
+      "trades": [
+        "RENOVIERUNG",
+        "SANITÄR",
+        "ELEKTRO",
+        "MALER",
+        "UND MEHR"
+      ],
+      "demoBadge": "Beispiel",
+      "demoDesktopAlt": "Beispiel-Website eines Renovierungsbetriebs auf einem Laptop",
+      "demoPhoneAlt": "Dieselbe Beispiel-Website auf einem Smartphone",
+      "promisesLabel": "Unsere Versprechen",
+      "promises": [
+        {
+          "title": "Keine versteckten Kosten",
+          "body": "Jeden Preis sehen Sie, bevor Sie wählen. Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben."
+        },
+        {
+          "title": "In 48 Stunden online",
+          "body": "48 Stunden an Werktagen ab Erhalt Ihres Logos und Ihrer Fotos. Gestalten wir Ihr Logo, geht die Website online, sobald Sie es freigegeben haben."
+        },
+        {
+          "title": "Ihre eigene Domain",
+          "body": "Bei Professional und beim Komplettpaket auf Ihren Namen registriert. Wenn Sie gehen, nehmen Sie sie mit."
+        },
+        {
+          "title": "Eine Person, per WhatsApp",
+          "body": "Sie sprechen immer mit derselben Person. Keine Hotline."
+        }
+      ],
+      "gallery": {
+        "eyebrow": "Beispiele",
+        "title": [
+          "Design wählen.",
+          "Ihr Logo, Ihre Farben."
+        ],
+        "lede": "Drei Designs pro Branche, bereit für Ihren Namen, Ihr Logo, Ihre Farben und Fotos. So sehen sie auf einem MacBook und einem iPhone aus.",
+        "tabsLabel": "Beispiele nach Branche",
+        "tabs": {
+          "reformas": "Renovierung",
+          "fontaneria": "Sanitär",
+          "electricidad": "Elektro",
+          "pintura": "Maler"
+        },
+        "design": "Design {n}",
+        "viewDemo": "Demo ansehen",
+        "newTab": "(öffnet in einem neuen Tab)",
+        "altMac": "Beispiel-Website für den Bereich {trade}, Design {n}, auf einem MacBook",
+        "altPhone": "Beispiel-Website für den Bereich {trade}, Design {n}, auf einem iPhone",
+        "note": "Betriebe, Texte und Fotos sind Beispiele."
+      },
+      "founder": {
+        "eyebrow": "Wer dahintersteht",
+        "title": [
+          "Dahinter steht ein Mensch,",
+          "keine Plattform."
+        ],
+        "body": "Ich bin Pablo, Webentwickler in Barcelona. Ich habe diesen Service gestartet, damit ein Sanitärbetrieb, ein Maler oder eine Renovierungsfirma eine gute Website bekommt, ohne eine hohe Setup-Gebühr zu zahlen. Sie schreiben mir per WhatsApp, und ich antworte selbst.",
+        "name": "Pablo Italo",
+        "role": "Webentwickler · Barcelona",
+        "cta": "Schreiben Sie mir per WhatsApp",
+        "photoAlt": "Pablo Italo, Gründer von StationByte"
+      },
+      "plansEyebrow": "Tarife",
+      "plansTitle": [
+        "Tarif wählen.",
+        "Jederzeit wechseln."
+      ],
+      "plansLede": "Jeder Tarif nutzt Ihren eigenen Auftritt: Ihr Logo, Ihre Farben und Fotos. Unterschiede gibt es nur bei der Webadresse und den enthaltenen Leistungen.",
+      "perMonth": "/Monat",
+      "plusOnce": "+ {amount} einmalig",
+      "separately": "Einzeln: {amount} · Sie sparen {saving}",
+      "recommended": "Empfohlen",
+      "recommendedWhy": "Für {amount} mehr: Ihre eigene Domain.",
+      "planFooter": "12 Monate Mindestlaufzeit, danach monatlich kündbar. Keine versteckten Kosten. Kündigen Sie in den ersten 12 Monaten, zahlen Sie die restlichen Monate in monatlichen Raten. Endpreis, monatlich abgerechnet.",
+      "currencyLabel": "Währung",
+      "currencyNotes": {
+        "EUR": "Endpreise in Euro, abgerechnet von StationByte LLC (USA). Unternehmen in der EU führen die Umsatzsteuer im Reverse-Charge-Verfahren selbst ab.",
+        "BRL": "Endpreise in brasilianischen Real, abgerechnet von StationByte LLC (USA). Ihre Bank oder Kartengesellschaft kann bei Auslandszahlungen IOF aufschlagen.",
+        "USD": "Preise in US-Dollar, abgerechnet von StationByte LLC. Je nach Bundesstaat kann Sales Tax anfallen.",
+        "GBP": "Endpreise in britischen Pfund, abgerechnet von StationByte LLC (USA). Britische Unternehmen führen die Umsatzsteuer (VAT) im Reverse-Charge-Verfahren selbst ab."
+      },
+      "plans": {
+        "essential": {
+          "name": "Basis",
+          "for": "Sofort online, zum kleinsten Preis.",
+          "address": "ihrbetrieb.stationbyte.com",
+          "features": [
+            "Komplette Website mit Ihrem Logo, Ihren Farben und Fotos",
+            "WhatsApp- und Anruf-Button",
+            "Formular für Angebotsanfragen",
+            "Hosting, SSL-Zertifikat, Impressum und Datenschutzerklärung",
+            "Eine kleine Änderung pro Monat"
+          ],
+          "cta": "Basis wählen"
+        },
+        "professional": {
+          "name": "Professional",
+          "for": "Ihre eigene Domain, auf Ihren Namen registriert.",
+          "address": "ihrbetrieb.de",
+          "features": [
+            "Alles aus Basis",
+            "Eigene Domain auf Ihren Namen",
+            "Domain-Verlängerung inklusive",
+            "Mehr Vertrauen auf Visitenkarten, Firmenwagen und Angeboten"
+          ],
+          "cta": "Professional wählen"
+        },
+        "complete": {
+          "name": "Komplettpaket",
+          "for": "Gleiche Monatsgebühr wie Professional, plus einmalig {amount} für Logo, Google-Profil und 3 Seiten.",
+          "address": "ihrbetrieb.de",
+          "features": [
+            "Alles aus Professional",
+            "Markenauftritt: Logo, Farben und Schriften",
+            "Google Unternehmensprofil eingerichtet",
+            "3 zusätzliche Seiten, eine pro Leistung"
+          ],
+          "cta": "Paket wählen"
+        }
+      },
+      "extrasEyebrow": "Extras",
+      "extrasTitle": [
+        "Nur was Sie brauchen.",
+        "Einmal bezahlt."
+      ],
+      "extrasLede": "Extras zahlen Sie einmalig. Ihre Monatsgebühr steigt dadurch nie.",
+      "extras": {
+        "page": {
+          "name": "Zusätzliche Seite",
+          "body": "Eine eigene Seite für eine Leistung, etwa „Badsanierung in Köln“. So werden Sie gefunden, wenn jemand genau danach sucht.",
+          "unit": "pro Seite"
+        },
+        "language": {
+          "name": "Zweite Sprache",
+          "body": "Ihre gesamte Website auf Englisch, Türkisch oder in einer anderen Sprache, mit Sprachumschalter.",
+          "unit": "pro Sprache"
+        },
+        "google": {
+          "name": "Google-Profil",
+          "body": "Wir vervollständigen Ihr Profil in Google Maps: Kategorien, Leistungen, Öffnungszeiten, Einsatzgebiete, Fotos, Links zu Website und WhatsApp sowie ein Link und QR-Code für Bewertungen. Die Verifizierung liegt bei Google.",
+          "unit": "einmalige Einrichtung"
+        },
+        "brand": {
+          "name": "Markenauftritt",
+          "body": "Noch kein Logo? Zwei oder drei Logo-Entwürfe, eine Korrekturrunde, eine Farbpalette und Schriften. Sie erhalten alle Dateien, und Ihre Website baut darauf auf.",
+          "unit": "für Betriebe ohne Logo"
+        }
+      },
+      "calc": {
+        "plan": "Tarif",
+        "extras": "Extras, einmalig",
+        "pages": "Zusätzliche Seiten",
+        "languages": "Zusätzliche Sprachen",
+        "add": "Eine hinzufügen",
+        "remove": "Eine entfernen",
+        "included": "Inklusive",
+        "packPagesNote": "3 im Paket enthalten",
+        "summary": "Ihr Angebot",
+        "once": "Einmalig",
+        "onceNone": "Nur bei Extras",
+        "onceSome": "Zahlbar vor Projektstart",
+        "monthly": "Monatsgebühr",
+        "monthlyNote": "12 Monate Mindestlaufzeit, danach monatlich kündbar",
+        "packLine": "Komplettpaket",
+        "cta": "Dieses Angebot per WhatsApp anfragen"
+      },
+      "stepsEyebrow": "Ablauf",
+      "stepsTitle": [
+        "Vom Beispiel",
+        "zur fertigen Website."
+      ],
+      "stepsPause": "Pause",
+      "stepsPlay": "Abspielen",
+      "stepsVisual": {
+        "chatFrom": "Pablo · StationByte",
+        "chatText": "Hier ist das Beispiel, das wir für Ihren Betrieb gemacht haben:",
+        "time": "48 h",
+        "chatReply": "Sieht super aus. Machen wir.",
+        "files": [
+          "Logo",
+          "Fotos",
+          "Leistungen",
+          "Gebiete"
+        ],
+        "live": "Online",
+        "care": [
+          "Hosting und Sicherheit",
+          "Monatliche Änderung",
+          "Backups"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Beispiel ansehen",
+          "body": "Wir schicken Ihnen eine Beispiel-Website, gemacht für Ihren Betrieb. Unverbindlich."
+        },
+        {
+          "title": "Per WhatsApp zusagen",
+          "body": "Schicken Sie Ihr Logo und ein paar Fotos Ihrer Arbeit, Ihre Leistungen und Ihr Einsatzgebiet."
+        },
+        {
+          "title": "In 48 Stunden online",
+          "body": "Wir passen sie an Ihre Marke an und schalten sie live. Sie bekommen den Link zum Teilen."
+        },
+        {
+          "title": "Wir kümmern uns",
+          "body": "Hosting, Sicherheit und eine Änderung pro Monat. Extras buchen Sie jederzeit dazu."
+        }
+      ],
+      "faqEyebrow": "Fragen",
+      "faqTitle": [
+        "Klare Antworten,",
+        "kein Kleingedrucktes."
+      ],
+      "faq": [
+        {
+          "q": "Gibt es eine Mindestlaufzeit?",
+          "a": "Ja, 12 Monate. Für die Website selbst fällt keine Setup-Gebühr an. Danach läuft der Vertrag monatlich weiter, und Sie können jederzeit kündigen. Kündigen Sie früher, zahlen Sie die restlichen Monate in monatlichen Raten."
+        },
+        {
+          "q": "Und wenn sie mir nicht gefällt?",
+          "a": "Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben. Geben Sie sie nicht frei, zahlen Sie nie die Monatsgebühr, und bereits bezahlte Zusatzleistungen werden erstattet. Nach der Freigabe werden Zusatzleistungen nicht erstattet."
+        },
+        {
+          "q": "Gehört die Domain mir?",
+          "a": "Bei Professional und beim Komplettpaket ja. Sie wird auf Ihren Namen registriert, und wir zahlen die Verlängerung, solange Ihr Tarif läuft. Wenn Sie kündigen, nehmen Sie die Domain mit."
+        },
+        {
+          "q": "Kann ich mit Basis starten und später zu Professional wechseln?",
+          "a": "Ja, jederzeit und ohne Kosten. Es bleibt dieselbe Website: Wir verbinden Ihre Domain, und die alte Adresse leitet auf die neue weiter."
+        },
+        {
+          "q": "Was zählt als kleine Änderung pro Monat?",
+          "a": "Ein neuer Text, ein Preis, Ihre Öffnungszeiten oder ein paar Fotos. Größere Änderungen wie eine neue Seite sind Extras."
+        },
+        {
+          "q": "Was muss ich Ihnen schicken?",
+          "a": "Ihr Logo, falls vorhanden, ein paar Fotos Ihrer Arbeit, Ihre Leistungen und Ihr Einsatzgebiet. Noch kein Logo? Das gestalten wir Ihnen."
+        },
+        {
+          "q": "Kommen noch Steuern dazu?",
+          "a": "Nein, die Preise sind Endpreise. Wir rechnen über StationByte LLC ab, ein US-Unternehmen. In der EU und im Vereinigten Königreich führen Unternehmen die Umsatzsteuer im Reverse-Charge-Verfahren selbst ab. In Brasilien kann Ihre Bank IOF aufschlagen, in den USA hängt die Sales Tax vom Bundesstaat ab. Ihre Steuerberatung sagt Ihnen, was für Sie gilt."
+        },
+        {
+          "q": "Wie bezahle ich?",
+          "a": "Die Monatsgebühr zahlen Sie per Karte oder Lastschrift, die erste wird fällig, wenn Ihre Website online und freigegeben ist. Zusatzleistungen zahlen Sie einmalig, bevor wir mit dieser Arbeit beginnen."
+        },
+        {
+          "q": "Was passiert mit meiner Website, wenn ich nicht mehr zahle?",
+          "a": "Die Website geht offline, aber die Domain bleibt Ihre, und wir schicken Ihnen Ihre Texte und Fotos, damit Sie sie überall weiterverwenden können."
+        },
+        {
+          "q": "Wer steckt dahinter?",
+          "a": "StationByte ist ein kleines Softwarestudio unter der Leitung von Pablo Italo, einem Entwickler mit Sitz in Barcelona. Wir rechnen über StationByte LLC ab, unser US-Unternehmen."
+        },
+        {
+          "q": "Gibt es versteckte Kosten?",
+          "a": "Nein. Jeden Preis sehen Sie, bevor Sie wählen. Einmalige Beträge fallen nur für die Zusatzleistungen an, die Sie wählen, auch für die Einmalgebühr des Komplettpakets. Die sehen Sie auf dessen Karte und in Ihrem Angebot."
+        }
+      ],
+      "wa": {
+        "hero": "Hallo, ich habe die Beispiel-Website gesehen und möchte auch eine. Mein Betrieb: ",
+        "plan": "Hallo, ich interessiere mich für {plan}. Mein Betrieb: ",
+        "quote": "Hallo, ich möchte dieses Angebot: {summary}. Mein Betrieb: ",
+        "sticky": "Hallo, ich möchte meine Website. Mein Betrieb: "
+      },
+      "sticky": "Ab {price}/Monat · keine versteckten Kosten",
+      "stickyCta": "Jetzt anfragen",
+      "closingTitle": [
+        "Ihre Website online,",
+        "noch diese Woche?"
+      ],
+      "closingBody": "Sagen Sie per WhatsApp zu, und wir fragen nach, was noch fehlt. Keine versteckten Kosten.",
+      "termsLink": "Allgemeine Geschäftsbedingungen"
     }
   },
   "schema": {
@@ -1289,7 +1666,7 @@
     "whatYouGet": "{title}: Was Sie bekommen"
   },
   "llms": {
-    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
+    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Außerdem baut das Studio Websites für lokale Betriebe als monatlichen Tarif ohne versteckte Kosten, plus optionale Zusatzleistungen gegen Einmalzahlung. Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
     "pages": "Seiten",
     "homeLink": "Startseite",
     "home": "was das Studio macht, ausgewählte Projekte, Leistungen, Prozess, Studio und Kontakt.",
@@ -1303,7 +1680,6 @@
     "fullText": "Volltext für Sprachmodelle",
     "sitemap": "Sitemap",
     "languages": "Weitere Sprachen",
-    "languagesNote": "Dieselbe Website in anderen Sprachen:",
     "whatYouGet": "Was Sie bekommen:",
     "approach": "Vorgehen:",
     "questions": "Häufige Fragen von Kunden:",

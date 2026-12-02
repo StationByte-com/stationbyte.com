@@ -39,6 +39,9 @@ export default function LanguageSuggest({ suggestions, placement }: { suggestion
       // Blocked storage: treat as no choice yet.
     }
     if (stored) return;
+    // Links we send a prospect (a priced offer, or a campaign link to /websites) are already in their language: don't second-guess it.
+    const q = new URLSearchParams(window.location.search);
+    if (q.has("currency") || (pathname === "/websites" && q.has("utm_source"))) return;
     const want = preferred();
     // Reading the browser's language can only happen after hydration, so this one state update is the point of the effect.
     // oxlint-disable-next-line react-hooks/set-state-in-effect
@@ -46,7 +49,16 @@ export default function LanguageSuggest({ suggestions, placement }: { suggestion
     const hide = () => setTarget(null);
     window.addEventListener(CHOSEN, hide);
     return () => window.removeEventListener(CHOSEN, hide);
-  }, [locale]);
+  }, [locale, pathname]);
+
+  // While the phone card is open, other bottom bars (the /websites sticky button) step aside instead of covering it.
+  useEffect(() => {
+    if (placement !== "bottom" || !target) return;
+    document.documentElement.dataset.languageSuggest = "";
+    return () => {
+      delete document.documentElement.dataset.languageSuggest;
+    };
+  }, [placement, target]);
 
   if (!target) return null;
   const s = suggestions[target];

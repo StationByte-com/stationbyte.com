@@ -1,0 +1,62 @@
+import type { DemoBusiness, DemoLang } from "../types";
+
+/** The three fictional businesses behind this demo: renovation firms in Valencia, Portland (Oregon) and Porto Alegre (separate businesses). Numbers are never dialed. */
+export const business: Record<DemoLang, DemoBusiness> = {
+  es: {
+    name: "Rajoleta Reformas",
+    tagline: "Un solo jefe de obra, de la visita a las llaves",
+    city: "Valencia",
+    phoneDisplay: "600 000 083",
+    rating: 4.9,
+    reviews: 86,
+    years: 14,
+    owner: "Pau",
+    areas: ["Valencia", "Burjassot", "Paterna", "Mislata", "Alboraya", "Torrent"],
+    category: "Empresa de reformas",
+    hours: "Lun–Sáb 8:00–20:00",
+    reviewSamples: [
+      { name: "Eva M.", text: "Pau nos hizo el baño en nueve días. Cada tarde nos mandaba por WhatsApp una foto de cómo iba.", when: "hace 2 semanas" },
+      { name: "Vicente G.", text: "Reformamos el piso entero en Benimaclet. Pau coordinó a todos los oficios y solo tuvimos que hablar con él.", when: "hace 2 meses" },
+      { name: "Lorena J.", text: "Protegió la escalera de la finca y limpió cada día. Los vecinos ni se quejaron.", when: "hace 5 meses" },
+    ],
+    brand: { primary: "#0E4F55", onPrimary: "#FFFFFF", secondary: "#E86A33", ink: "#0E3B40", paper: "#FFF8EE" },
+  },
+  en: {
+    name: "Salal Remodeling",
+    tagline: "One contractor, start to finish",
+    city: "Portland, OR",
+    phoneDisplay: "(503) 555-0182",
+    rating: 4.8,
+    reviews: 47,
+    years: 11,
+    owner: "Nate",
+    areas: ["Portland", "Beaverton", "Lake Oswego", "Milwaukie", "Tigard", "Gresham"],
+    category: "General contractor",
+    hours: "Mon–Sat 7am–5pm",
+    reviewSamples: [
+      { name: "Lauren K.", text: "Nate redid our hall bathroom in under three weeks and texted us a photo update on WhatsApp every evening.", when: "2 weeks ago" },
+      { name: "Ryan P.", text: "Whole-home remodel of our 1920s house in Sellwood. Nate ran every sub, swapped out the old knob-and-tube, and we only ever dealt with him.", when: "2 months ago" },
+      { name: "Emily S.", text: "He covered the stairs and floors, cleaned up every day, and every city inspection passed the first time.", when: "5 months ago" },
+    ],
+    brand: { primary: "#0F5C60", onPrimary: "#FFFFFF", secondary: "#E0A93B", ink: "#10363A", paper: "#F6F8F4" },
+  },
+  pt: {
+    name: "Tramela Reformas",
+    tagline: "Um só responsável, da visita à entrega das chaves",
+    city: "Porto Alegre",
+    phoneDisplay: "(51) 90000-0081",
+    rating: 4.8,
+    reviews: 132,
+    years: 10,
+    owner: "Tiago",
+    areas: ["Porto Alegre", "Canoas", "Viamão", "Gravataí", "Cachoeirinha", "Guaíba"],
+    category: "Empresa de reformas",
+    hours: "Seg–Sáb 8h–19h",
+    reviewSamples: [
+      { name: "Bruna S.", text: "O Tiago fez nosso banheiro em nove dias e mandava foto pelo WhatsApp todo fim de tarde.", when: "há 2 semanas" },
+      { name: "Leandro P.", text: "Reforma do apartamento inteiro no Menino Deus. O Tiago coordenou todo mundo e a gente só falava com ele.", when: "há 2 meses" },
+      { name: "Priscila T.", text: "Protegeu o hall e a escada do prédio e limpou tudo todo dia. Nenhum vizinho reclamou.", when: "há 5 meses" },
+    ],
+    brand: { primary: "#0D5A50", onPrimary: "#FFFFFF", secondary: "#F08A96", ink: "#0A3A35", paper: "#F2F7F5" },
+  },
+};

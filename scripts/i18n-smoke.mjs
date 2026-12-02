@@ -15,7 +15,7 @@ const source = fs.readFileSync(path.join(root, "src/i18n/locales.ts"), "utf8");
 const locales = [...source.match(/export const locales = \[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]);
 const htmlLang = Object.fromEntries([...source.matchAll(/"?([a-z-]+)"?: \{ name: "[^"]+", short: "[^"]+", htmlLang: "([^"]+)"/g)].map((m) => [m[1], m[2]]));
 const services = [...fs.readFileSync(path.join(root, "src/content/services.ts"), "utf8").matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]);
-const paths = ["/", "/work", "/work/skedez", "/services", ...services.map((s) => `/services/${s}`), "/process", "/studio", "/contact", "/privacy"];
+const paths = ["/", "/work", "/work/skedez", "/services", ...services.map((s) => `/services/${s}`), "/process", "/studio", "/contact", "/websites", "/privacy", "/terms"];
 const at = (locale, p) => (locale === "en" ? p : `/${locale}${p === "/" ? "" : p}`);
 
 let failures = 0;
