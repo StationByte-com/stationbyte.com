@@ -1214,7 +1214,7 @@
         "Zo min mogelijk",
         "van je data."
       ],
-      "lede": "We verzamelen alleen wat we nodig hebben om je te antwoorden en deze site te laten draaien. Geen cookies, geen analytics, geen tracking.",
+      "lede": "We verzamelen alleen wat we nodig hebben om je te antwoorden, je te factureren en deze site te laten draaien. Geen cookies, geen analytics, geen tracking.",
       "onThisPage": "Op deze pagina",
       "translationNote": "Dit is een vertaling voor het gemak; als deze afwijkt van de Engelse versie, geldt de Engelse versie.",
       "sections": {
@@ -1224,14 +1224,14 @@
         },
         "collect": {
           "title": "Wat we verzamelen",
-          "p1": "<b>Als je contact met ons opneemt.</b> Als je het <form>projectformulier</form> gebruikt of ons mailt, ontvangen we je naam, je e-mailadres, wat je bouwt, een budgetindicatie als je die kiest, je bericht en alles wat je verder besluit mee te sturen.",
+          "p1": "<b>Als je contact met ons opneemt.</b> Als je het <form>projectformulier</form> gebruikt of ons mailt, ontvangen we je naam, je e-mailadres, wat je bouwt, een budgetindicatie als je die kiest, je bericht en alles wat je verder besluit mee te sturen. Als je ons via WhatsApp een bericht stuurt, ontvangen we het nummer waarmee je schrijft en de inhoud van je berichten. WhatsApp wordt geleverd door Meta Platforms, dat die berichten verwerkt volgens zijn eigen privacybeleid. <b>Als je betaalt.</b> Betalingen met kaart en automatische incasso worden verwerkt door Stripe, dat die betaalgegevens rechtstreeks verwerkt. Wij ontvangen alleen wat nodig is om je te factureren en je abonnement te beheren.",
           "p2": "<b>Als je de site bezoekt.</b> Zoals de meeste websites registreert onze server bij elk verzoek standaard technische gegevens: IP-adres, type browser en apparaat, de opgevraagde pagina en het tijdstip. We gebruiken die niet om je te identificeren.",
           "p3": "<b>Cookies en tracking.</b> Deze site plaatst geen cookies en gebruikt geen analyse-, advertentie- of trackingtools. Lettertypen, afbeeldingen en video komen van onze eigen server. Als je een taal of valuta kiest, of de balk met de taalsuggestie sluit, onthoudt je browser die keuze in zijn eigen opslag; die keuze wordt nooit naar ons verstuurd."
         },
         "use": {
           "title": "Waarom we ze gebruiken en op welke grondslag",
           "i1": "<b>Om je te antwoorden en een voorstel op te stellen</b> waar je om hebt gevraagd: maatregelen op jouw verzoek voorafgaand aan een mogelijke overeenkomst (AVG art. 6(1)(b)).",
-          "i2": "<b>Om een project uit te voeren</b> als we samenwerken: uitvoering van onze overeenkomst (art. 6(1)(b)).",
+          "i2": "<b>Om een project uit te voeren en je abonnement te factureren</b> als we samenwerken: uitvoering van onze overeenkomst (art. 6(1)(b)).",
           "i3": "<b>Om de site veilig en werkend te houden</b>, met behulp van serverlogs: ons gerechtvaardigd belang bij het beschermen van de site en haar bezoekers (art. 6(1)(f))."
         },
         "never": {
@@ -1240,7 +1240,7 @@
         },
         "share": {
           "title": "Wie er verder mee werkt",
-          "p1": "Alleen de leveranciers die we nodig hebben om de site te laten draaien en je te antwoorden: onze hostingprovider, die serverlogs opslaat; onze teamchat (Slack), die inzendingen van het projectformulier ontvangt; en onze e-mailprovider, die de berichten opslaat die je ons stuurt. Zij verwerken gegevens volgens onze instructies en mogen ze niet voor eigen doeleinden gebruiken.",
+          "p1": "Alleen de leveranciers die we nodig hebben om de site te laten draaien en je te antwoorden: onze hostingprovider, die serverlogs opslaat; onze teamchat (Slack), die inzendingen van het projectformulier ontvangt; onze e-mailprovider, die de berichten opslaat die je ons per e-mail stuurt; Meta Platforms, dat WhatsApp levert en de berichten die je ons via WhatsApp stuurt doorgeeft; en Stripe, dat betalingen met kaart en automatische incasso verwerkt. Onze hosting-, chat- en e-mailleveranciers verwerken gegevens volgens onze instructies en mogen ze niet voor eigen doeleinden gebruiken. Meta en Stripe verwerken de hierboven beschreven gegevens volgens hun eigen privacybeleid.",
           "p2": "Je gegevens kunnen worden verwerkt buiten het land waar je woont. Waar de wet dat vereist, gebruiken we de waarborgen die de wet biedt, zoals standaardcontractbepalingen."
         },
         "keep": {
@@ -1295,20 +1295,20 @@
         "term": {
           "title": "Minimale looptijd en opzeggen",
           "p1": "Elk abonnement heeft een minimale looptijd van 12 maanden. Die begint met je eerste maandbetaling. Daarna loopt het abonnement maandelijks door en kun je op elk moment opzeggen.",
-          "p2": "Zeg je op tijdens de minimale looptijd van 12 maanden, dan blijven de resterende maanden van die looptijd verschuldigd. Je kunt ze in één bedrag betalen of maandelijks blijven betalen tot de looptijd afloopt.",
+          "p2": "Zeg je op tijdens de minimale looptijd van 12 maanden, dan blijven de resterende maanden van die looptijd verschuldigd. Je kunt ze in één keer betalen, of de resterende maanden in maandelijkse termijnen.",
           "p3": "Voor de website zelf zijn er geen opstartkosten.",
           "p4": "Om op te zeggen, schrijf je ons via <mail>contact@stationbyte.com</mail> of op WhatsApp. De opzegging gaat in aan het einde van de maand waarin je opzegt."
         },
         "billing": {
           "title": "Prijzen en betaling",
-          "p1": "De maandelijkse bijdrage betaal je met kaart of automatische incasso, één keer per maand. Je eerste maandbetaling is pas verschuldigd als je site live staat en je hem hebt goedgekeurd. Keur je de site niet goed, dan ben je geen maandbijdrage verschuldigd.",
+          "p1": "De maandelijkse bijdrage betaal je met kaart of automatische incasso, één keer per maand. Je eerste maandbetaling is pas verschuldigd als je site live staat en je hem hebt goedgekeurd. Keur je de site niet goed, dan ben je geen maandbijdrage verschuldigd, en de extra’s die je al hebt betaald krijg je terug.",
           "p2": "Prijzen staan in Amerikaanse dollars, euro’s, ponden of Braziliaanse real. We factureren vanuit StationByte LLC (VS). Bedrijven in de EU en het Verenigd Koninkrijk dragen zelf btw af via de verleggingsregeling. In de VS kan sales tax gelden, afhankelijk van je staat. In Brazilië kan je bank of kaart IOF rekenen op internationale betalingen. Je boekhouder kan bevestigen wat voor jou geldt.",
           "p3": "We bieden deze dienst aan bedrijven en zelfstandigen, niet aan consumenten."
         },
         "extras": {
           "title": "Extra’s",
           "p1": "Extra’s kies je boven op je abonnement: extra pagina’s, een tweede taal, het inrichten van je Google-profiel of een huisstijl. Elk extra is een eenmalige betaling en verandert je maandbijdrage nooit.",
-          "p2": "Een extra betaal je voordat we met dat werk beginnen. Als het werk eenmaal is begonnen, wordt de betaling niet terugbetaald."
+          "p2": "Een extra betaal je voordat we met dat werk beginnen. Keur je de site niet goed, dan krijg je de betaalde extra’s terug. Als je de site hebt goedgekeurd, worden extra’s niet terugbetaald."
         },
         "content": {
           "title": "Jouw inhoud",
@@ -1357,20 +1357,20 @@
     },
     "websites": {
       "title": "Website laten maken voor lokale bedrijven",
-      "description": "Een professionele website voor je bedrijf, zonder opstartkosten. Met je eigen logo, kleuren en foto’s, binnen 48 uur online. Vanaf € 25 per maand.",
+      "description": "Een professionele website voor je bedrijf, zonder verborgen kosten. Met je eigen logo, kleuren en foto’s, binnen 48 uur online. Vanaf € 25 per maand.",
       "ogAlt": "De website van een lokaal renovatiebedrijf op een laptop en een telefoon",
       "current": "Websites",
       "eyebrow": "Websites voor lokale bedrijven",
       "heading": [
         "Je eigen website.",
-        "Geen opstartkosten."
+        "Geen verborgen kosten."
       ],
       "lede": "We bouwen hem met je logo, foto’s en diensten en zetten hem binnen 48 uur online. Je betaalt alleen een vast bedrag per maand, met hosting, onderhoud en elke maand één wijziging inbegrepen.",
       "ctaPrimary": "Ja, ik wil mijn website",
       "ctaNote": "Opent WhatsApp. Vrijblijvend: je eerste maandbetaling is pas verschuldigd nadat je je website hebt goedgekeurd.",
       "ctaPrices": "Bekijk de prijzen",
       "chips": [
-        "Geen opstartkosten",
+        "Geen verborgen kosten",
         "Binnen 48 u online",
         "Vanaf {price}/maand"
       ],
@@ -1389,8 +1389,8 @@
       "promisesLabel": "Onze beloftes",
       "promises": [
         {
-          "title": "Geen opstartkosten",
-          "body": "Je eerste maandbetaling volgt pas als je site live staat en je hem hebt goedgekeurd."
+          "title": "Geen verborgen kosten",
+          "body": "Elke prijs zie je voordat je kiest. Je eerste maandbetaling volgt pas als je site live staat en je hem hebt goedgekeurd."
         },
         {
           "title": "Binnen 48 uur live",
@@ -1449,7 +1449,7 @@
       "separately": "Los gekocht: {amount} · je bespaart {saving}",
       "recommended": "Aanbevolen",
       "recommendedWhy": "Voor {amount} meer je eigen domeinnaam.",
-      "planFooter": "Minimaal 12 maanden, daarna maandelijks opzegbaar. Geen opstartkosten, geen verborgen kosten. Zeg je in de eerste 12 maanden op, dan blijven de resterende maanden verschuldigd. Eindprijs, maandelijks gefactureerd.",
+      "planFooter": "Minimaal 12 maanden, daarna maandelijks opzegbaar. Geen verborgen kosten. Zeg je in de eerste 12 maanden op, dan betaal je de resterende maanden in maandelijkse termijnen. Eindprijs, maandelijks gefactureerd.",
       "currencyLabel": "Valuta",
       "currencyNotes": {
         "EUR": "Eindprijzen in euro, gefactureerd door StationByte LLC (VS). Bedrijven in de EU geven de btw zelf aan via de verleggingsregeling.",
@@ -1593,11 +1593,11 @@
       "faq": [
         {
           "q": "Is er een minimale looptijd?",
-          "a": "Ja, 12 maanden. Daarna loopt het maandelijks door en kun je opzeggen wanneer je wilt. Zeg je in de eerste 12 maanden op, dan blijven de resterende maanden verschuldigd: je betaalt ze in één keer, of je blijft maandelijks betalen tot het einde van de looptijd. Opstartkosten zijn er niet."
+          "a": "Ja, 12 maanden. Er zijn geen opstartkosten voor de website zelf. Daarna loopt het maandelijks door en kun je opzeggen wanneer je wilt. Zeg je eerder op, dan betaal je de resterende maanden in maandelijkse termijnen."
         },
         {
           "q": "En als ik het niet mooi vind?",
-          "a": "Je eerste maandbetaling is pas verschuldigd als je site live staat en je hem hebt goedgekeurd. Keur je hem niet goed, dan begin je nooit met betalen. Extra’s die je kiest betaal je voordat dat werk begint."
+          "a": "Je eerste maandbetaling is pas verschuldigd als je site live staat en je hem hebt goedgekeurd. Keur je hem niet goed, dan begin je nooit met betalen, en de extra’s die je al hebt betaald krijg je terug. Als je de site eenmaal hebt goedgekeurd, zijn extra’s niet terug te krijgen."
         },
         {
           "q": "Is de domeinnaam van mij?",
@@ -1630,6 +1630,10 @@
         {
           "q": "Wie zijn jullie?",
           "a": "StationByte is een kleine softwarestudio van Pablo Italo, een developer in Barcelona. We factureren vanuit StationByte LLC, ons Amerikaanse bedrijf."
+        },
+        {
+          "q": "Zijn er verborgen kosten?",
+          "a": "Nee. Elke prijs zie je voordat je kiest. De enige eenmalige bedragen zijn de extra’s die je kiest, inclusief het eenmalige bedrag van het Compleet pakket, dat je op de kaart en in je offerte ziet."
         }
       ],
       "wa": {
@@ -1638,13 +1642,13 @@
         "quote": "Hoi, ik wil graag deze offerte: {summary}. Mijn bedrijf: ",
         "sticky": "Hoi, ik wil graag mijn website. Mijn bedrijf: "
       },
-      "sticky": "Vanaf {price}/maand · geen opstartkosten",
+      "sticky": "Vanaf {price}/maand · geen verborgen kosten",
       "stickyCta": "Site aanvragen",
       "closingTitle": [
         "Zetten we de jouwe",
         "deze week live?"
       ],
-      "closingBody": "Zeg ja via WhatsApp en we vragen wat er nog ontbreekt. Geen opstartkosten.",
+      "closingBody": "Zeg ja via WhatsApp en we vragen wat er nog ontbreekt. Geen verborgen kosten.",
       "termsLink": "Algemene voorwaarden"
     }
   },
@@ -1662,7 +1666,7 @@
     "whatYouGet": "{title}: wat je krijgt"
   },
   "llms": {
-    "about": "StationByte LLC is een kleine softwarestudio, opgericht door Pablo Italo. De studio ontwerpt, bouwt en beheert AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en heeft een eigen product, SkedEz (online afspraken boeken voor dienstverleners). Daarnaast bouwt de studio websites voor lokale bedrijven, met een maandabonnement zonder opstartkosten. Contact: contact@stationbyte.com. De studio reageert binnen 48 uur, in elke taal van deze site.",
+    "about": "StationByte LLC is een kleine softwarestudio, opgericht door Pablo Italo. De studio ontwerpt, bouwt en beheert AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en heeft een eigen product, SkedEz (online afspraken boeken voor dienstverleners). Daarnaast bouwt de studio websites voor lokale bedrijven, met een maandabonnement zonder verborgen kosten, plus optionele extra’s die je eenmalig betaalt. Contact: contact@stationbyte.com. De studio reageert binnen 48 uur, in elke taal van deze site.",
     "pages": "Pagina’s",
     "homeLink": "Home",
     "home": "wat de studio doet, geselecteerd werk, diensten, werkwijze, studio en contact.",

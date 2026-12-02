@@ -1214,7 +1214,7 @@
         "Ihre Daten,",
         "so wenig wie nötig."
       ],
-      "lede": "Wir erheben nur, was wir brauchen, um Ihnen zu antworten und diese Website zu betreiben. Keine Cookies, keine Analyse-Tools, kein Tracking.",
+      "lede": "Wir erheben nur, was wir brauchen, um Ihnen zu antworten, Sie abzurechnen und diese Website zu betreiben. Keine Cookies, keine Analyse-Tools, kein Tracking.",
       "onThisPage": "Auf dieser Seite",
       "translationNote": "Diese Übersetzung dient nur der besseren Verständlichkeit; bei Abweichungen ist die englische Fassung maßgeblich.",
       "sections": {
@@ -1224,14 +1224,14 @@
         },
         "collect": {
           "title": "Welche Daten wir erheben",
-          "p1": "<b>Wenn Sie uns kontaktieren.</b> Wenn Sie das <form>Projektformular</form> nutzen oder uns eine E-Mail schreiben, erhalten wir Ihren Namen, Ihre E-Mail-Adresse, Angaben zu Ihrem Vorhaben, einen Budgetrahmen, sofern Sie einen auswählen, Ihre Nachricht und alles, was Sie darüber hinaus mitteilen.",
+          "p1": "<b>Wenn Sie uns kontaktieren.</b> Wenn Sie das <form>Projektformular</form> nutzen oder uns eine E-Mail schreiben, erhalten wir Ihren Namen, Ihre E-Mail-Adresse, Angaben zu Ihrem Vorhaben, einen Budgetrahmen, sofern Sie einen auswählen, Ihre Nachricht und alles, was Sie darüber hinaus mitteilen. Wenn Sie uns per WhatsApp schreiben, erhalten wir die Nummer, von der Sie schreiben, und den Inhalt Ihrer Nachrichten. WhatsApp wird von Meta Platforms betrieben, das diese Nachrichten nach seiner eigenen Datenschutzrichtlinie verarbeitet. <b>Wenn Sie bezahlen.</b> Kartenzahlungen und Lastschriften wickelt Stripe ab, das diese Zahlungsdaten direkt verarbeitet. Wir erhalten nur, was wir für die Abrechnung und Verwaltung Ihres Abonnements brauchen.",
           "p2": "<b>Wenn Sie die Website besuchen.</b> Wie die meisten Websites protokolliert unser Server bei jedem Aufruf übliche technische Angaben: IP-Adresse, Browser- und Gerätetyp, die aufgerufene Seite und den Zeitpunkt. Wir verwenden diese Angaben nicht, um Sie zu identifizieren.",
           "p3": "<b>Cookies und Tracking.</b> Diese Website setzt keine Cookies und verwendet keine Analyse-, Werbe- oder Tracking-Tools. Schriften, Bilder und Videos werden von unserem eigenen Server ausgeliefert. Wenn Sie eine Sprache oder eine Währung wählen oder die Leiste mit dem Sprachvorschlag schließen, speichert Ihr Browser diese Auswahl in seinem eigenen Speicher; sie wird nie an uns übermittelt."
         },
         "use": {
           "title": "Wofür wir die Daten verwenden und auf welcher Rechtsgrundlage",
           "i1": "<b>Um Ihnen zu antworten und ein von Ihnen angefragtes Angebot zu erstellen</b>: Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO).",
-          "i2": "<b>Um ein Projekt umzusetzen</b>, wenn wir zusammenarbeiten: Erfüllung unseres Vertrags (Art. 6 Abs. 1 lit. b DSGVO).",
+          "i2": "<b>Um ein Projekt umzusetzen und Ihren Tarif abzurechnen</b>, wenn wir zusammenarbeiten: Erfüllung unseres Vertrags (Art. 6 Abs. 1 lit. b DSGVO).",
           "i3": "<b>Um die Website sicher und funktionsfähig zu halten</b>, anhand von Serverprotokollen: unser berechtigtes Interesse am Schutz der Website und ihrer Besucher (Art. 6 Abs. 1 lit. f DSGVO)."
         },
         "never": {
@@ -1240,7 +1240,7 @@
         },
         "share": {
           "title": "Wer die Daten außerdem verarbeitet",
-          "p1": "Nur die Dienstleister, die wir für den Betrieb der Website und die Beantwortung Ihrer Anfrage benötigen: unser Hosting-Anbieter, der die Serverprotokolle speichert; unser Team-Chat (Slack), der die Einsendungen über das Projektformular empfängt; und unser E-Mail-Anbieter, der die Nachrichten speichert, die Sie uns senden. Sie verarbeiten die Daten nach unseren Weisungen und dürfen sie nicht für eigene Zwecke verwenden.",
+          "p1": "Nur die Dienstleister, die wir für den Betrieb der Website und die Beantwortung Ihrer Anfragen benötigen: unser Hosting-Anbieter, der die Serverprotokolle speichert; unser Team-Chat (Slack), der die Einsendungen über das Projektformular empfängt; unser E-Mail-Anbieter, der die Nachrichten speichert, die Sie uns per E-Mail senden; Meta Platforms, das WhatsApp betreibt und Ihre WhatsApp-Nachrichten übermittelt; sowie Stripe, das Karten- und Lastschriftzahlungen abwickelt. Hosting-, Chat- und E-Mail-Anbieter verarbeiten die Daten nach unseren Weisungen und dürfen sie nicht für eigene Zwecke verwenden. Meta und Stripe verarbeiten die oben beschriebenen Daten nach ihren eigenen Datenschutzrichtlinien.",
           "p2": "Ihre Daten können außerhalb des Landes verarbeitet werden, in dem Sie leben. Wo das Gesetz es verlangt, nutzen wir die dort vorgesehenen Garantien, etwa Standardvertragsklauseln."
         },
         "keep": {
@@ -1295,20 +1295,20 @@
         "term": {
           "title": "Mindestlaufzeit und Kündigung",
           "p1": "Jeder Tarif hat eine Mindestlaufzeit von 12 Monaten. Sie beginnt mit Ihrer ersten Monatszahlung. Danach läuft der Tarif monatlich weiter, und Sie können jederzeit kündigen.",
-          "p2": "Kündigen Sie während der Mindestlaufzeit von 12 Monaten, sind die restlichen Monate dieser Laufzeit weiterhin fällig. Sie können sie als Einmalbetrag zahlen oder monatlich weiterzahlen, bis die Laufzeit endet.",
+          "p2": "Kündigen Sie während der Mindestlaufzeit von 12 Monaten, sind die restlichen Monate dieser Laufzeit weiterhin fällig. Sie können sie als Einmalbetrag zahlen oder die restlichen Monate in monatlichen Raten begleichen.",
           "p3": "Für die Website selbst fällt keine Setup-Gebühr an.",
           "p4": "Zur Kündigung schreiben Sie uns an <mail>contact@stationbyte.com</mail> oder per WhatsApp. Die Kündigung wird zum Ende des Monats wirksam, in dem Sie kündigen."
         },
         "billing": {
           "title": "Preise und Zahlung",
-          "p1": "Die Monatsgebühr zahlen Sie per Karte oder Lastschrift, einmal im Monat. Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben. Geben Sie die Website nicht frei, schulden Sie keine Monatsgebühr.",
+          "p1": "Die Monatsgebühr zahlen Sie per Karte oder Lastschrift, einmal im Monat. Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben. Geben Sie die Website nicht frei, schulden Sie keine Monatsgebühr, und bereits bezahlte Zusatzleistungen werden erstattet.",
           "p2": "Die Preise werden in US-Dollar, Euro, Pfund oder brasilianischen Real angezeigt. Wir stellen Rechnungen als StationByte LLC (USA). Unternehmen in der EU und im Vereinigten Königreich führen die Umsatzsteuer selbst ab (Reverse-Charge-Verfahren). In den USA kann je nach Bundesstaat Sales Tax anfallen. In Brasilien kann Ihre Bank oder Karte bei internationalen Zahlungen IOF berechnen. Ihre Steuerberatung kann bestätigen, was für Sie gilt.",
           "p3": "Wir bieten diesen Service Unternehmen und Selbstständigen an, nicht Verbrauchern."
         },
         "extras": {
           "title": "Zusatzleistungen",
           "p1": "Zusatzleistungen wählen Sie zusätzlich zu Ihrem Tarif: weitere Seiten, eine zweite Sprache, die Einrichtung des Google-Profils oder ein Markenauftritt. Jede Zusatzleistung ist eine Einmalzahlung und ändert Ihre Monatsgebühr nie.",
-          "p2": "Eine Zusatzleistung zahlen Sie, bevor wir mit dieser Arbeit beginnen. Hat die Arbeit begonnen, wird die Zahlung nicht erstattet."
+          "p2": "Eine Zusatzleistung zahlen Sie, bevor wir mit dieser Arbeit beginnen. Geben Sie die Website nicht frei, erstatten wir die bezahlten Zusatzleistungen. Nach Ihrer Freigabe werden Zusatzleistungen nicht erstattet."
         },
         "content": {
           "title": "Ihre Inhalte",
@@ -1357,20 +1357,20 @@
     },
     "websites": {
       "title": "Website für Handwerker und lokale Betriebe",
-      "description": "Eine professionelle Website für Ihren Betrieb, ohne Setup-Gebühr. Mit Ihrem Logo, Ihren Farben und Fotos, in 48 Stunden online. Ab 25 € im Monat.",
+      "description": "Eine professionelle Website für Ihren Betrieb, ohne versteckte Kosten. Mit Ihrem Logo, Ihren Farben und Fotos, in 48 Stunden online. Ab 25 € im Monat.",
       "ogAlt": "Website eines lokalen Renovierungsbetriebs auf Laptop und Smartphone",
       "current": "Websites",
       "eyebrow": "Websites für lokale Betriebe",
       "heading": [
         "Ihre Website.",
-        "Ohne Setup-Gebühr."
+        "Keine versteckten Kosten."
       ],
       "lede": "Wir bauen sie mit Ihrem Logo, Ihren Fotos und Leistungen und stellen sie in 48 Stunden online. Sie zahlen nur eine Monatsgebühr – Hosting, Pflege und eine Änderung pro Monat inklusive.",
       "ctaPrimary": "Ja, ich will meine Website",
       "ctaNote": "Öffnet WhatsApp. Unverbindlich: Die erste Monatszahlung wird erst fällig, wenn Sie Ihre Website freigegeben haben.",
       "ctaPrices": "Preise ansehen",
       "chips": [
-        "Keine Setup-Gebühr",
+        "Keine versteckten Kosten",
         "In 48 h online",
         "Ab {price}/Monat"
       ],
@@ -1389,8 +1389,8 @@
       "promisesLabel": "Unsere Versprechen",
       "promises": [
         {
-          "title": "Keine Setup-Gebühr",
-          "body": "Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben."
+          "title": "Keine versteckten Kosten",
+          "body": "Jeden Preis sehen Sie, bevor Sie wählen. Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben."
         },
         {
           "title": "In 48 Stunden online",
@@ -1449,7 +1449,7 @@
       "separately": "Einzeln: {amount} · Sie sparen {saving}",
       "recommended": "Empfohlen",
       "recommendedWhy": "Für {amount} mehr: Ihre eigene Domain.",
-      "planFooter": "12 Monate Mindestlaufzeit, danach monatlich kündbar. Keine Setup-Gebühr, keine versteckten Kosten. Kündigen Sie in den ersten 12 Monaten, sind die restlichen Monate weiterhin fällig. Endpreis, monatlich abgerechnet.",
+      "planFooter": "12 Monate Mindestlaufzeit, danach monatlich kündbar. Keine versteckten Kosten. Kündigen Sie in den ersten 12 Monaten, zahlen Sie die restlichen Monate in monatlichen Raten. Endpreis, monatlich abgerechnet.",
       "currencyLabel": "Währung",
       "currencyNotes": {
         "EUR": "Endpreise in Euro, abgerechnet von StationByte LLC (USA). Unternehmen in der EU führen die Umsatzsteuer im Reverse-Charge-Verfahren selbst ab.",
@@ -1593,11 +1593,11 @@
       "faq": [
         {
           "q": "Gibt es eine Mindestlaufzeit?",
-          "a": "Ja, 12 Monate. Danach läuft der Vertrag monatlich weiter, und Sie können jederzeit kündigen. Kündigen Sie in den ersten 12 Monaten, sind die restlichen Monate weiterhin fällig: entweder als Einmalbetrag oder weiter monatlich bis zum Ende der Laufzeit. Eine Setup-Gebühr gibt es nicht."
+          "a": "Ja, 12 Monate. Für die Website selbst fällt keine Setup-Gebühr an. Danach läuft der Vertrag monatlich weiter, und Sie können jederzeit kündigen. Kündigen Sie früher, zahlen Sie die restlichen Monate in monatlichen Raten."
         },
         {
           "q": "Und wenn sie mir nicht gefällt?",
-          "a": "Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben. Geben Sie sie nicht frei, zahlen Sie die Monatsgebühr nie. Zusatzleistungen, die Sie wählen, zahlen Sie vor Beginn dieser Arbeit."
+          "a": "Die erste Monatszahlung wird erst fällig, wenn Ihre Website online ist und Sie sie freigegeben haben. Geben Sie sie nicht frei, zahlen Sie nie die Monatsgebühr, und bereits bezahlte Zusatzleistungen werden erstattet. Nach der Freigabe werden Zusatzleistungen nicht erstattet."
         },
         {
           "q": "Gehört die Domain mir?",
@@ -1630,6 +1630,10 @@
         {
           "q": "Wer steckt dahinter?",
           "a": "StationByte ist ein kleines Softwarestudio unter der Leitung von Pablo Italo, einem Entwickler mit Sitz in Barcelona. Wir rechnen über StationByte LLC ab, unser US-Unternehmen."
+        },
+        {
+          "q": "Gibt es versteckte Kosten?",
+          "a": "Nein. Jeden Preis sehen Sie, bevor Sie wählen. Einmalige Beträge fallen nur für die Zusatzleistungen an, die Sie wählen, auch für die Einmalgebühr des Komplettpakets. Die sehen Sie auf dessen Karte und in Ihrem Angebot."
         }
       ],
       "wa": {
@@ -1638,13 +1642,13 @@
         "quote": "Hallo, ich möchte dieses Angebot: {summary}. Mein Betrieb: ",
         "sticky": "Hallo, ich möchte meine Website. Mein Betrieb: "
       },
-      "sticky": "Ab {price}/Monat · keine Setup-Gebühr",
+      "sticky": "Ab {price}/Monat · keine versteckten Kosten",
       "stickyCta": "Jetzt anfragen",
       "closingTitle": [
         "Ihre Website online,",
         "noch diese Woche?"
       ],
-      "closingBody": "Sagen Sie per WhatsApp zu, und wir fragen nach, was noch fehlt. Keine Setup-Gebühr.",
+      "closingBody": "Sagen Sie per WhatsApp zu, und wir fragen nach, was noch fehlt. Keine versteckten Kosten.",
       "termsLink": "Allgemeine Geschäftsbedingungen"
     }
   },
@@ -1662,7 +1666,7 @@
     "whatYouGet": "{title}: Was Sie bekommen"
   },
   "llms": {
-    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Außerdem baut das Studio Websites für lokale Betriebe als monatlichen Tarif ohne Einrichtungsgebühr. Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
+    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Außerdem baut das Studio Websites für lokale Betriebe als monatlichen Tarif ohne versteckte Kosten, plus optionale Zusatzleistungen gegen Einmalzahlung. Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
     "pages": "Seiten",
     "homeLink": "Startseite",
     "home": "was das Studio macht, ausgewählte Projekte, Leistungen, Prozess, Studio und Kontakt.",

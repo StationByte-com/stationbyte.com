@@ -1214,7 +1214,7 @@
         "Your data,",
         "kept small."
       ],
-      "lede": "We collect only what we need to reply to you and to run this site. No cookies, no analytics, no tracking.",
+      "lede": "We collect only what we need to reply to you, bill you, and run this site. No cookies, no analytics, no tracking.",
       "onThisPage": "On this page",
       "translationNote": "",
       "sections": {
@@ -1224,14 +1224,14 @@
         },
         "collect": {
           "title": "What we collect",
-          "p1": "<b>When you contact us.</b> If you use the <form>project form</form> or email us, we receive your name, email address, what you’re building, a budget range if you choose one, your message, and anything else you decide to include.",
+          "p1": "<b>When you contact us.</b> If you use the <form>project form</form> or email us, we receive your name, email address, what you’re building, a budget range if you choose one, your message, and anything else you decide to include. If you message us on WhatsApp, we receive the number you write from and the content of your messages. WhatsApp is run by Meta Platforms, which processes those messages under its own privacy policy. <b>When you pay.</b> Card and bank payments are handled by Stripe, which processes those payment details directly. We receive only what we need to bill you and manage your subscription.",
           "p2": "<b>When you visit.</b> Like most websites, our server records standard technical details for each request: IP address, browser and device type, the page requested, and the time. We don’t use them to identify you.",
           "p3": "<b>Cookies and tracking.</b> This site sets no cookies and uses no analytics, advertising, or tracking tools. Fonts, images, and video are served from our own server. If you choose a language or a currency, or close the language suggestion bar, your browser remembers that choice in its own storage; it is never sent to us."
         },
         "use": {
           "title": "Why we use it, and on what basis",
           "i1": "<b>To reply and to prepare a proposal</b> you asked for: steps taken at your request before a possible contract (GDPR Art. 6(1)(b)).",
-          "i2": "<b>To deliver a project</b> if we work together: performance of our contract (Art. 6(1)(b)).",
+          "i2": "<b>To deliver a project and bill your plan</b> if we work together: performance of our contract (Art. 6(1)(b)).",
           "i3": "<b>To keep the site secure and working</b>, using server logs: our legitimate interest in protecting the site and its visitors (Art. 6(1)(f))."
         },
         "never": {
@@ -1240,7 +1240,7 @@
         },
         "share": {
           "title": "Who else handles it",
-          "p1": "Only the providers we need to run the site and answer you: our hosting provider, which stores server logs; our team chat (Slack), which receives project-form submissions; and our email provider, which stores the messages you send us. They process data on our instructions and may not use it for their own purposes.",
+          "p1": "Only the providers we need to run the site and answer you: our hosting provider, which stores server logs; our team chat (Slack), which receives project-form submissions; our email provider, which stores the messages you send us by email; Meta Platforms, which runs WhatsApp and carries the messages you send us there; and Stripe, which handles card and bank payments. Our hosting, chat, and email providers process data on our instructions and may not use it for their own purposes. Meta and Stripe process the data described above under their own privacy policies.",
           "p2": "Your data may be processed outside the country where you live. Where the law requires it, we use the safeguards it provides, such as standard contractual clauses."
         },
         "keep": {
@@ -1295,20 +1295,20 @@
         "term": {
           "title": "Minimum term and cancellation",
           "p1": "Each plan has a minimum term of 12 months. The term starts with your first monthly payment. After it ends, the plan continues month to month and you can cancel at any time.",
-          "p2": "If you cancel during the 12-month minimum term, the remaining months of that term are still due. You can pay them as one amount, or keep paying monthly until the term ends.",
+          "p2": "If you cancel during the 12-month minimum term, the remaining months of that term are still due. You can pay them as one amount, or pay the remaining months in monthly installments.",
           "p3": "There is no setup fee for the website itself.",
           "p4": "To cancel, write to us at <mail>contact@stationbyte.com</mail> or on WhatsApp. Cancelling takes effect at the end of the month you cancel in."
         },
         "billing": {
           "title": "Prices and payment",
-          "p1": "The monthly fee is paid by card or automatic bank payment, once a month. Your first monthly payment is due only after your site is live and you have approved it. If you don’t approve the site, you owe no monthly fee.",
+          "p1": "The monthly fee is paid by card or automatic bank payment, once a month. Your first monthly payment is due only after your site is live and you have approved it. If you don’t approve the site, you owe no monthly fee, and any extras you have paid are refunded.",
           "p2": "Prices are shown in US dollars, euros, pounds, or Brazilian reais. We invoice from StationByte LLC (USA). Business customers in the EU and the UK account for VAT themselves under the reverse charge. In the US, sales tax may apply depending on your state. In Brazil, your bank or card may add IOF on international payments. Your accountant can confirm what applies to you.",
           "p3": "We offer this service to businesses and self-employed professionals, not to consumers."
         },
         "extras": {
           "title": "Extras",
           "p1": "Extras are things you choose on top of your plan: extra pages, a second language, a Google profile setup, or a brand identity. Each extra is a one-time payment. It never changes your monthly fee.",
-          "p2": "You pay for an extra before we start that work. Once the work has started, the payment is not refunded."
+          "p2": "You pay for an extra before we start that work. If you don’t approve the site, the extras you paid are refunded. Once you approve the site, extras are not refunded."
         },
         "content": {
           "title": "Your content",
@@ -1357,20 +1357,20 @@
     },
     "websites": {
       "title": "Websites for contractors and local businesses",
-      "description": "A professional website for your business with no setup fee. Your logo, colors, and photos, live in 48 hours. From $29 a month.",
+      "description": "A professional website for your business with no hidden fees. Your logo, colors, and photos, live in 48 hours. From $29 a month.",
       "ogAlt": "A local remodeling company’s website on a laptop and a phone",
       "current": "Websites",
       "eyebrow": "Websites for local businesses",
       "heading": [
         "Your website.",
-        "No setup fee."
+        "No hidden fees."
       ],
       "lede": "We build it with your logo, photos, and services and have it live in 48 hours. You just pay a monthly fee that covers hosting, maintenance, and one change every month.",
       "ctaPrimary": "Yes, build my website",
       "ctaNote": "Opens WhatsApp. No obligation: your first monthly payment is due only after you approve your site.",
       "ctaPrices": "See prices",
       "chips": [
-        "No setup fee",
+        "No hidden fees",
         "Live in 48 hrs",
         "From {price}/month"
       ],
@@ -1389,8 +1389,8 @@
       "promisesLabel": "Our promises",
       "promises": [
         {
-          "title": "No setup fee",
-          "body": "Your first monthly payment isn’t due until your site is live and you’ve approved it."
+          "title": "No hidden fees",
+          "body": "Every price is shown before you choose. Your first monthly payment isn’t due until your site is live and you’ve approved it."
         },
         {
           "title": "Live in 48 hours",
@@ -1449,7 +1449,7 @@
       "separately": "Bought separately: {amount} · you save {saving}",
       "recommended": "Recommended",
       "recommendedWhy": "For {amount} more, your own domain.",
-      "planFooter": "12-month minimum, then month to month. No setup fee, no hidden costs. If you cancel during the first 12 months, the remaining months are still due. Billed monthly.",
+      "planFooter": "12-month minimum, then month to month. No hidden fees. If you cancel during the first 12 months, you pay the remaining months in monthly installments. Billed monthly.",
       "currencyLabel": "Currency",
       "currencyNotes": {
         "EUR": "Final prices in euros, invoiced by StationByte LLC (USA). Businesses in the EU account for VAT themselves under the reverse charge.",
@@ -1593,11 +1593,11 @@
       "faq": [
         {
           "q": "Is there a minimum term?",
-          "a": "Yes, 12 months. After that, you go month to month and can cancel anytime. If you cancel during the first 12 months, the remaining months are still due: pay them in one amount, or keep paying monthly until the term ends. There is no setup fee."
+          "a": "Yes, 12 months. There are no setup fees for the website itself. After 12 months, you go month to month and can cancel any time. If you cancel earlier, you pay the remaining months in monthly installments."
         },
         {
           "q": "What if I don’t like it?",
-          "a": "Your first monthly payment is due only after your site is live and you’ve approved it. If you don’t approve it, you never start paying the monthly fee. Extras you chose are paid before that work starts."
+          "a": "Your first monthly payment is due only after your site is live and you’ve approved it. If you don’t approve it, you never start paying the monthly fee, and any extras you paid are refunded. Once you approve the site, extras are not refunded."
         },
         {
           "q": "Is the domain mine?",
@@ -1630,6 +1630,10 @@
         {
           "q": "Who are you?",
           "a": "StationByte is a small software studio run by Pablo Italo, a developer based in Barcelona. We invoice from StationByte LLC, our US company."
+        },
+        {
+          "q": "Are there hidden fees?",
+          "a": "No. Every price is shown before you choose. The only one-time amounts are the extras you pick, including the Complete pack’s one-time fee, which you see on its card and in your quote."
         }
       ],
       "wa": {
@@ -1638,13 +1642,13 @@
         "quote": "Hi, I’d like this quote: {summary}. My business: ",
         "sticky": "Hi, I’d like my website. My business: "
       },
-      "sticky": "From {price}/month · no setup fee",
+      "sticky": "From {price}/month · no hidden fees",
       "stickyCta": "Get my site",
       "closingTitle": [
         "Want yours live",
         "this week?"
       ],
-      "closingBody": "Say yes on WhatsApp and we’ll ask for whatever’s missing. No setup fee.",
+      "closingBody": "Say yes on WhatsApp and we’ll ask for whatever’s missing. No hidden fees.",
       "termsLink": "Terms of Service"
     }
   },
@@ -1662,7 +1666,7 @@
     "whatYouGet": "{title}: what you get"
   },
   "llms": {
-    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). It also builds websites for local businesses, on a monthly plan with no setup fee. Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site’s languages.",
+    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). It also builds websites for local businesses, on a monthly plan with no hidden fees, plus optional one-time extras. Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site’s languages.",
     "pages": "Pages",
     "homeLink": "Home",
     "home": "what the studio does, selected work, services, process, studio, and contact.",

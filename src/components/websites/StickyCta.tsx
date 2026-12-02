@@ -48,7 +48,7 @@ export default function StickyCta({ copy }: { copy: Copy }) {
           className="fixed inset-x-0 bottom-0 z-40 flex [html[data-language-suggest]_&]:hidden items-center justify-between gap-3 border-t border-line bg-paper/95 pt-3 backdrop-blur md:hidden"
           style={{ paddingBottom: "max(12px, env(safe-area-inset-bottom))", paddingLeft: "max(16px, env(safe-area-inset-left))", paddingRight: "max(16px, env(safe-area-inset-right))" }}
         >
-          {/* "From 25 €/month · no setup fee" as two short lines, so it never wraps mid-phrase on small phones. */}
+          {/* "From 25 €/month · no hidden fees" as two short lines, so it never wraps mid-phrase on small phones. */}
           <span className="flex min-w-0 flex-col text-[14px] leading-tight">
             {copy.sticky
               .replace("{price}", money(websitePrices[currency].monthly.essential))

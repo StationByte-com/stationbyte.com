@@ -28,7 +28,7 @@ export const ui = {
     backHome: "Volver al inicio",
     areas: "Trabajamos en",
     rights: "Todos los derechos reservados",
-    legal: ["Aviso legal", "Privacidad", "Cookies"],
+    legal: ["Aviso legal", "Privacidad"],
   },
   en: {
     demoNote: "StationByte demo · Fictional business",
@@ -56,7 +56,7 @@ export const ui = {
     backHome: "Back to home",
     areas: "Areas we serve",
     rights: "All rights reserved",
-    legal: ["Terms", "Privacy", "Cookies"],
+    legal: ["Terms", "Privacy"],
   },
   pt: {
     demoNote: "Demo da StationByte · Negócio fictício",
@@ -84,7 +84,7 @@ export const ui = {
     backHome: "Voltar ao início",
     areas: "Atendemos em",
     rights: "Todos os direitos reservados",
-    legal: ["Termos de uso", "Privacidade", "Cookies"],
+    legal: ["Termos de uso", "Privacidade"],
   },
 } satisfies Record<DemoLang, unknown>;
 

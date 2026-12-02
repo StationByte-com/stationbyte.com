@@ -1214,7 +1214,7 @@
         "I vostri dati,",
         "ridotti al minimo."
       ],
-      "lede": "Raccogliamo solo ciò che serve per rispondervi e far funzionare questo sito. Niente cookie, niente analytics, nessun tracciamento.",
+      "lede": "Raccogliamo solo ciò che serve per rispondervi, fatturarvi e far funzionare questo sito. Niente cookie, niente analytics, nessun tracciamento.",
       "onThisPage": "In questa pagina",
       "translationNote": "Questa traduzione è fornita per comodità; in caso di discrepanze con la versione inglese, prevale la versione inglese.",
       "sections": {
@@ -1224,14 +1224,14 @@
         },
         "collect": {
           "title": "Quali dati raccogliamo",
-          "p1": "<b>Quando ci contattate.</b> Se utilizzate il <form>modulo di progetto</form> o ci scrivete via email, riceviamo il vostro nome, il vostro indirizzo email, cosa state costruendo, una fascia di budget se ne indicate una, il vostro messaggio e qualsiasi altra informazione decidiate di includere.",
+          "p1": "<b>Quando ci contattate.</b> Se utilizzate il <form>modulo di progetto</form> o ci scrivete via email, riceviamo il vostro nome, il vostro indirizzo email, cosa state costruendo, una fascia di budget se ne indicate una, il vostro messaggio e qualsiasi altra informazione decidiate di includere. Se ci scrivete su WhatsApp, riceviamo il numero da cui ci scrivete e il contenuto dei vostri messaggi. WhatsApp è gestito da Meta Platforms, che tratta questi messaggi secondo la propria informativa sulla privacy. <b>Quando pagate.</b> I pagamenti con carta e addebito automatico in conto sono gestiti da Stripe, che tratta direttamente questi dati di pagamento. Riceviamo solo ciò che serve per fatturarvi e gestire il vostro abbonamento.",
           "p2": "<b>Quando visitate il sito.</b> Come la maggior parte dei siti web, il nostro server registra per ogni richiesta dati tecnici standard: indirizzo IP, tipo di browser e di dispositivo, pagina richiesta e orario. Non li utilizziamo per identificarvi.",
           "p3": "<b>Cookie e tracciamento.</b> Questo sito non imposta cookie e non utilizza strumenti di analisi, pubblicità o tracciamento. Font, immagini e video sono forniti dal nostro server. Se scegliete una lingua o una valuta, o chiudete la barra di suggerimento della lingua, il vostro browser memorizza questa scelta nel proprio spazio di archiviazione; l’informazione non ci viene mai inviata."
         },
         "use": {
           "title": "Perché li utilizziamo e su quale base giuridica",
           "i1": "<b>Per rispondervi e preparare una proposta</b> da voi richiesta: misure precontrattuali adottate su vostra richiesta (GDPR art. 6(1)(b)).",
-          "i2": "<b>Per realizzare un progetto</b>, se lavoriamo insieme: esecuzione del nostro contratto (art. 6(1)(b)).",
+          "i2": "<b>Per realizzare un progetto e fatturare il vostro piano</b>, se lavoriamo insieme: esecuzione del nostro contratto (art. 6(1)(b)).",
           "i3": "<b>Per mantenere il sito sicuro e funzionante</b>, tramite i log del server: nostro legittimo interesse a proteggere il sito e i suoi visitatori (art. 6(1)(f))."
         },
         "never": {
@@ -1240,7 +1240,7 @@
         },
         "share": {
           "title": "Chi altro li tratta",
-          "p1": "Solo i fornitori di cui abbiamo bisogno per gestire il sito e rispondervi: il nostro provider di hosting, che conserva i log del server; la chat del nostro team (Slack), che riceve gli invii del modulo di progetto; e il nostro provider di posta elettronica, che conserva i messaggi che ci inviate. Questi fornitori trattano i dati secondo le nostre istruzioni e non possono utilizzarli per finalità proprie.",
+          "p1": "Solo i fornitori di cui abbiamo bisogno per gestire il sito e rispondervi: il nostro provider di hosting, che conserva i log del server; la chat del nostro team (Slack), che riceve gli invii del modulo di progetto; il nostro provider di posta elettronica, che conserva i messaggi che ci inviate via email; Meta Platforms, che gestisce WhatsApp e trasmette i messaggi che ci inviate su quel canale; e Stripe, che gestisce i pagamenti con carta e addebito automatico in conto. I fornitori di hosting, chat e posta elettronica trattano i dati secondo le nostre istruzioni e non possono utilizzarli per finalità proprie. Meta e Stripe trattano i dati descritti sopra secondo le rispettive informative sulla privacy.",
           "p2": "I vostri dati possono essere trattati al di fuori del Paese in cui vivete. Laddove la legge lo richieda, adottiamo le garanzie da essa previste, come le clausole contrattuali standard."
         },
         "keep": {
@@ -1295,20 +1295,20 @@
         "term": {
           "title": "Durata minima e disdetta",
           "p1": "Ogni piano ha una durata minima di 12 mesi. Decorre dalla prima mensilità. Dopo, il piano prosegue mese per mese e potete disdire in qualsiasi momento.",
-          "p2": "Se disdite durante la durata minima di 12 mesi, le mensilità restanti di quel periodo sono comunque dovute. Potete pagarle in un’unica soluzione oppure continuare a pagare ogni mese fino alla fine del periodo.",
+          "p2": "Se disdite durante la durata minima di 12 mesi, le mensilità restanti di quel periodo sono comunque dovute. Potete pagarle in un’unica soluzione oppure pagare le mensilità restanti a rate mensili.",
           "p3": "Per il sito in sé non ci sono costi di attivazione.",
           "p4": "Per disdire, scriveteci a <mail>contact@stationbyte.com</mail> o su WhatsApp. La disdetta ha effetto alla fine del mese in cui la comunicate."
         },
         "billing": {
           "title": "Prezzi e pagamento",
-          "p1": "Il canone mensile si paga con carta o addebito automatico in conto, una volta al mese. La prima mensilità è dovuta solo quando il sito è online e voi lo avete approvato. Se non approvate il sito, non dovete alcun canone mensile.",
+          "p1": "Il canone mensile si paga con carta o addebito automatico in conto, una volta al mese. La prima mensilità è dovuta solo quando il sito è online e voi lo avete approvato. Se non approvate il sito, non dovete alcun canone mensile, e gli extra già pagati vi vengono rimborsati.",
           "p2": "I prezzi sono mostrati in dollari statunitensi, euro, sterline o real brasiliani. Fatturiamo da StationByte LLC (USA). Le imprese dell’UE e del Regno Unito applicano l’IVA in proprio con il reverse charge. Negli Stati Uniti può essere dovuta la sales tax, a seconda dello Stato. In Brasile la vostra banca o carta può aggiungere l’IOF sui pagamenti internazionali. Il vostro commercialista può confermare cosa vale per voi.",
           "p3": "Offriamo questo servizio a imprese e liberi professionisti, non ai consumatori."
         },
         "extras": {
           "title": "Extra",
           "p1": "Gli extra sono ciò che scegliete in aggiunta al piano: pagine extra, una seconda lingua, la configurazione del profilo Google o un’identità di marca. Ogni extra è un pagamento una tantum e non cambia mai il canone mensile.",
-          "p2": "Un extra si paga prima che iniziamo quel lavoro. Una volta iniziato il lavoro, il pagamento non viene rimborsato."
+          "p2": "Un extra si paga prima che iniziamo quel lavoro. Se non approvate il sito, gli extra pagati vi vengono rimborsati. Una volta approvato il sito, gli extra non vengono rimborsati."
         },
         "content": {
           "title": "I vostri contenuti",
@@ -1357,20 +1357,20 @@
     },
     "websites": {
       "title": "Siti web per artigiani e attività locali",
-      "description": "Un sito professionale per la vostra attività, senza costi di attivazione. Il vostro logo, colori e foto, online in 48 ore. Da 25 € al mese.",
+      "description": "Un sito professionale per la vostra attività, senza costi nascosti. Il vostro logo, colori e foto, online in 48 ore. Da 25 € al mese.",
       "ogAlt": "Il sito di un’impresa di ristrutturazioni locale su un portatile e su uno smartphone",
       "current": "Siti web",
       "eyebrow": "Siti per attività locali",
       "heading": [
         "Il vostro sito web.",
-        "Attivazione gratuita."
+        "Nessun costo nascosto."
       ],
       "lede": "Lo realizziamo con il vostro logo, le vostre foto e i vostri servizi e lo mettiamo online in 48 ore. Pagate solo un canone mensile, con hosting, manutenzione e una modifica al mese inclusi.",
       "ctaPrimary": "Sì, voglio il mio sito",
       "ctaNote": "Si apre WhatsApp. Senza impegno: la prima mensilità è dovuta solo dopo l’approvazione del sito.",
       "ctaPrices": "Scoprite i prezzi",
       "chips": [
-        "Attivazione gratuita",
+        "Nessun costo nascosto",
         "Online in 48 h",
         "Da {price}/mese"
       ],
@@ -1389,8 +1389,8 @@
       "promisesLabel": "Le nostre promesse",
       "promises": [
         {
-          "title": "Attivazione gratuita",
-          "body": "La prima mensilità è dovuta solo quando il sito è online e voi lo avete approvato."
+          "title": "Nessun costo nascosto",
+          "body": "Ogni prezzo è mostrato prima della scelta. La prima mensilità è dovuta solo quando il sito è online e voi lo avete approvato."
         },
         {
           "title": "Online in 48 ore",
@@ -1449,7 +1449,7 @@
       "separately": "Separatamente: {amount} · risparmiate {saving}",
       "recommended": "Consigliato",
       "recommendedWhy": "Con {amount} in più, un dominio tutto vostro.",
-      "planFooter": "Minimo 12 mesi, poi mese per mese. Nessun costo di attivazione, nessun costo nascosto. Se disdite nei primi 12 mesi, le mensilità restanti sono comunque dovute. Prezzo finale, fatturato ogni mese.",
+      "planFooter": "Minimo 12 mesi, poi mese per mese. Nessun costo nascosto. Se disdite nei primi 12 mesi, le mensilità restanti si pagano a rate mensili. Prezzo finale, fatturato ogni mese.",
       "currencyLabel": "Valuta",
       "currencyNotes": {
         "EUR": "Prezzi finali in euro, fatturati da StationByte LLC (USA). Le imprese nell’UE assolvono l’IVA con il meccanismo dell’inversione contabile (reverse charge).",
@@ -1593,11 +1593,11 @@
       "faq": [
         {
           "q": "C’è una durata minima?",
-          "a": "Sì, 12 mesi. Dopo si prosegue mese per mese e potete disdire quando volete. Se disdite nei primi 12 mesi, le mensilità restanti sono comunque dovute: potete pagarle in un’unica soluzione o continuare a pagare ogni mese fino alla fine del periodo minimo. Non ci sono costi di attivazione."
+          "a": "Sì, 12 mesi. Per il sito in sé non ci sono costi di attivazione. Dopo, si prosegue mese per mese e potete disdire quando volete. Se disdite prima, le mensilità restanti si pagano a rate mensili."
         },
         {
           "q": "E se non mi piace?",
-          "a": "La prima mensilità è dovuta solo quando il sito è online e voi lo avete approvato. Se non lo approvate, non iniziate mai a pagare il canone mensile. Gli extra che scegliete si pagano prima che iniziamo quel lavoro."
+          "a": "La prima mensilità è dovuta solo quando il sito è online e voi lo avete approvato. Se non lo approvate, non iniziate mai a pagare il canone mensile, e gli extra già pagati vi vengono rimborsati. Una volta approvato il sito, gli extra non vengono rimborsati."
         },
         {
           "q": "Il dominio è mio?",
@@ -1630,6 +1630,10 @@
         {
           "q": "Chi siete?",
           "a": "StationByte è un piccolo studio software guidato da Pablo Italo, sviluppatore con base a Barcellona. Fatturiamo tramite StationByte LLC, la nostra società statunitense."
+        },
+        {
+          "q": "Ci sono costi nascosti?",
+          "a": "No. Ogni prezzo è mostrato prima della scelta. Gli unici importi una tantum sono gli extra che scegliete, incluso l’importo una tantum del Pacchetto Completo, che vedete sulla sua scheda e nel vostro preventivo."
         }
       ],
       "wa": {
@@ -1638,13 +1642,13 @@
         "quote": "Buongiorno, vorrei questo preventivo: {summary}. La mia attività: ",
         "sticky": "Buongiorno, vorrei il mio sito. La mia attività: "
       },
-      "sticky": "Da {price}/mese · attivazione gratuita",
+      "sticky": "Da {price}/mese · nessun costo nascosto",
       "stickyCta": "Voglio il sito",
       "closingTitle": [
         "Il vostro sito online",
         "entro la settimana?"
       ],
-      "closingBody": "Dite sì su WhatsApp e vi chiediamo quello che manca. Attivazione gratuita.",
+      "closingBody": "Dite sì su WhatsApp e vi chiediamo quello che manca. Nessun costo nascosto.",
       "termsLink": "Termini di servizio"
     }
   },
@@ -1662,7 +1666,7 @@
     "whatYouGet": "{title}: cosa ottenete"
   },
   "llms": {
-    "about": "StationByte LLC è un piccolo studio di sviluppo software fondato da Pablo Italo. Progetta, sviluppa e gestisce funzionalità IA, piattaforme SaaS, web app e app mobile per founder e team in crescita, e gestisce un proprio prodotto, SkedEz (prenotazioni online per chi offre servizi). Realizza anche siti web per le attività locali, con un piano mensile senza costi di attivazione. Contatti: contact@stationbyte.com. Risponde entro 48 ore, in qualsiasi lingua del sito.",
+    "about": "StationByte LLC è un piccolo studio di sviluppo software fondato da Pablo Italo. Progetta, sviluppa e gestisce funzionalità IA, piattaforme SaaS, web app e app mobile per founder e team in crescita, e gestisce un proprio prodotto, SkedEz (prenotazioni online per chi offre servizi). Realizza anche siti web per le attività locali, con un piano mensile senza costi nascosti, più extra facoltativi a pagamento unico. Contatti: contact@stationbyte.com. Risponde entro 48 ore, in qualsiasi lingua del sito.",
     "pages": "Pagine",
     "homeLink": "Home",
     "home": "cosa fa lo studio, lavori selezionati, servizi, metodo, studio e contatti.",

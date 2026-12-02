@@ -1214,7 +1214,7 @@
         "Tus datos,",
         "los justos."
       ],
-      "lede": "Solo recogemos lo necesario para responderte y para que esta web funcione. Sin cookies, sin analítica, sin rastreo.",
+      "lede": "Solo recogemos lo necesario para responderte, cobrarte y que esta web funcione. Sin cookies, sin analítica, sin rastreo.",
       "onThisPage": "En esta página",
       "translationNote": "Esta traducción se ofrece para tu comodidad; si difiere de la versión en inglés, prevalece la versión en inglés.",
       "sections": {
@@ -1224,14 +1224,14 @@
         },
         "collect": {
           "title": "Qué datos recogemos",
-          "p1": "<b>Cuando te pones en contacto con nosotros.</b> Si usas el <form>formulario de proyecto</form> o nos escribes un email, recibimos tu nombre, tu dirección de email, qué estás construyendo, un rango de presupuesto si eliges uno, tu mensaje y cualquier otra información que decidas incluir.",
+          "p1": "<b>Cuando te pones en contacto con nosotros.</b> Si usas el <form>formulario de proyecto</form> o nos escribes un email, recibimos tu nombre, tu dirección de email, qué estás construyendo, un rango de presupuesto si eliges uno, tu mensaje y cualquier otra información que decidas incluir. Si nos escribes por WhatsApp, recibimos el número desde el que escribes y el contenido de tus mensajes. WhatsApp lo opera Meta Platforms, que trata esos mensajes según su propia política de privacidad. <b>Cuando pagas.</b> Stripe gestiona los pagos con tarjeta y domiciliación bancaria, y trata directamente esos datos de pago. Nosotros solo recibimos lo necesario para facturarte y gestionar tu suscripción.",
           "p2": "<b>Cuando visitas la web.</b> Como la mayoría de sitios web, nuestro servidor registra datos técnicos estándar de cada solicitud: dirección IP, tipo de navegador y de dispositivo, la página solicitada y la hora. No los usamos para identificarte.",
           "p3": "<b>Cookies y rastreo.</b> Este sitio no instala cookies ni usa herramientas de analítica, publicidad o rastreo. Las fuentes, las imágenes y los vídeos se sirven desde nuestro propio servidor. Si eliges un idioma o una moneda, o cierras la barra de sugerencia de idioma, tu navegador recuerda esa elección en su propio almacenamiento; nunca se nos envía."
         },
         "use": {
           "title": "Para qué los usamos y con qué base jurídica",
           "i1": "<b>Para responderte y preparar la propuesta</b> que nos has pedido: aplicación de medidas precontractuales adoptadas a petición tuya (art. 6.1.b RGPD).",
-          "i2": "<b>Para ejecutar un proyecto</b> si trabajamos juntos: ejecución de nuestro contrato (art. 6.1.b).",
+          "i2": "<b>Para ejecutar un proyecto y cobrar tu plan</b> si trabajamos juntos: ejecución de nuestro contrato (art. 6.1.b).",
           "i3": "<b>Para mantener el sitio seguro y en funcionamiento</b>, mediante los registros del servidor: nuestro interés legítimo en proteger el sitio y a sus visitantes (art. 6.1.f)."
         },
         "never": {
@@ -1240,7 +1240,7 @@
         },
         "share": {
           "title": "Quién más los trata",
-          "p1": "Solo los proveedores que necesitamos para gestionar el sitio y responderte: nuestro proveedor de hosting, que almacena los registros del servidor; nuestro chat de equipo (Slack), que recibe los envíos del formulario de proyecto; y nuestro proveedor de email, que almacena los mensajes que nos envías. Tratan los datos siguiendo nuestras instrucciones y no pueden usarlos para sus propios fines.",
+          "p1": "Solo los proveedores que necesitamos para gestionar la web y responderte: nuestro proveedor de hosting, que almacena los registros del servidor; nuestro chat de equipo (Slack), que recibe los envíos del formulario de proyecto; nuestro proveedor de email, que almacena los mensajes que nos envías por email; Meta Platforms, que gestiona WhatsApp y transmite los mensajes que nos envías por ese canal; y Stripe, que gestiona los pagos con tarjeta y domiciliación bancaria. Nuestros proveedores de hosting, chat y email tratan los datos siguiendo nuestras instrucciones y no pueden usarlos para sus propios fines. Meta y Stripe tratan los datos descritos arriba según sus propias políticas de privacidad.",
           "p2": "Tus datos pueden tratarse fuera del país en el que vives. Cuando la ley lo exige, aplicamos las garantías que esta prevé, como las cláusulas contractuales tipo."
         },
         "keep": {
@@ -1295,20 +1295,20 @@
         "term": {
           "title": "Permanencia y baja",
           "p1": "Cada plan tiene una permanencia mínima de 12 meses. La permanencia empieza con tu primera cuota mensual. Cuando termina, el plan sigue mes a mes y puedes darte de baja cuando quieras.",
-          "p2": "Si te das de baja durante la permanencia de 12 meses, los meses que queden hasta completarla siguen siendo debidos. Puedes pagarlos de una sola vez o seguir pagando cada mes hasta que termine la permanencia.",
+          "p2": "Si te das de baja durante la permanencia de 12 meses, los meses que queden hasta completarla siguen siendo debidos. Puedes pagarlos de una sola vez o pagar los meses restantes en cuotas mensuales.",
           "p3": "No hay coste de alta por la propia web.",
           "p4": "Para darte de baja, escríbenos a <mail>contact@stationbyte.com</mail> o por WhatsApp. La baja surte efecto al final del mes en que la solicites."
         },
         "billing": {
           "title": "Precios y pago",
-          "p1": "La cuota mensual se paga con tarjeta o domiciliación bancaria, una vez al mes. La primera cuota mensual se cobra solo cuando tu web está online y la has aprobado. Si no apruebas la web, no debes ninguna cuota mensual.",
+          "p1": "La cuota mensual se paga con tarjeta o domiciliación bancaria, una vez al mes. La primera cuota mensual se cobra solo cuando tu web está online y la has aprobado. Si no apruebas la web, no debes ninguna cuota mensual, y te devolvemos lo que hayas pagado en extras.",
           "p2": "Los precios se muestran en dólares estadounidenses, euros, libras o reales brasileños. Facturamos desde StationByte LLC (EE. UU.). Las empresas de la UE y del Reino Unido declaran el IVA por su cuenta mediante la inversión del sujeto pasivo. En EE. UU. puede aplicarse sales tax según tu estado. En Brasil, tu banco o tu tarjeta pueden añadir el IOF en los pagos internacionales. Tu gestor puede confirmarte qué te corresponde.",
           "p3": "Ofrecemos este servicio a empresas y a autónomos, no a consumidores."
         },
         "extras": {
           "title": "Extras",
           "p1": "Los extras son lo que eliges además de tu plan: páginas extra, un segundo idioma, la configuración del perfil de Google o una identidad de marca. Cada extra es un pago único y nunca cambia tu cuota mensual.",
-          "p2": "El extra se paga antes de que empecemos ese trabajo. Una vez empezado, el pago no se devuelve."
+          "p2": "El extra se paga antes de que empecemos ese trabajo. Si no apruebas la web, te devolvemos lo que hayas pagado en extras. Una vez aprobada la web, los extras no se devuelven."
         },
         "content": {
           "title": "Tus contenidos",
@@ -1357,20 +1357,20 @@
     },
     "websites": {
       "title": "Página web para autónomos y negocios locales",
-      "description": "Tu página web profesional sin coste de alta. Con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 € al mes, todo incluido.",
+      "description": "Tu página web profesional, sin costes ocultos. Con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 € al mes, todo incluido.",
       "ogAlt": "Web de una empresa de reformas en un portátil y un móvil",
       "current": "Webs para negocios",
       "eyebrow": "Webs para negocios locales",
       "heading": [
         "Tu web profesional.",
-        "Sin coste de alta."
+        "Sin costes ocultos."
       ],
       "lede": "Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Solo pagas una cuota al mes, con hosting, mantenimiento y un cambio mensual incluidos.",
       "ctaPrimary": "Sí, quiero mi web",
       "ctaNote": "Se abre WhatsApp. Sin compromiso: la primera cuota no se paga hasta que des el visto bueno a tu web.",
       "ctaPrices": "Ver precios",
       "chips": [
-        "Sin coste de alta",
+        "Sin costes ocultos",
         "Online en 48 h",
         "Desde {price}/mes"
       ],
@@ -1389,8 +1389,8 @@
       "promisesLabel": "Nuestras promesas",
       "promises": [
         {
-          "title": "Sin coste de alta",
-          "body": "La primera cuota mensual no se paga hasta que tu web esté online y le hayas dado el visto bueno."
+          "title": "Sin costes ocultos",
+          "body": "Cada precio se muestra antes de que elijas. La primera cuota mensual no se paga hasta que tu web esté online y le hayas dado el visto bueno."
         },
         {
           "title": "Online en 48 horas",
@@ -1449,7 +1449,7 @@
       "separately": "Por separado: {amount} · ahorras {saving}",
       "recommended": "Recomendado",
       "recommendedWhy": "Por {amount} más, dominio propio.",
-      "planFooter": "Permanencia de 12 meses; después, mes a mes. Sin coste de alta ni costes ocultos. Si te das de baja durante los primeros 12 meses, las cuotas que falten siguen siendo debidas. Precio final, con factura mensual.",
+      "planFooter": "Permanencia de 12 meses; después, mes a mes. Sin costes ocultos. Si te das de baja durante los primeros 12 meses, pagas los meses que falten en cuotas mensuales. Precio final, con factura mensual.",
       "currencyLabel": "Moneda",
       "currencyNotes": {
         "EUR": "Precios finales en euros, facturados por StationByte LLC (EE. UU.). Si eres autónomo o empresa en la UE, el IVA lo declaras tú por inversión del sujeto pasivo.",
@@ -1593,11 +1593,11 @@
       "faq": [
         {
           "q": "¿Hay permanencia?",
-          "a": "Sí, de 12 meses. Después sigues mes a mes y te puedes dar de baja cuando quieras. Si te das de baja durante los primeros 12 meses, tienes que pagar los meses que falten: de una vez, o mes a mes hasta que termine la permanencia. No hay coste de alta."
+          "a": "Sí, de 12 meses. No hay coste de alta por la propia web. Después sigues mes a mes y te puedes dar de baja cuando quieras. Si te das de baja antes, pagas los meses que falten en cuotas mensuales."
         },
         {
           "q": "¿Y si no me gusta?",
-          "a": "La primera cuota mensual no se paga hasta que tu web esté online y le hayas dado el visto bueno. Si no la apruebas, no empiezas a pagar la cuota mensual. Los extras que elijas se pagan antes de empezar ese trabajo."
+          "a": "La primera cuota mensual no se paga hasta que tu web esté online y le hayas dado el visto bueno. Si no la apruebas, no empiezas a pagar la cuota mensual, y te devolvemos lo que hayas pagado en extras. Una vez aprobada la web, los extras no se devuelven."
         },
         {
           "q": "¿El dominio es mío?",
@@ -1630,6 +1630,10 @@
         {
           "q": "¿Quiénes sois?",
           "a": "StationByte es un pequeño estudio de software que dirige Pablo Italo, desarrollador afincado en Barcelona. Facturamos desde StationByte LLC, nuestra empresa en EE. UU."
+        },
+        {
+          "q": "¿Hay costes ocultos?",
+          "a": "No. Cada precio se muestra antes de que elijas. Los únicos pagos puntuales son los extras que elijas, incluido el del pack Completo, que ves en su ficha y en tu presupuesto."
         }
       ],
       "wa": {
@@ -1638,13 +1642,13 @@
         "quote": "Hola, quiero pedir este presupuesto: {summary}. Mi negocio: ",
         "sticky": "Hola, quiero mi web. Mi negocio: "
       },
-      "sticky": "Desde {price}/mes · sin coste de alta",
+      "sticky": "Desde {price}/mes · sin costes ocultos",
       "stickyCta": "Quiero mi web",
       "closingTitle": [
         "¿Publicamos la tuya",
         "esta semana?"
       ],
-      "closingBody": "Dinos «sí» por WhatsApp y te pedimos lo que falta. Sin coste de alta.",
+      "closingBody": "Dinos «sí» por WhatsApp y te pedimos lo que falta. Sin costes ocultos.",
       "termsLink": "Condiciones del servicio"
     }
   },
@@ -1662,7 +1666,7 @@
     "whatYouGet": "{title}: qué recibes"
   },
   "llms": {
-    "about": "StationByte LLC es un pequeño estudio de software fundado por Pablo Italo. Diseña, desarrolla y mantiene funcionalidades de IA, plataformas SaaS y apps web y móviles para fundadores y equipos en crecimiento, y gestiona su propio producto, SkedEz (reservas online para negocios de servicios). También crea webs para negocios locales, con cuota mensual y sin coste de alta. Contacto: contact@stationbyte.com. Responde en menos de 48 horas, en cualquiera de los idiomas de esta web.",
+    "about": "StationByte LLC es un pequeño estudio de software fundado por Pablo Italo. Diseña, desarrolla y mantiene funcionalidades de IA, plataformas SaaS y apps web y móviles para fundadores y equipos en crecimiento, y gestiona su propio producto, SkedEz (reservas online para negocios de servicios). También crea webs para negocios locales, con cuota mensual, sin costes ocultos y extras opcionales de pago único. Contacto: contact@stationbyte.com. Responde en menos de 48 horas, en cualquiera de los idiomas de esta web.",
     "pages": "Páginas",
     "homeLink": "Inicio",
     "home": "qué hace el estudio, proyectos destacados, servicios, proceso, estudio y contacto.",

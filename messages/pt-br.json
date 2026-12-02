@@ -1214,7 +1214,7 @@
         "Seus dados,",
         "só o mínimo."
       ],
-      "lede": "Coletamos apenas o que precisamos para responder a você e manter este site no ar. Sem cookies, sem analytics, sem rastreamento.",
+      "lede": "Coletamos apenas o que precisamos para responder a você, cobrar pelos planos e manter este site no ar. Sem cookies, sem analytics, sem rastreamento.",
       "onThisPage": "Nesta página",
       "translationNote": "Esta tradução é oferecida por conveniência; em caso de divergência, prevalece a versão em inglês.",
       "sections": {
@@ -1224,14 +1224,14 @@
         },
         "collect": {
           "title": "O que coletamos",
-          "p1": "<b>Quando você entra em contato.</b> Se você usar o <form>formulário de projeto</form> ou nos enviar um e-mail, recebemos seu nome, seu endereço de e-mail, o que você está criando, uma faixa de orçamento (se você escolher uma), sua mensagem e qualquer outra informação que decida incluir.",
+          "p1": "<b>Quando você entra em contato.</b> Se você usar o <form>formulário de projeto</form> ou nos enviar um e-mail, recebemos seu nome, seu endereço de e-mail, o que você está criando, uma faixa de orçamento (se você escolher uma), sua mensagem e qualquer outra informação que decida incluir. Se você falar com a gente pelo WhatsApp, recebemos o número de onde você escreve e o conteúdo das suas mensagens. O WhatsApp é operado pela Meta Platforms, que trata essas mensagens de acordo com a política de privacidade dela. <b>Quando você paga.</b> Pagamentos com cartão e débito automático são processados pela Stripe, que trata diretamente esses dados de pagamento. Recebemos apenas o necessário para cobrar você e gerenciar sua assinatura.",
           "p2": "<b>Quando você visita o site.</b> Como a maioria dos sites, nosso servidor registra dados técnicos padrão de cada requisição: endereço IP, tipo de navegador e de dispositivo, a página solicitada e o horário. Não usamos esses dados para identificar você.",
           "p3": "<b>Cookies e rastreamento.</b> Este site não define cookies e não usa ferramentas de analytics, publicidade ou rastreamento. Fontes, imagens e vídeos são servidos pelo nosso próprio servidor. Se você escolher um idioma ou uma moeda, ou fechar a barra de sugestão de idioma, seu navegador guarda essa escolha no próprio armazenamento; ela nunca é enviada para nós."
         },
         "use": {
           "title": "Por que usamos esses dados e com qual base legal",
           "i1": "<b>Para responder e preparar uma proposta</b> que você solicitou: procedimentos preliminares a um possível contrato, a seu pedido (GDPR, o Regulamento Geral de Proteção de Dados da UE, art. 6(1)(b)).",
-          "i2": "<b>Para executar um projeto</b>, caso trabalhemos juntos: execução do nosso contrato (art. 6(1)(b)).",
+          "i2": "<b>Para executar um projeto e cobrar o seu plano</b>, caso trabalhemos juntos: execução do nosso contrato (art. 6(1)(b)).",
           "i3": "<b>Para manter o site seguro e funcionando</b>, por meio dos logs do servidor: nosso legítimo interesse em proteger o site e seus visitantes (art. 6(1)(f))."
         },
         "never": {
@@ -1240,7 +1240,7 @@
         },
         "share": {
           "title": "Quem mais tem acesso",
-          "p1": "Apenas os fornecedores de que precisamos para manter o site e responder a você: nosso provedor de hospedagem, que armazena os logs do servidor; o chat do nosso time (Slack), que recebe os envios do formulário de projeto; e nosso provedor de e-mail, que armazena as mensagens que você nos envia. Eles tratam os dados conforme nossas instruções e não podem usá-los para fins próprios.",
+          "p1": "Apenas os fornecedores de que precisamos para manter o site e responder a você: nosso provedor de hospedagem, que armazena os logs do servidor; o chat do nosso time (Slack), que recebe os envios do formulário de projeto; nosso provedor de e-mail, que armazena as mensagens que você nos envia por e-mail; a Meta Platforms, que opera o WhatsApp e transmite as mensagens que você nos envia por ele; e a Stripe, que processa pagamentos com cartão e débito automático. Os fornecedores de hospedagem, chat e e-mail tratam os dados conforme nossas instruções e não podem usá-los para fins próprios. A Meta Platforms e a Stripe tratam os dados descritos acima de acordo com as políticas de privacidade delas.",
           "p2": "Seus dados podem ser tratados fora do país onde você mora. Quando a lei exigir, adotamos as salvaguardas que ela prevê, como cláusulas contratuais padrão."
         },
         "keep": {
@@ -1295,20 +1295,20 @@
         "term": {
           "title": "Fidelidade e cancelamento",
           "p1": "Cada plano tem fidelidade mínima de 12 meses. O prazo começa com a sua primeira mensalidade. Depois dele, o plano segue mês a mês e você pode cancelar quando quiser.",
-          "p2": "Se você cancelar durante a fidelidade de 12 meses, os meses que faltam para completá-la continuam devidos. Você pode pagá-los de uma vez ou seguir pagando mês a mês até o fim do prazo.",
+          "p2": "Se você cancelar durante a fidelidade de 12 meses, os meses que faltam para completá-la continuam devidos. Você pode pagá-los de uma vez ou pagar os meses restantes em parcelas mensais.",
           "p3": "Não há taxa de adesão para o site em si.",
           "p4": "Para cancelar, escreva para <mail>contact@stationbyte.com</mail> ou chame no WhatsApp. O cancelamento vale a partir do fim do mês em que você o pedir."
         },
         "billing": {
           "title": "Preços e pagamento",
-          "p1": "A mensalidade é paga no cartão ou por débito automático, uma vez por mês. A primeira mensalidade só vence depois que o seu site estiver no ar e você o tiver aprovado. Se você não aprovar o site, não deve nenhuma mensalidade.",
+          "p1": "A mensalidade é paga no cartão ou por débito automático, uma vez por mês. A primeira mensalidade só vence depois que o seu site estiver no ar e você o tiver aprovado. Se você não aprovar o site, não deve nenhuma mensalidade, e os extras já pagos são devolvidos.",
           "p2": "Os preços aparecem em dólares americanos, euros, libras ou reais. Emitimos a fatura pela StationByte LLC (EUA). Empresas da UE e do Reino Unido apuram o IVA por conta própria, pelo mecanismo de autoliquidação (reverse charge). Nos EUA, pode incidir sales tax conforme o seu estado. No Brasil, o seu banco ou cartão pode cobrar IOF em pagamentos internacionais. O seu contador pode confirmar o que vale para você.",
           "p3": "Oferecemos este serviço a empresas e profissionais autônomos, não a consumidores."
         },
         "extras": {
           "title": "Extras",
           "p1": "Extras são o que você escolhe além do plano: páginas extras, um segundo idioma, a configuração do perfil do Google ou uma identidade visual. Cada extra é um pagamento único e nunca muda a sua mensalidade.",
-          "p2": "O extra é pago antes de começarmos esse trabalho. Depois que o trabalho começa, o pagamento não é reembolsado."
+          "p2": "O extra é pago antes de começarmos esse trabalho. Se você não aprovar o site, os extras pagos são devolvidos. Depois que você aprovar o site, os extras não são reembolsados."
         },
         "content": {
           "title": "O seu conteúdo",
@@ -1357,20 +1357,20 @@
     },
     "websites": {
       "title": "Criação de sites para pequenos negócios",
-      "description": "Site profissional para autônomos e pequenos negócios, sem taxa de adesão. Seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79 por mês.",
+      "description": "Site profissional para autônomos e pequenos negócios, sem custos escondidos. Seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês.",
       "ogAlt": "Site de uma empresa de reformas em um notebook e em um celular",
       "current": "Sites",
       "eyebrow": "Sites para pequenos negócios",
       "heading": [
         "Seu site no ar.",
-        "Sem taxa de adesão."
+        "Sem custos escondidos."
       ],
       "lede": "A gente monta o site com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. Você só paga a mensalidade, com hospedagem, manutenção e uma alteração por mês já incluídas.",
       "ctaPrimary": "Sim, quero meu site",
       "ctaNote": "Abre o WhatsApp. Sem compromisso: a primeira mensalidade só vence depois que você aprovar o seu site.",
       "ctaPrices": "Ver preços",
       "chips": [
-        "Sem taxa de adesão",
+        "Sem custos escondidos",
         "No ar em 48 h",
         "A partir de {price}/mês"
       ],
@@ -1389,8 +1389,8 @@
       "promisesLabel": "Nossas promessas",
       "promises": [
         {
-          "title": "Sem taxa de adesão",
-          "body": "A primeira mensalidade só vence quando o site estiver no ar e aprovado por você."
+          "title": "Sem custos escondidos",
+          "body": "Todo preço aparece antes de você escolher. A primeira mensalidade só vence depois que o site estiver no ar e aprovado por você."
         },
         {
           "title": "No ar em 48 horas",
@@ -1449,7 +1449,7 @@
       "separately": "Comprando avulso: {amount} · você economiza {saving}",
       "recommended": "Recomendado",
       "recommendedWhy": "Por só {amount} a mais, seu próprio domínio.",
-      "planFooter": "Fidelidade de 12 meses, depois mês a mês. Sem taxa de adesão nem custos escondidos. Se você cancelar nos primeiros 12 meses, as mensalidades restantes continuam devidas. Preço final, cobrado todo mês.",
+      "planFooter": "Fidelidade de 12 meses, depois mês a mês. Sem custos escondidos. Se você cancelar nos primeiros 12 meses, os meses que faltam você paga em parcelas mensais. Preço final, cobrado todo mês.",
       "currencyLabel": "Moeda",
       "currencyNotes": {
         "EUR": "Preços finais em euros, faturados pela StationByte LLC (EUA). Empresas na UE declaram o IVA por conta própria, pelo mecanismo de autoliquidação.",
@@ -1593,11 +1593,11 @@
       "faq": [
         {
           "q": "Tem fidelidade?",
-          "a": "Tem, de 12 meses. Depois disso, segue mês a mês e você cancela quando quiser. Se cancelar nos primeiros 12 meses, os meses que faltam continuam devidos: você paga tudo de uma vez ou segue pagando mês a mês até o fim do prazo. Não há taxa de adesão."
+          "a": "Tem, de 12 meses. Não há taxa de adesão para o site em si. Depois disso, segue mês a mês e você cancela quando quiser. Se cancelar nos primeiros 12 meses, os meses que faltam você paga em parcelas mensais."
         },
         {
           "q": "E se eu não gostar?",
-          "a": "A primeira mensalidade só vence depois que o site estiver no ar e aprovado por você. Se você não aprovar, nunca começa a pagar a mensalidade. Os extras que você escolher são pagos antes de começarmos esse trabalho."
+          "a": "A primeira mensalidade só vence depois que o site estiver no ar e aprovado por você. Se você não aprovar, nunca começa a pagar a mensalidade, e os extras já pagos são devolvidos. Depois que você aprovar o site, os extras não são reembolsados."
         },
         {
           "q": "O domínio é meu?",
@@ -1630,6 +1630,10 @@
         {
           "q": "Quem são vocês?",
           "a": "A StationByte é um pequeno estúdio de software do Pablo Italo, desenvolvedor que mora em Barcelona. Faturamos pela StationByte LLC, nossa empresa nos EUA."
+        },
+        {
+          "q": "Há custos escondidos?",
+          "a": "Não. Todo preço aparece antes de você escolher. Os únicos valores pagos de uma vez são os extras que você escolher, incluindo a taxa única do Pacote Completo, que aparece na descrição do pacote e no seu orçamento."
         }
       ],
       "wa": {
@@ -1638,13 +1642,13 @@
         "quote": "Oi! Quero este orçamento: {summary}. Meu negócio: ",
         "sticky": "Oi! Quero meu site. Meu negócio: "
       },
-      "sticky": "A partir de {price}/mês · sem taxa de adesão",
+      "sticky": "A partir de {price}/mês · sem custos escondidos",
       "stickyCta": "Quero meu site",
       "closingTitle": [
         "Vamos colocar o seu",
         "no ar esta semana?"
       ],
-      "closingBody": "Fechou? Chama no WhatsApp que a gente pede o que estiver faltando. Sem taxa de adesão.",
+      "closingBody": "Fechou? Chama no WhatsApp que a gente pede o que estiver faltando. Sem custos escondidos.",
       "termsLink": "Termos de Uso"
     }
   },
@@ -1662,7 +1666,7 @@
     "whatYouGet": "{title}: o que você recebe"
   },
   "llms": {
-    "about": "A StationByte LLC é uma software house enxuta fundada por Pablo Italo. Ela projeta, desenvolve e opera recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantém um produto próprio, o SkedEz (agendamento online para negócios de serviços). Também cria sites para negócios locais, em plano mensal e sem taxa de adesão. Contato: contact@stationbyte.com. Responde em até 48 horas, em qualquer um dos idiomas deste site.",
+    "about": "A StationByte LLC é uma software house enxuta fundada por Pablo Italo. Ela projeta, desenvolve e opera recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantém um produto próprio, o SkedEz (agendamento online para negócios de serviços). Também cria sites para negócios locais, em plano mensal, sem custos escondidos e com extras opcionais de pagamento único. Contato: contact@stationbyte.com. Responde em até 48 horas, em qualquer um dos idiomas deste site.",
     "pages": "Páginas",
     "homeLink": "Início",
     "home": "o que o estúdio faz, projetos selecionados, serviços, processo, estúdio e contato.",

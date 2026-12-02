@@ -15,7 +15,7 @@ Serve every page of stationbyte.com in nine languages, each written the way a na
 
 | Locale | URL prefix | `<html lang>` | hreflang | OG locale | Register and voice |
 |---|---|---|---|---|---|
-| English (default) | none (`/`) | `en-GB` | `en` + `x-default` | `en_GB` | As today: British spelling, plain, direct |
+| English (default) | none (`/`) | `en-US` | `en` + `x-default` | `en_US` | American English, plain, direct |
 | Spanish (Spain) | `/es` | `es-ES` | `es` | `es_ES` | **tú**: the norm for modern Spanish tech studios; Castilian vocabulary (*ordenador*, *móvil*, *presupuesto*) |
 | Portuguese (Brazil) | `/pt-br` | `pt-BR` | `pt` | `pt_BR` | **você**, warm and direct; Brazilian tech vocabulary (*time*, *app*, *deploy* where natural) |
 | French | `/fr` | `fr-FR` | `fr` | `fr_FR` | **vous**; French typography (thin no-break space before `: ; ? !`, « guillemets ») |
@@ -80,7 +80,7 @@ Alternatives considered:
 
 | Today | After |
 |---|---|
-| `src/app/layout.tsx` (root, `lang="en-GB"`) | `src/app/[locale]/layout.tsx` with `generateStaticParams` for the 8 locales, `setRequestLocale`, `<html lang>` per locale, and `NextIntlClientProvider` passing only the client namespaces |
+| `src/app/layout.tsx` (root, `lang="en-US"`) | `src/app/[locale]/layout.tsx` with `generateStaticParams` for the 8 locales, `setRequestLocale`, `<html lang>` per locale, and `NextIntlClientProvider` passing only the client namespaces |
 | `src/app/{page,work,services,process,studio,contact,privacy}` | Moved under `src/app/[locale]/…`, unchanged otherwise. Every route stays statically generated: 13 pages × 8 locales = 104 HTML files |
 | `src/app/not-found.tsx` | `[locale]/not-found.tsx` (translated) + `[locale]/[...rest]/page.tsx` + a minimal root `not-found.tsx` |
 | none | `src/i18n/{routing,navigation,request}.ts`, `src/proxy.ts`, `messages/{en,es,pt-BR,fr,de,it,nl,ja}.json`, `global.d.ts` (typed keys) |

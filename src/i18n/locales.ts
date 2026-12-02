@@ -21,7 +21,7 @@ type LocaleInfo = {
 };
 
 export const localeInfo: Record<Locale, LocaleInfo> = {
-  en: { name: "English", short: "EN", htmlLang: "en-GB", hreflang: "en", og: "en_GB" },
+  en: { name: "English", short: "EN", htmlLang: "en-US", hreflang: "en", og: "en_US" },
   es: { name: "Español", short: "ES", htmlLang: "es-ES", hreflang: "es", og: "es_ES" },
   "pt-br": { name: "Português", short: "PT", htmlLang: "pt-BR", hreflang: "pt", og: "pt_BR" },
   fr: { name: "Français", short: "FR", htmlLang: "fr-FR", hreflang: "fr", og: "fr_FR" },

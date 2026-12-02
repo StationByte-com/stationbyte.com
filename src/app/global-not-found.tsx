@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Page not found · StationByte" };
  */
 export default function GlobalNotFound() {
   return (
-    <html lang="en-GB" className={GeistSans.variable}>
+    <html lang="en-US" className={GeistSans.variable}>
       <body>
         <main className="shell flex min-h-screen flex-col items-center justify-center gap-6 text-center">
           <p className="eyebrow text-steel">Error 404</p>
