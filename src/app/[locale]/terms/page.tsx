@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/terms">)
 }
 
 /** Date of the last change to these terms, in any language's own date format. */
-const UPDATED = new Date("2026-12-01T12:00:00Z");
+const UPDATED = new Date("2026-12-02T12:00:00Z");
 
 const link = "text-ink underline decoration-line underline-offset-4 hover:decoration-signal";
 
@@ -40,7 +40,6 @@ export default async function TermsPage({ params }: PageProps<"/[locale]/terms">
   const p = copy.pages.terms;
   const t = await getTranslations({ locale, namespace: "pages.terms" });
   const tags = {
-    b: (chunks: React.ReactNode) => <b>{chunks}</b>,
     mail: (chunks: React.ReactNode) => (
       <a href={`mailto:${site.email}`} className={link}>
         {chunks}
@@ -89,7 +88,7 @@ export default async function TermsPage({ params }: PageProps<"/[locale]/terms">
                 {p.sections[s.id].title}
               </h2>
               <div className="flex flex-col gap-4 text-steel [&_b]:font-medium [&_b]:text-ink [&_li]:flex [&_li]:gap-3 [&_li]:before:mt-[0.6em] [&_li]:before:size-2 [&_li]:before:shrink-0 [&_li]:before:rounded-[2px] [&_li]:before:bg-ink [&_li]:before:content-[''] [&_ul]:flex [&_ul]:flex-col [&_ul]:gap-3">
-                {"paras" in s && s.paras.map((k) => <p key={k}>{rich(`${s.id}.${k}`)}</p>)}
+                {s.paras.map((k) => <p key={k}>{rich(`${s.id}.${k}`)}</p>)}
               </div>
             </section>
           ))}

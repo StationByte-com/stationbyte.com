@@ -553,7 +553,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Repaso y limpieza", body: "Revisamos contigo cada pared con luz rasante." },
         ],
         priceFrom: "desde 160 € por habitación",
-        image: "pin-b-hero-living",
+        image: "pin-b-cut-in",
         faq: [
           { q: "¿Cuánto cuesta pintar un piso completo?", a: "Un piso de 70 m² con dos manos sale desde 950 € más IVA, con protección y limpieza incluidas." },
           { q: "¿La asesoría de color tiene coste?", a: "No, va incluida en cualquier trabajo de pintura interior." },
@@ -579,7 +579,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Sellado, repaso y limpieza." },
         ],
         priceFrom: "desde 35 €/m²",
-        image: "pin-b-color-wall",
+        image: "pin-b-limewash",
         faq: [
           { q: "¿El estuco aguanta en cocinas y baños?", a: "Sí, con el sellado adecuado. Te recomendamos el acabado según la humedad de cada estancia." },
           { q: "¿Se puede aplicar sobre gotelé?", a: "Primero alisamos la pared. Un acabado decorativo necesita una base totalmente lisa." },
@@ -612,7 +612,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Walkthrough and cleanup", body: "We check every wall with you in raking light." },
         ],
         priceFrom: "from $700 per room",
-        image: "pin-b-hero-living",
+        image: "pin-b-cut-in",
         faq: [
           { q: "What does a whole house cost?", a: "The interior of a 3-bedroom, 1,800 sq ft home usually starts around $6,500, with protection, materials and cleanup included." },
           { q: "Is there a charge for the color consultation?", a: "No, it’s included with any interior painting job." },
@@ -638,7 +638,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Handoff", body: "Sealing, walkthrough and cleanup." },
         ],
         priceFrom: "from $12 per sq ft",
-        image: "pin-b-color-wall",
+        image: "pin-b-limewash",
         faq: [
           { q: "Does Venetian plaster hold up in kitchens and baths?", a: "Yes, with the right sealer or wax. We’ll recommend a finish based on how humid each room gets." },
           { q: "Can it go over old, uneven walls?", a: "We repair and skim-coat the wall first. A decorative finish needs a sound, level base." },
@@ -671,7 +671,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Revisão e limpeza", body: "Conferimos cada parede com você na luz rasante." },
         ],
         priceFrom: "a partir de R$ 720 por cômodo",
-        image: "pin-b-hero-living",
+        image: "pin-b-cut-in",
         faq: [
           { q: "Quanto custa um apartamento inteiro?", a: "Um apartamento de 70 m² costuma sair a partir de R$ 4.300, com proteção, material e limpeza inclusos." },
           { q: "A consultoria de cor é cobrada à parte?", a: "Não, ela já está inclusa em qualquer serviço de pintura de interiores." },
@@ -697,7 +697,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Selagem, revisão e limpeza." },
         ],
         priceFrom: "a partir de R$ 140/m²",
-        image: "pin-b-color-wall",
+        image: "pin-b-limewash",
         faq: [
           { q: "Cimento queimado serve para cozinha e banheiro?", a: "Serve, com o selador certo. Indicamos o acabamento conforme a umidade de cada ambiente." },
           { q: "Dá para aplicar em parede antiga e torta?", a: "Antes a gente corrige e emassa a parede. Um acabamento decorativo precisa de uma base firme e plana." },

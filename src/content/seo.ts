@@ -13,13 +13,13 @@ export function languageAlternates(path: string): Record<string, string> {
   return map;
 }
 
-/** Social preview for a page: English images live in /og, other languages in /og/<locale> (npm run og:build). */
 /** Indexing rules for real pages (404s set their own noindex). */
 export const ROBOTS: Metadata["robots"] = { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } };
 
 /** The language's llms.txt, advertised to AI tools as the page's Markdown alternate. */
 export const llmsTxt = (locale: Locale) => `${site.url}${locale === defaultLocale ? "" : `/${locale}`}/llms.txt`;
 
+/** Social preview for a page: English images live in /og, other languages in /og/<locale> (npm run og:build). */
 export const ogImage = (locale: Locale, name: string) => (locale === defaultLocale ? `/og/${name}.jpg` : `/og/${locale}/${name}.jpg`);
 
 /**

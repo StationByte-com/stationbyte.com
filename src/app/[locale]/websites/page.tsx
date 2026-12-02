@@ -11,6 +11,7 @@ import Founder from "@/components/websites/Founder";
 import Closing from "@/components/websites/Closing";
 import HeroCta from "@/components/websites/HeroCta";
 import StickyCta from "@/components/websites/StickyCta";
+import Heading, { delay } from "@/components/websites/Heading";
 import { CurrencyProvider } from "@/components/websites/Currency";
 import { Link } from "@/i18n/navigation";
 import { loadLocale } from "@/i18n/copy";
@@ -21,17 +22,6 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/websites
   const p = copy.pages.websites;
   return pageMetadata({ locale, title: p.title, description: p.description, path: "/websites", og: "websites", ogAlt: p.ogAlt });
 }
-
-const delay = (ms: number) => ({ style: { "--reveal-delay": `${ms}ms` } as React.CSSProperties });
-
-const heading = (lines: readonly string[]) => (
-  <h2 className="display text-[clamp(34px,4vw,56px)]">
-    <span className="line-mask"><span>{lines[0]}</span></span>{" "}
-    {lines[1] && (
-      <span className="line-mask" {...delay(90)}><span>{lines[1]}</span></span>
-    )}
-  </h2>
-);
 
 const Check = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className="size-6 shrink-0 text-signal" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -65,7 +55,8 @@ export default async function WebsitesPage({ params }: PageProps<"/[locale]/webs
         </PageHero>
 
         {/* Promises: the risk reversal, answered before any price. */}
-        <section aria-label={p.promisesLabel} className="shell pb-24 md:pb-28">
+        <section className="shell pb-24 md:pb-28">
+          <h2 className="sr-only">{p.promisesLabel}</h2>
           <ul className="grid gap-px overflow-hidden rounded-[22px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {p.promises.map((f, i) => (
               <li key={f.title} data-reveal className="flex flex-col gap-3 bg-paper p-7" {...delay(i * 70)}>
@@ -91,7 +82,7 @@ export default async function WebsitesPage({ params }: PageProps<"/[locale]/webs
         <section className="shell grid gap-12 py-24 md:py-28 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
           <div className="flex min-w-0 flex-col gap-5">
             <div data-reveal><Eyebrow className="text-signal-deep">{p.faqEyebrow}</Eyebrow></div>
-            {heading(p.faqTitle)}
+            <Heading lines={p.faqTitle} />
           </div>
           <ul data-reveal className="min-w-0 border-t border-ink">
             {p.faq.map((f) => (

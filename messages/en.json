@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "StationByte · Software studio for AI, SaaS, web and mobile products",
+    "title": "StationByte · Software studio for AI, SaaS, web and mobile",
     "description": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps, from first prototype to production.",
     "ogAlt": "StationByte: we build software that ships. AI products, SaaS platforms, web and mobile apps."
   },
@@ -21,7 +21,7 @@
     "nextStepEyebrow": "Next step",
     "nextStepTitle": [
       "Tell us what",
-      "you're building."
+      "you’re building."
     ],
     "nextStepBody": "A few lines are enough to start. We reply within 48 hours, with questions or a time to talk.",
     "readCaseStudy": "Read the case study",
@@ -115,7 +115,7 @@
       ],
       "clientEyebrow": "Client work",
       "clientTitle": "Work like yours, on a call.",
-      "clientBody": "Pablo's earlier projects are on the Studio page. Tell us what you're building and we'll walk you through the ones closest to it.",
+      "clientBody": "Pablo’s earlier projects are on the Studio page. Tell us what you’re building and we’ll walk you through the ones closest to it.",
       "clientCta": "Ask about similar work"
     },
     "puzzle": {
@@ -157,9 +157,9 @@
       "eyebrow": "Start a project",
       "title": [
         "Tell us what",
-        "you're building."
+        "you’re building."
       ],
-      "body": "We reply within 48 hours, in your language. Include what you're building, where it stands today, and when you need it, or <link>use the project form</link>."
+      "body": "We reply within 48 hours, in your language. Include what you’re building, where it stands today, and when you need it, or <link>use the project form</link>."
     }
   },
   "studio": {
@@ -171,7 +171,7 @@
     "principleNotes": [
       "No layer between you and the work. Questions go to the person who can answer them.",
       "Changes ship in small pieces you can review, so nothing big lands as a surprise.",
-      "Launch is the start of the product's life, so we plan for what comes after it."
+      "Launch is the start of the product’s life, so we plan for what comes after it."
     ]
   },
   "process": {
@@ -179,10 +179,10 @@
       {
         "title": "Discover",
         "body": "We map the problem, the users, and the constraints, and agree on what done looks like.",
-        "happens": "Conversations with you and, where possible, the people who'll use the product. We look at what exists today, the data and the systems it has to work with.",
+        "happens": "Conversations with you and, where possible, the people who’ll use the product. We look at what exists today, the data and the systems it has to work with.",
         "get": [
           "A written scope and success criteria",
-          "The risks, and how we'll reduce them",
+          "The risks, and how we’ll reduce them",
           "A plan and an estimate"
         ],
         "need": "Time with the decision-maker, access to existing systems and data, and a few real users to talk to."
@@ -190,7 +190,7 @@
       {
         "title": "Design",
         "body": "Flows and screens you can click through before we write production code.",
-        "happens": "User flows, then a clickable prototype of the main tasks, tested with people who'll use it. The visual design and component system follow.",
+        "happens": "User flows, then a clickable prototype of the main tasks, tested with people who’ll use it. The visual design and component system follow.",
         "get": [
           "A prototype you can tap through",
           "Screens for every state, phone and desktop",
@@ -224,7 +224,7 @@
     "rhythm": [
       {
         "when": "Start of week",
-        "what": "Agree on the week's goals and anything blocking them."
+        "what": "Agree on the week’s goals and anything blocking them."
       },
       {
         "when": "During the week",
@@ -298,7 +298,7 @@
         "How a feature",
         "earns its release."
       ],
-      "problem": "Most AI features stall between a good demo and something customers trust. What closes the gap is rarely the model: it's an evaluation set, cost and latency budgets, permissions, fallbacks, and monitoring.",
+      "problem": "Most AI features stall between a good demo and something customers trust. What closes the gap is rarely the model: it’s an evaluation set, cost and latency budgets, permissions, fallbacks, and monitoring.",
       "deliverables": [
         {
           "title": "LLM features in your product",
@@ -344,7 +344,7 @@
         }
       ],
       "proof": {
-        "label": "From our founder's work",
+        "label": "From our founder’s work",
         "body": "Our founder, Pablo Italo, built a controlled AI assistant for Iluy.ai with model routing, content filters, and access across several channels.",
         "cta": "About the studio"
       },
@@ -355,7 +355,7 @@
         },
         {
           "q": "Will our data be used to train models?",
-          "a": "We build on the providers' business APIs, which don't train on your data by default. When data can't leave your infrastructure, we design for self-hosted models."
+          "a": "We build on the providers’ business APIs, which don’t train on your data by default. When data can’t leave your infrastructure, we design for self-hosted models."
         },
         {
           "q": "How do we know it works?",
@@ -377,7 +377,7 @@
         "One request,",
         "every layer."
       ],
-      "problem": "A SaaS product is the feature customers see plus a lot they don't: accounts, teams, roles, billing, emails, admin tools, backups. Getting those foundations right early is what lets the product grow without starting over.",
+      "problem": "A SaaS product is the feature customers see plus a lot they don’t: accounts, teams, roles, billing, emails, admin tools, backups. Getting those foundations right early is what lets the product grow without starting over.",
       "deliverables": [
         {
           "title": "Accounts, teams and roles",
@@ -393,7 +393,7 @@
         },
         {
           "title": "Dashboards and admin",
-          "body": "Reporting for your customers and internal tools for support, so your team doesn't need a developer to help a user."
+          "body": "Reporting for your customers and internal tools for support, so your team doesn’t need a developer to help a user."
         },
         {
           "title": "Infrastructure",
@@ -430,11 +430,11 @@
       "questions": [
         {
           "q": "How do you avoid a rewrite later?",
-          "a": "By getting tenancy, permissions, and billing right first, keeping the codebase modular, and adding complexity such as queues or separate services only when there's a measured need."
+          "a": "By getting tenancy, permissions, and billing right first, keeping the codebase modular, and adding complexity such as queues or separate services only when there’s a measured need."
         },
         {
           "q": "Which cloud do you use?",
-          "a": "AWS or the provider you already use. Everything runs in containers, so the product isn't tied to one host."
+          "a": "AWS or the provider you already use. Everything runs in containers, so the product isn’t tied to one host."
         },
         {
           "q": "What does billing actually involve?",
@@ -444,7 +444,7 @@
     },
     "web-and-mobile-apps": {
       "title": "Web and mobile apps",
-      "body": "Fast websites, web apps, and iOS and Android apps, sharing one codebase where it makes sense and going native where it doesn't.",
+      "body": "Fast websites, web apps, and iOS and Android apps, sharing one codebase where it makes sense and going native where it doesn’t.",
       "metaTitle": "Web and mobile app development",
       "description": "Websites, web apps, and iOS and Android apps, sharing one codebase where it helps and going native where it matters.",
       "headline": [
@@ -503,13 +503,13 @@
       ],
       "proof": {
         "label": "Case study",
-        "body": "SkedEz's app is one cross-platform codebase, built for the web first and ready for the app stores, alongside a Next.js marketing site.",
+        "body": "SkedEz’s app is one cross-platform codebase, built for the web first and ready for the app stores, alongside a Next.js marketing site.",
         "cta": "Read the SkedEz case study"
       },
       "questions": [
         {
           "q": "Native or cross-platform?",
-          "a": "Cross-platform for most products, because one codebase is faster to build and cheaper to maintain. Native for apps that live on device features or need the last bit of performance. Often it's a mix."
+          "a": "Cross-platform for most products, because one codebase is faster to build and cheaper to maintain. Native for apps that live on device features or need the last bit of performance. Often it’s a mix."
         },
         {
           "q": "Do you handle the app store release?",
@@ -559,13 +559,13 @@
         },
         {
           "title": "Brand for products",
-          "body": "Logos, color, type, and motion that work inside an interface, like this site's."
+          "body": "Logos, color, type, and motion that work inside an interface, like this site’s."
         }
       ],
       "approach": [
         {
           "title": "Map the task",
-          "body": "Who uses it, what they're trying to get done, and where it goes wrong today."
+          "body": "Who uses it, what they’re trying to get done, and where it goes wrong today."
         },
         {
           "title": "Prototype before code",
@@ -577,7 +577,7 @@
         },
         {
           "title": "One system",
-          "body": "Design tokens drive both Figma and the codebase, so they don't drift apart."
+          "body": "Design tokens drive both Figma and the codebase, so they don’t drift apart."
         }
       ],
       "proof": {
@@ -588,7 +588,7 @@
       "questions": [
         {
           "q": "Can you work from our existing brand?",
-          "a": "Yes. We extend what you have into a product design system, and only suggest changes where the brand doesn't hold up on screen."
+          "a": "Yes. We extend what you have into a product design system, and only suggest changes where the brand doesn’t hold up on screen."
         },
         {
           "q": "Do we get the design files?",
@@ -659,7 +659,7 @@
     ],
     "notes": [
       {
-        "title": "Billing tested like it's money, because it is",
+        "title": "Billing tested like it’s money, because it is",
         "body": "Checkout, plan changes, and failed payments are covered by end-to-end tests, so money never depends on a manual check."
       },
       {
@@ -712,16 +712,16 @@
       "unsure": "Not sure yet"
     },
     "message": "Tell us about it",
-    "placeholder": "What you're building, where it stands today, and when you need it.",
+    "placeholder": "What you’re building, where it stands today, and when you need it.",
     "errors": {
       "name": "Tell us your name.",
       "email": "Enter an email address we can reply to, like name@company.com.",
-      "message": "A sentence or two about what you're building is enough.",
+      "message": "A sentence or two about what you’re building is enough.",
       "summary": "A couple of fields need a look before we can send this."
     },
     "failed": "Something went wrong sending the form. Your message is ready to send by email instead.",
-    "limited": "That's a few messages in a short time, so the form is paused for now. Your message is ready to send by email.",
-    "unconfigured": "The form can't send messages right now, but your message is ready to send by email.",
+    "limited": "That’s a few messages in a short time, so the form is paused for now. Your message is ready to send by email.",
+    "unconfigured": "The form can’t send messages right now, but your message is ready to send by email.",
     "openMail": "Open it in your email app",
     "orWrite": "Or write to {email} directly.",
     "privacy": "We use these details only to reply to you. See our <link>privacy policy</link>.",
@@ -795,7 +795,7 @@
         },
         {
           "title": "Pick a free time",
-          "body": "Only real free slots show, worked out from each person's hours and existing bookings."
+          "body": "Only real free slots show, worked out from each person’s hours and existing bookings."
         },
         {
           "title": "Booked",
@@ -820,7 +820,7 @@
           "time": "2 hr 30 min"
         },
         {
-          "name": "Men's cut",
+          "name": "Men’s cut",
           "time": "30 min"
         },
         {
@@ -980,7 +980,7 @@
           ]
         }
       ],
-      "note": "Every row of data carries its team. A request from <b>{team}</b> only ever sees {team}'s data.",
+      "note": "Every row of data carries its team. A request from <b>{team}</b> only ever sees {team}’s data.",
       "caption": "Illustration · one request through the platform"
     },
     "apps": {
@@ -1037,13 +1037,13 @@
         "that runs itself."
       ],
       "disclaimerBold": "SkedEz is our own product, not client work.",
-      "disclaimer": "We show it because it's the one product we can open up completely: the decisions and the live app.",
+      "disclaimer": "We show it because it’s the one product we can open up completely: the decisions and the live app.",
       "problemEyebrow": "The problem",
       "problemTitle": [
         "Time lost to",
         "messages and no-shows."
       ],
-      "flowEyebrow": "From the client's side",
+      "flowEyebrow": "From the client’s side",
       "flowTitle": [
         "A booking in",
         "four steps."
@@ -1053,14 +1053,14 @@
         "Everything a small",
         "business needs to be booked."
       ],
-      "howEyebrow": "How it's built",
+      "howEyebrow": "How it’s built",
       "howTitle": [
         "Decisions that",
         "keep it running."
       ],
       "stackEyebrow": "Stack",
       "stackTitle": "What it runs on",
-      "stackNote": "How a booking moves from the client's screen to a reminder. The highlight follows one through.",
+      "stackNote": "How a booking moves from the client’s screen to a reminder. The highlight follows one through.",
       "liveEyebrow": "Live today",
       "liveTitle": [
         "Three plans,",
@@ -1107,7 +1107,7 @@
         "From idea",
         "to running."
       ],
-      "lede": "You get a working link early, not a status report. Every stage ends with something you can use, and you can stop after any of them with everything we've made.",
+      "lede": "You get a working link early, not a status report. Every stage ends with something you can use, and you can stop after any of them with everything we’ve made.",
       "waysLink": "Ways to work with us",
       "stage": "Stage {n}",
       "happens": "What happens",
@@ -1118,7 +1118,7 @@
         "A rhythm you",
         "can plan around."
       ],
-      "weekNote": "The same three moments every week, so you always know what's happening without asking.",
+      "weekNote": "The same three moments every week, so you always know what’s happening without asking.",
       "figAlt": "Four stacks of off-white ceramic tiles growing from one tile to a full grid with a blue tile in the center",
       "figCaption": "Fig. 03 · Every stage adds to the byte",
       "waysEyebrow": "Ways to work with us",
@@ -1141,7 +1141,7 @@
     },
     "studio": {
       "title": "Studio",
-      "description": "StationByte is a small software studio founded by Pablo Italo, a senior AI and full-stack engineer. The people you talk to are the people who write your code.",
+      "description": "StationByte is a small software studio founded by Pablo Italo, a senior AI and full-stack engineer. The people you talk to write your code.",
       "ogAlt": "Ceramic tiles in morning light, one blue, beside the words Small studio. Senior hands.",
       "eyebrow": "Studio",
       "heading": [
@@ -1159,7 +1159,7 @@
       "fullProcess": "The full process",
       "founderEyebrow": "Founder",
       "portraitAlt": "Portrait of Pablo Italo",
-      "trackRecord": "Pablo's track record",
+      "trackRecord": "Pablo’s track record",
       "projectsNote": "Projects Pablo led, built or worked on, as listed on pabloitalo.com.",
       "companyEyebrow": "The company",
       "companyTitle": [
@@ -1176,17 +1176,17 @@
     },
     "contact": {
       "title": "Start a project",
-      "description": "Tell StationByte what you're building. Use the form or email contact@stationbyte.com; we reply within 48 hours, in your language.",
-      "ogAlt": "Ceramic tiles with the blue one in the last slot, beside the words Tell us what you're building",
+      "description": "Tell StationByte what you’re building. Use the form or email contact@stationbyte.com; we reply within 48 hours, in your language.",
+      "ogAlt": "Ceramic tiles with the blue one in the last slot, beside the words Tell us what you’re building",
       "eyebrow": "Start a project",
       "heading": [
         "Tell us what",
-        "you're building."
+        "you’re building."
       ],
       "lede": "A few lines are enough to start, in whichever language you prefer. We reply within 48 hours, and the person who answers is an engineer, not a salesperson.",
       "videoAlt": "Eight off-white ceramic tiles in a grid on linen, a blue tile settling into the one open slot",
       "ratherEmail": "Prefer email?",
-      "emailTip": "Include what you're building, where it stands today, and when you need it.",
+      "emailTip": "Include what you’re building, where it stands today, and when you need it.",
       "whatNext": "What happens next",
       "steps": [
         {
@@ -1195,7 +1195,7 @@
         },
         {
           "title": "We talk",
-          "body": "A call about what you're building, where it stands, and what done looks like."
+          "body": "A call about what you’re building, where it stands, and what done looks like."
         },
         {
           "title": "You get a proposal",
@@ -1206,7 +1206,7 @@
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "How StationByte LLC collects, uses, and protects personal data on stationbyte.com and when you contact us.",
+      "description": "How StationByte LLC collects, uses, and protects personal data on stationbyte.com, and when you contact us or ask for a proposal.",
       "ogAlt": "The StationByte tile mark beside the words Your data, kept small",
       "current": "Privacy",
       "eyebrow": "Privacy policy · Updated {date}",
@@ -1224,9 +1224,9 @@
         },
         "collect": {
           "title": "What we collect",
-          "p1": "<b>When you contact us.</b> If you use the <form>project form</form> or email us, we receive your name, email address, what you're building, a budget range if you choose one, your message, and anything else you decide to include.",
-          "p2": "<b>When you visit.</b> Like most websites, our server records standard technical details for each request: IP address, browser and device type, the page requested, and the time. We don't use them to identify you.",
-          "p3": "<b>Cookies and tracking.</b> This site sets no cookies and uses no analytics, advertising, or tracking tools. Fonts, images, and video are served from our own server. If you choose a language or close the language suggestion bar, your browser remembers that choice in its own storage; it is never sent to us."
+          "p1": "<b>When you contact us.</b> If you use the <form>project form</form> or email us, we receive your name, email address, what you’re building, a budget range if you choose one, your message, and anything else you decide to include.",
+          "p2": "<b>When you visit.</b> Like most websites, our server records standard technical details for each request: IP address, browser and device type, the page requested, and the time. We don’t use them to identify you.",
+          "p3": "<b>Cookies and tracking.</b> This site sets no cookies and uses no analytics, advertising, or tracking tools. Fonts, images, and video are served from our own server. If you choose a language or a currency, or close the language suggestion bar, your browser remembers that choice in its own storage; it is never sent to us."
         },
         "use": {
           "title": "Why we use it, and on what basis",
@@ -1236,7 +1236,7 @@
         },
         "never": {
           "title": "What we never do",
-          "p1": "We don't sell your data, share it for advertising, add you to a newsletter, or use it to train AI models."
+          "p1": "We don’t sell your data, share it for advertising, add you to a newsletter, or use it to train AI models."
         },
         "share": {
           "title": "Who else handles it",
@@ -1245,14 +1245,14 @@
         },
         "keep": {
           "title": "How long we keep it",
-          "i1": "Inquiries that don't lead to a project: deleted within 12 months of our last message.",
+          "i1": "Inquiries that don’t lead to a project: deleted within 12 months of our last message.",
           "i2": "Client correspondence: for as long as the work and any legal record-keeping duties require.",
           "i3": "Server logs: only as long as needed to keep the site secure, then deleted."
         },
         "rights": {
           "title": "Your rights",
-          "p1": "You can ask us to access, correct, delete, or export your data, to restrict how we use it, or object to our use of it. Email <mail>contact@stationbyte.com</mail> and we'll answer within one month. We may need to confirm it's you before acting.",
-          "p2": "If you're in the EU, the UK, or another country with data-protection law, you can also complain to your local data-protection authority. We'd appreciate the chance to fix it first."
+          "p1": "You can ask us to access, correct, delete, or export your data, to restrict how we use it, or object to our use of it. Email <mail>contact@stationbyte.com</mail> and we’ll answer within one month. We may need to confirm it’s you before acting.",
+          "p2": "If you’re in the EU, the UK, or another country with data-protection law, you can also complain to your local data-protection authority. We’d appreciate the chance to fix it first."
         },
         "security": {
           "title": "Security",
@@ -1260,11 +1260,11 @@
         },
         "children": {
           "title": "Children",
-          "p1": "This site is for businesses. It isn't aimed at children, and we don't knowingly collect their data."
+          "p1": "This site is for businesses. It isn’t aimed at children, and we don’t knowingly collect their data."
         },
         "changes": {
           "title": "Changes",
-          "p1": "If we change how we handle data, we'll update this page and the date at the top."
+          "p1": "If we change how we handle data, we’ll update this page and the date at the top."
         }
       }
     },
@@ -1295,7 +1295,7 @@
         "term": {
           "title": "Minimum term and cancellation",
           "p1": "Each plan has a minimum term of 12 months. The term starts with your first monthly payment. After it ends, the plan continues month to month and you can cancel at any time.",
-          "p2": "If you cancel during the 12-month minimum term, the remaining months of that term are still due. You can pay them as one amount, or keep paying monthly until the term ends. There is no other cancellation fee.",
+          "p2": "If you cancel during the 12-month minimum term, the remaining months of that term are still due. You can pay them as one amount, or keep paying monthly until the term ends.",
           "p3": "There is no setup fee for the website itself.",
           "p4": "To cancel, write to us at <mail>contact@stationbyte.com</mail> or on WhatsApp. Cancelling takes effect at the end of the month you cancel in."
         },
@@ -1352,7 +1352,7 @@
       "title": "Page not found",
       "eyebrow": "Error 404",
       "heading": "This slot is empty.",
-      "body": "The page you asked for isn't here. It may have moved when we rebuilt the site.",
+      "body": "The page you asked for isn’t here. It may have moved when we rebuilt the site.",
       "back": "Back to the homepage"
     },
     "websites": {
@@ -1421,6 +1421,7 @@
         },
         "design": "Design {n}",
         "viewDemo": "See the live demo",
+        "newTab": "(opens in a new tab)",
         "altMac": "{trade} example website, design {n}, on a MacBook",
         "altPhone": "{trade} example website, design {n}, on an iPhone",
         "note": "Sample businesses, text, and photos."
@@ -1661,11 +1662,11 @@
     "whatYouGet": "{title}: what you get"
   },
   "llms": {
-    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site's languages.",
+    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). It also builds websites for local businesses, on a monthly plan with no setup fee. Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site’s languages.",
     "pages": "Pages",
     "homeLink": "Home",
     "home": "what the studio does, selected work, services, process, studio, and contact.",
-    "work": "SkedEz, the studio's own product, and how to see work close to yours.",
+    "work": "SkedEz, the studio’s own product, and how to see work close to yours.",
     "skedez": "problem, what was built, how it is engineered, stack, and live plans.",
     "services": "the four services and what each delivers.",
     "process": "discover, design, build, operate; the weekly rhythm; ways to engage; working agreements.",
@@ -1675,7 +1676,6 @@
     "fullText": "Full text for language models",
     "sitemap": "Sitemap",
     "languages": "Other languages",
-    "languagesNote": "The same site in other languages:",
     "whatYouGet": "What you get:",
     "approach": "How it is approached:",
     "questions": "Questions buyers ask:",
@@ -1688,7 +1688,7 @@
     "howItWorks": "How it works:",
     "agreements": "Working agreements:",
     "workHeading": "Work: SkedEz case study",
-    "skedezIntro": "URL: {url}. Live at {live}. SkedEz is the studio's own product, not client work.",
+    "skedezIntro": "URL: {url}. Live at {live}. SkedEz is the studio’s own product, not client work.",
     "built": "What was built:",
     "notes": "Engineering notes:",
     "plans": "Plans (as published on skedez.com):",

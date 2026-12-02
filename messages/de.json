@@ -1226,7 +1226,7 @@
           "title": "Welche Daten wir erheben",
           "p1": "<b>Wenn Sie uns kontaktieren.</b> Wenn Sie das <form>Projektformular</form> nutzen oder uns eine E-Mail schreiben, erhalten wir Ihren Namen, Ihre E-Mail-Adresse, Angaben zu Ihrem Vorhaben, einen Budgetrahmen, sofern Sie einen auswählen, Ihre Nachricht und alles, was Sie darüber hinaus mitteilen.",
           "p2": "<b>Wenn Sie die Website besuchen.</b> Wie die meisten Websites protokolliert unser Server bei jedem Aufruf übliche technische Angaben: IP-Adresse, Browser- und Gerätetyp, die aufgerufene Seite und den Zeitpunkt. Wir verwenden diese Angaben nicht, um Sie zu identifizieren.",
-          "p3": "<b>Cookies und Tracking.</b> Diese Website setzt keine Cookies und verwendet keine Analyse-, Werbe- oder Tracking-Tools. Schriften, Bilder und Videos werden von unserem eigenen Server ausgeliefert. Wenn Sie eine Sprache wählen oder die Leiste mit dem Sprachvorschlag schließen, speichert Ihr Browser diese Auswahl in seinem eigenen Speicher; sie wird nie an uns übermittelt."
+          "p3": "<b>Cookies und Tracking.</b> Diese Website setzt keine Cookies und verwendet keine Analyse-, Werbe- oder Tracking-Tools. Schriften, Bilder und Videos werden von unserem eigenen Server ausgeliefert. Wenn Sie eine Sprache oder eine Währung wählen oder die Leiste mit dem Sprachvorschlag schließen, speichert Ihr Browser diese Auswahl in seinem eigenen Speicher; sie wird nie an uns übermittelt."
         },
         "use": {
           "title": "Wofür wir die Daten verwenden und auf welcher Rechtsgrundlage",
@@ -1295,7 +1295,7 @@
         "term": {
           "title": "Mindestlaufzeit und Kündigung",
           "p1": "Jeder Tarif hat eine Mindestlaufzeit von 12 Monaten. Sie beginnt mit Ihrer ersten Monatszahlung. Danach läuft der Tarif monatlich weiter, und Sie können jederzeit kündigen.",
-          "p2": "Kündigen Sie während der Mindestlaufzeit von 12 Monaten, sind die restlichen Monate dieser Laufzeit weiterhin fällig. Sie können sie als Einmalbetrag zahlen oder monatlich weiterzahlen, bis die Laufzeit endet. Weitere Kündigungsgebühren gibt es nicht.",
+          "p2": "Kündigen Sie während der Mindestlaufzeit von 12 Monaten, sind die restlichen Monate dieser Laufzeit weiterhin fällig. Sie können sie als Einmalbetrag zahlen oder monatlich weiterzahlen, bis die Laufzeit endet.",
           "p3": "Für die Website selbst fällt keine Setup-Gebühr an.",
           "p4": "Zur Kündigung schreiben Sie uns an <mail>contact@stationbyte.com</mail> oder per WhatsApp. Die Kündigung wird zum Ende des Monats wirksam, in dem Sie kündigen."
         },
@@ -1421,6 +1421,7 @@
         },
         "design": "Design {n}",
         "viewDemo": "Demo ansehen",
+        "newTab": "(öffnet in einem neuen Tab)",
         "altMac": "Beispiel-Website für den Bereich {trade}, Design {n}, auf einem MacBook",
         "altPhone": "Beispiel-Website für den Bereich {trade}, Design {n}, auf einem iPhone",
         "note": "Betriebe, Texte und Fotos sind Beispiele."
@@ -1661,7 +1662,7 @@
     "whatYouGet": "{title}: Was Sie bekommen"
   },
   "llms": {
-    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
+    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Außerdem baut das Studio Websites für lokale Betriebe als monatlichen Tarif ohne Einrichtungsgebühr. Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
     "pages": "Seiten",
     "homeLink": "Startseite",
     "home": "was das Studio macht, ausgewählte Projekte, Leistungen, Prozess, Studio und Kontakt.",
@@ -1675,7 +1676,6 @@
     "fullText": "Volltext für Sprachmodelle",
     "sitemap": "Sitemap",
     "languages": "Weitere Sprachen",
-    "languagesNote": "Dieselbe Website in anderen Sprachen:",
     "whatYouGet": "Was Sie bekommen:",
     "approach": "Vorgehen:",
     "questions": "Häufige Fragen von Kunden:",

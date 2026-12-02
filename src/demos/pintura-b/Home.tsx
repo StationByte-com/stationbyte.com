@@ -349,7 +349,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
       </section>
 
       <div style={{ borderTop: `1px solid ${LINE}` }}>
-        <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} />
+        <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} zonesId={t.ids.areas} />
       </div>
 
       {/* FAQ */}

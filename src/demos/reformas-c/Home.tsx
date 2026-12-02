@@ -247,7 +247,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
               <p style={{ margin: "0 0 auto", textAlign: "center", fontSize: 12, color: "#45656A" }}>{t.how.chat.note}</p>
               <p style={bubbleMe}>{t.how.chat.ask}</p>
               <div style={{ ...bubbleHim, padding: 6 }}>
-                <Pic k="ref-c-kitchen-works" alt={t.how.chat.photoAlt} h={170} sizes="280px" radius={10} />
+                <Pic k="ref-c-kitchen-rough" alt={t.how.chat.photoAlt} h={170} sizes="280px" radius={10} />
                 <p style={{ margin: "8px 6px 4px", color: INK }}>{t.how.chat.photoText}</p>
               </div>
               <p style={bubbleHim}>{t.how.chat.update}</p>
@@ -372,7 +372,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
         </div>
       </section>
 
-      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} />
+      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} zonesId={t.anchors.areas} />
 
       {/* FAQ + Form */}
       <section id={t.anchors.quote} className="sec" style={{ padding: "96px 0", background: WARM }}>
@@ -414,7 +414,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
             {copy.services.map((s) => <Link key={s.slug} href={href(s.slug)} style={{ color: "#FFFFFF", textDecoration: "underline" }}>{s.title}</Link>)}
-            {u.legal.map((l) => <a key={l} href={`#${t.anchors.top}`} style={{ color: ON_TEAL_SOFT, textDecoration: "underline" }}>{l}</a>)}
+            {u.legal.map((l) => <a key={l} href={`#${t.anchors.top}`} style={{ color: ON_TEAL_SOFT, textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 24 }}>{l}</a>)}
           </div>
         </div>
         <div className="wrap" style={{ maxWidth: 1200, margin: "0 auto", padding: "18px 24px 28px", borderTop: "1px solid #23565B", fontSize: 13 }}>© {b.name} · {b.city}</div>

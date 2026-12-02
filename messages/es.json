@@ -1226,7 +1226,7 @@
           "title": "Qué datos recogemos",
           "p1": "<b>Cuando te pones en contacto con nosotros.</b> Si usas el <form>formulario de proyecto</form> o nos escribes un email, recibimos tu nombre, tu dirección de email, qué estás construyendo, un rango de presupuesto si eliges uno, tu mensaje y cualquier otra información que decidas incluir.",
           "p2": "<b>Cuando visitas la web.</b> Como la mayoría de sitios web, nuestro servidor registra datos técnicos estándar de cada solicitud: dirección IP, tipo de navegador y de dispositivo, la página solicitada y la hora. No los usamos para identificarte.",
-          "p3": "<b>Cookies y rastreo.</b> Este sitio no instala cookies ni usa herramientas de analítica, publicidad o rastreo. Las fuentes, las imágenes y los vídeos se sirven desde nuestro propio servidor. Si eliges un idioma o cierras la barra de sugerencia de idioma, tu navegador recuerda esa elección en su propio almacenamiento; nunca se nos envía."
+          "p3": "<b>Cookies y rastreo.</b> Este sitio no instala cookies ni usa herramientas de analítica, publicidad o rastreo. Las fuentes, las imágenes y los vídeos se sirven desde nuestro propio servidor. Si eliges un idioma o una moneda, o cierras la barra de sugerencia de idioma, tu navegador recuerda esa elección en su propio almacenamiento; nunca se nos envía."
         },
         "use": {
           "title": "Para qué los usamos y con qué base jurídica",
@@ -1295,7 +1295,7 @@
         "term": {
           "title": "Permanencia y baja",
           "p1": "Cada plan tiene una permanencia mínima de 12 meses. La permanencia empieza con tu primera cuota mensual. Cuando termina, el plan sigue mes a mes y puedes darte de baja cuando quieras.",
-          "p2": "Si te das de baja durante la permanencia de 12 meses, los meses que queden hasta completarla siguen siendo debidos. Puedes pagarlos de una sola vez o seguir pagando cada mes hasta que termine la permanencia. No hay ningún otro coste por la baja.",
+          "p2": "Si te das de baja durante la permanencia de 12 meses, los meses que queden hasta completarla siguen siendo debidos. Puedes pagarlos de una sola vez o seguir pagando cada mes hasta que termine la permanencia.",
           "p3": "No hay coste de alta por la propia web.",
           "p4": "Para darte de baja, escríbenos a <mail>contact@stationbyte.com</mail> o por WhatsApp. La baja surte efecto al final del mes en que la solicites."
         },
@@ -1421,6 +1421,7 @@
         },
         "design": "Diseño {n}",
         "viewDemo": "Ver demo en directo",
+        "newTab": "(se abre en una pestaña nueva)",
         "altMac": "Web de ejemplo de {trade}, diseño {n}, en un MacBook",
         "altPhone": "Web de ejemplo de {trade}, diseño {n}, en un iPhone",
         "note": "Negocios, textos y fotos de ejemplo."
@@ -1661,7 +1662,7 @@
     "whatYouGet": "{title}: qué recibes"
   },
   "llms": {
-    "about": "StationByte LLC es un pequeño estudio de software fundado por Pablo Italo. Diseña, desarrolla y mantiene funcionalidades de IA, plataformas SaaS y apps web y móviles para fundadores y equipos en crecimiento, y gestiona su propio producto, SkedEz (reservas online para negocios de servicios). Contacto: contact@stationbyte.com. Responde en menos de 48 horas, en cualquiera de los idiomas de esta web.",
+    "about": "StationByte LLC es un pequeño estudio de software fundado por Pablo Italo. Diseña, desarrolla y mantiene funcionalidades de IA, plataformas SaaS y apps web y móviles para fundadores y equipos en crecimiento, y gestiona su propio producto, SkedEz (reservas online para negocios de servicios). También crea webs para negocios locales, con cuota mensual y sin coste de alta. Contacto: contact@stationbyte.com. Responde en menos de 48 horas, en cualquiera de los idiomas de esta web.",
     "pages": "Páginas",
     "homeLink": "Inicio",
     "home": "qué hace el estudio, proyectos destacados, servicios, proceso, estudio y contacto.",
@@ -1675,7 +1676,6 @@
     "fullText": "Texto completo para modelos de lenguaje",
     "sitemap": "Mapa del sitio",
     "languages": "Otros idiomas",
-    "languagesNote": "La misma web en otros idiomas:",
     "whatYouGet": "Qué recibes:",
     "approach": "Cómo se aborda:",
     "questions": "Preguntas habituales de los clientes:",

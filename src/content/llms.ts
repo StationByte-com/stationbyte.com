@@ -21,7 +21,7 @@ async function header(locale: Locale) {
 function languages(locale: Locale, file: "llms.txt" | "llms-full.txt", heading: string) {
   return [
     `## ${heading}`,
-    ...locales.filter((l) => l !== locale).map((l) => `- [${localeInfo[l].name}](${llmsUrl(l, file)}): ${site.url}${localePath(l, "/") === "/" ? "/" : localePath(l, "/")}`),
+    ...locales.filter((l) => l !== locale).map((l) => `- [${localeInfo[l].name}](${llmsUrl(l, file)}): ${site.url}${localePath(l, "/")}`),
   ];
 }
 
@@ -38,6 +38,7 @@ export async function llmsIndex(locale: Locale) {
     `- [${copy.pages.skedez.title}](${u("/work/skedez")}): ${l.skedez}`,
     `- [${copy.pages.services.title}](${u("/services")}): ${l.services}`,
     ...services.map((s) => `- [${copy.services[s.slug].title}](${u(`/services/${s.slug}`)}): ${copy.services[s.slug].description}`),
+    `- [${copy.pages.websites.title}](${u("/websites")}): ${copy.pages.websites.description}`,
     `- [${copy.pages.process.title}](${u("/process")}): ${l.process}`,
     `- [${copy.pages.studio.title}](${u("/studio")}): ${l.studio}`,
     `- [${copy.pages.contact.title}](${u("/contact")}): ${l.contact}`,
@@ -71,6 +72,15 @@ export async function llmsFull(locale: Locale) {
     c.questions.forEach((q) => lines.push(`- ${q.q} ${q.a}`));
     lines.push("", fill(l.tools, { list: s.tags.map((tag) => tagLabel(tag, copy)).join(", ") }), "");
   }
+
+  const web = copy.pages.websites;
+  h(`## ${web.title}`);
+  lines.push(`URL: ${u("/websites")}`, "", web.lede, "", web.promisesLabel);
+  web.promises.forEach((p) => lines.push(`- ${p.title}: ${p.body}`));
+  lines.push("", web.plansEyebrow);
+  Object.values(web.plans).forEach((p) => lines.push(`- ${p.name}: ${p.features.join("; ")}`));
+  lines.push("", web.planFooter, "", web.faqEyebrow);
+  web.faq.forEach((f) => lines.push(`- ${f.q} ${f.a}`));
 
   h(`## ${copy.pages.process.title}`);
   copy.process.stages.forEach((p, i) => {

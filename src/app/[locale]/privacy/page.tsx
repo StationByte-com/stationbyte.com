@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/privacy"
 }
 
 /** Date of the last change to this policy, in any language's own date format. */
-const UPDATED = new Date("2026-11-05T12:00:00Z");
+const UPDATED = new Date("2026-12-02T12:00:00Z");
 
 const link = "text-ink underline decoration-line underline-offset-4 hover:decoration-signal";
 

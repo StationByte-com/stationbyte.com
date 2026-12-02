@@ -104,7 +104,7 @@ const pages = [
   { file: "process", eyebrow: "HOW WE WORK", title: ["From idea", "to running."], image: "images/process-stacks.webp", position: "right" },
   { file: "studio", eyebrow: "STUDIO", title: ["Small studio.", "Senior hands."], image: "images/studio-stack.webp" },
   { file: "websites", eyebrow: "WEBSITES FOR LOCAL BUSINESSES", title: ["Your website.", "No setup fee."], image: "images/websites/examples/reformas-b-en-mac.webp", fit: "contain-top" },
-  { file: "contact", eyebrow: "START A PROJECT", title: ["Tell us what", "you're building."], image: "images/contact-slot.webp" },
+  { file: "contact", eyebrow: "START A PROJECT", title: ["Tell us what", "you’re building."], image: "images/contact-slot.webp" },
   { file: "terms", eyebrow: "TERMS", title: ["The terms,", "in plain words."], image: null },
   { file: "privacy", eyebrow: "PRIVACY", title: ["Your data,", "kept small."], image: null },
 ];

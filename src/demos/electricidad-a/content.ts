@@ -549,7 +549,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Lo reparamos y probamos", body: "Cambiamos lo necesario, comprobamos protecciones y recogemos." },
         ],
         priceFrom: "desde 45 €",
-        image: "ele-eu-a-panel-test",
+        image: "ele-eu-a-emergency-repair",
         faq: [
           { q: "¿Cuánto tardáis en llegar?", a: "En Sevilla capital solemos llegar en menos de dos horas. Al llamar te damos una hora concreta." },
           { q: "¿Cobráis la salida si al final no hago la reparación?", a: "La salida y el diagnóstico se cobran aparte (desde 45 €). Si nos encargas la reparación, te lo descontamos del total." },
@@ -575,7 +575,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Montaje y pruebas", body: "Instalamos el cuadro, probamos cada protección y te explicamos cómo usarlo." },
         ],
         priceFrom: "desde 390 €",
-        image: "ele-eu-a-breakers",
+        image: "ele-eu-a-panel-upgrade",
         faq: [
           { q: "¿Cómo sé si tengo que cambiar el cuadro?", a: "Si tiene fusibles, no tiene diferencial, salta a menudo o se calienta, conviene cambiarlo. Te lo confirmamos tras verlo." },
           { q: "¿Cuánto tiempo me quedo sin luz?", a: "En un piso normal, entre tres y cinco horas. Quedamos contigo el día antes para que te organices." },
@@ -607,7 +607,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "We fix and test", body: "We replace what’s needed, test everything and clean up." },
         ],
         priceFrom: "from $89",
-        image: "ele-us-a-panel-test",
+        image: "ele-us-a-emergency-repair",
         faq: [
           { q: "How fast can you get here?", a: "Inside the Perimeter we usually arrive in under two hours. You get an arrival window when you call." },
           { q: "Do you charge for the service call if I don’t go ahead?", a: "The service call and diagnosis are billed separately (from $89). If you go ahead with the repair, we credit it toward the total." },
@@ -633,7 +633,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Install and inspection", body: "We install the panel, test every circuit and meet the inspector." },
         ],
         priceFrom: "from $2,400",
-        image: "ele-us-a-breakers",
+        image: "ele-us-a-panel-upgrade",
         faq: [
           { q: "How do I know if I need a new panel?", a: "If it has fuses, is 100 amps or less, trips often or feels warm to the touch, it’s worth replacing. We’ll confirm once we’ve seen it." },
           { q: "How long will the power be off?", a: "In a typical house, six to eight hours. We schedule the day in advance so you can plan around it." },
@@ -665,7 +665,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Consertamos e testamos", body: "Trocamos o necessário, testamos as proteções e deixamos tudo limpo." },
         ],
         priceFrom: "a partir de R$ 150",
-        image: "ele-eu-a-panel-test",
+        image: "ele-eu-a-emergency-repair",
         faq: [
           { q: "Quanto tempo vocês demoram para chegar?", a: "Em Belo Horizonte, normalmente em menos de duas horas. Quando você liga, já passamos um horário." },
           { q: "Vocês cobram a visita se eu não fizer o conserto?", a: "A visita com diagnóstico é cobrada à parte (a partir de R$ 150). Se você aprovar o conserto, descontamos do total." },
@@ -691,7 +691,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Montagem e testes", body: "Instalamos o quadro, testamos cada proteção e explicamos como usar." },
         ],
         priceFrom: "a partir de R$ 1.200",
-        image: "ele-eu-a-breakers",
+        image: "ele-eu-a-panel-upgrade",
         faq: [
           { q: "Como sei se preciso trocar o quadro?", a: "Se ainda tem fusível, não tem DR, desarma toda hora ou esquenta, vale a pena trocar. Confirmamos depois de ver." },
           { q: "Quanto tempo fico sem energia?", a: "Num apartamento comum, de três a cinco horas. Combinamos o dia com antecedência." },

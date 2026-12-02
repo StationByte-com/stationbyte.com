@@ -52,7 +52,7 @@ export default function StickyCta({ copy }: { copy: Copy }) {
           <span className="flex min-w-0 flex-col text-[14px] leading-tight">
             {copy.sticky
               .replace("{price}", money(websitePrices[currency].monthly.essential))
-              .split(" · ")
+              .split(/ · |・/)
               .map((part, i) => (
                 <span key={part} className={i === 0 ? "font-semibold" : "text-[13px] text-steel"}>
                   {part}

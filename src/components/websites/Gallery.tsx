@@ -5,6 +5,7 @@ import type { DemoLang } from "@/demos/types";
 import { AnimatePresence, motion } from "motion/react";
 import type { Messages } from "next-intl";
 import Eyebrow from "@/components/motion/Eyebrow";
+import Heading from "./Heading";
 import { MacBook, IPhone } from "./DeviceFrames";
 import { exampleShot, examples, isDarkBar, exampleTrades, type ExampleTrade } from "@/content/websites";
 
@@ -23,10 +24,7 @@ export default function Gallery({ copy, demoLang = "es" }: { copy: Copy; demoLan
         <div className="flex flex-wrap items-end justify-between gap-8">
           <div className="flex min-w-0 max-w-[720px] flex-col gap-5">
             <div data-reveal><Eyebrow className="text-signal-deep">{copy.eyebrow}</Eyebrow></div>
-            <h2 className="display text-[clamp(34px,4vw,56px)]">
-              <span className="line-mask"><span>{copy.title[0]}</span></span>{" "}
-              <span className="line-mask" style={{ "--reveal-delay": "90ms" } as React.CSSProperties}><span>{copy.title[1]}</span></span>
-            </h2>
+            <Heading lines={copy.title} />
           </div>
           <p data-reveal className="max-w-[440px] text-steel">{copy.lede}</p>
         </div>
@@ -48,19 +46,18 @@ export default function Gallery({ copy, demoLang = "es" }: { copy: Copy; demoLan
               aria-controls="examples-panel"
               onClick={() => setTrade(t)}
               onKeyDown={(e) => {
-            const i = exampleTrades.indexOf(trade);
-            const next =
-              e.key === "ArrowRight" ? (i + 1) % exampleTrades.length
-              : e.key === "ArrowLeft" ? (i - 1 + exampleTrades.length) % exampleTrades.length
-              : e.key === "Home" ? 0
-              : e.key === "End" ? exampleTrades.length - 1
-              : -1;
-            if (next < 0) return;
-            e.preventDefault();
-            setTrade(exampleTrades[next]);
-            document.getElementById(`tab-${exampleTrades[next]}`)?.focus();
-          }}
-
+                const i = exampleTrades.indexOf(trade);
+                const next =
+                  e.key === "ArrowRight" ? (i + 1) % exampleTrades.length
+                  : e.key === "ArrowLeft" ? (i - 1 + exampleTrades.length) % exampleTrades.length
+                  : e.key === "Home" ? 0
+                  : e.key === "End" ? exampleTrades.length - 1
+                  : -1;
+                if (next < 0) return;
+                e.preventDefault();
+                setTrade(exampleTrades[next]);
+                document.getElementById(`tab-${exampleTrades[next]}`)?.focus();
+              }}
               className={`relative min-h-11 rounded-full px-5 py-2.5 text-[15px] font-medium transition-colors duration-300 ${
                 trade === t ? "text-paper" : "text-ink hover:bg-paper"
               }`}
@@ -107,7 +104,7 @@ export default function Gallery({ copy, demoLang = "es" }: { copy: Copy; demoLan
                         href={`/demos/${ex.id}/${demoLang}`}
                         target="_blank"
                         rel="noopener"
-                        aria-label={`${copy.viewDemo}: ${fill(copy.design, vars)}`}
+                        aria-label={`${copy.viewDemo}: ${fill(copy.design, vars)} ${copy.newTab}`}
                         className="flex min-h-11 items-center gap-2 rounded-full border border-ink px-4 text-[14px] font-medium transition-colors hover:bg-ink hover:text-paper"
                       >
                         {copy.viewDemo}

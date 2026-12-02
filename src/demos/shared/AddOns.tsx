@@ -32,7 +32,7 @@ export function LanguageSwitch({ lang, paths, tone = "light" }: { lang: DemoLang
           lang={demoLocale[l]}
           aria-current={l === lang ? "page" : undefined}
           data-active={l === lang ? "" : undefined}
-          className="grid min-h-9 min-w-10 place-items-center rounded-full px-2.5 text-[13px] font-semibold uppercase transition-colors max-[400px]:min-w-8 max-[400px]:px-1.5 max-[400px]:text-[12px]"
+          className="grid min-h-11 min-w-10 place-items-center rounded-full px-2.5 text-[13px] font-semibold uppercase transition-colors md:min-h-9 max-[400px]:min-w-8 max-[400px]:px-1.5 max-[400px]:text-[12px]"
           style={l === lang ? { background: tone === "dark" ? "#fff" : "#111", color: tone === "dark" ? "#111" : "#fff" } : { color: tone === "dark" ? "#fff" : "#111" }}
         >
           {l}
@@ -58,7 +58,7 @@ const fmtRating = (lang: DemoLang, n: number) => n.toLocaleString(demoLocale[lan
  * The Google profile as a customer sees it in Maps: logo, name, rating, category, hours, the action buttons and a
  * stylised map with the pin. A mockup of the "Ficha de Google" add-on: no Google logo, no live data.
  */
-export function GoogleProfile({ lang, business, Logo, contact, background }: { lang: DemoLang; business: DemoBusiness; Logo: ComponentType<LogoProps>; contact: DemoContact; background?: string }) {
+export function GoogleProfile({ lang, business, Logo, contact, background, zonesId = "zonas" }: { lang: DemoLang; business: DemoBusiness; Logo: ComponentType<LogoProps>; contact: DemoContact; background?: string; /** Id of the service-area section on the page, which the directions button points to. */ zonesId?: string }) {
   const t = ui[lang];
   const { brand } = business;
   return (
@@ -113,7 +113,7 @@ export function GoogleProfile({ lang, business, Logo, contact, background }: { l
             <div className="grid grid-cols-3 gap-2 border-t border-[#e8eaed] pt-3 text-[13px] font-medium text-[#1a73e8]">
               {[
                 { label: t.call, href: contact.call, d: "M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z" },
-                { label: t.directions, href: "#zonas", d: "M21.7 11.3 12.7 2.3a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4ZM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5Z" },
+                { label: t.directions, href: `#${zonesId}`, d: "M21.7 11.3 12.7 2.3a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4ZM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5Z" },
                 { label: t.website, href: "#top", d: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4Zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16ZM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8Zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6Zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4Z" },
               ].map((b) => (
                 <a key={b.label} href={b.href} className="flex min-h-11 flex-col items-center justify-center gap-1 rounded-lg hover:bg-[#f1f3f4]">
@@ -188,7 +188,7 @@ export function DemoBar({ lang }: { lang: DemoLang }) {
   return (
     <div data-demo-bar className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 bg-[#0a0a0b] px-4 py-2 text-center text-[13px] text-[#f6f6f4]">
       <span>{t.demoNote}</span>
-      <Link href={demoLanding[lang]} className="font-semibold text-[#7c8cff] underline-offset-2 hover:underline">
+      <Link href={demoLanding[lang]} className="inline-flex min-h-6 items-center font-semibold text-[#7c8cff] underline-offset-2 hover:underline">
         {t.demoCta} →
       </Link>
     </div>

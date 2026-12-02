@@ -105,7 +105,7 @@ export const home: Record<DemoLang, HomeCopy> = {
         { image: "ref-b-bath-tub", alt: "Baño con bañera exenta y revestimiento claro", title: "Baño con bañera", meta: "El Carmen · 10 días" },
         { image: "ref-b-bath-shower", alt: "Ducha de obra con mampara", title: "Ducha a ras de suelo", meta: "Benimaclet" },
         { image: "ref-b-bath-glass", alt: "Baño con vidrio fijo y grifería negra", title: "Baño de cristal", meta: "Alboraya" },
-        { image: "ref-b-kitchen-finished", alt: "Cocina blanca con madera", title: "Cocina blanca", meta: "Patraix" },
+        { image: "ref-b-kitchen-white-wood", alt: "Cocina blanca con madera", title: "Cocina blanca", meta: "Patraix" },
       ],
     },
     offer: {
@@ -113,8 +113,8 @@ export const home: Record<DemoLang, HomeCopy> = {
       lead: "Precios orientativos con IVA incluido, para que sepas desde el principio en qué cifras nos movemos. El precio final, cerrado, te lo damos por escrito después de la visita.",
       from: "desde",
       rows: [
-        { title: "Cocinas", body: "Diseño, mobiliario a medida, instalaciones y montaje. De 2 a 3 semanas.", price: "8.500 €", image: "ref-b-kitchen-dark", alt: "Cocina reformada" },
-        { title: "Baños", body: "Cambio de bañera por plato de ducha, alicatado, sanitarios y mueble. De 7 a 10 días.", price: "4.900 €", image: "ref-b-bath-shower", alt: "Baño reformado" },
+        { title: "Cocinas", body: "Diseño, mobiliario a medida, instalaciones y montaje. De 2 a 3 semanas.", price: "8.500 €", image: "ref-b-kitchen-navy", alt: "Cocina reformada" },
+        { title: "Baños", body: "Cambio de bañera por plato de ducha, alicatado, sanitarios y mueble. De 7 a 10 días.", price: "4.900 €", image: "ref-b-bath-vanity", alt: "Baño reformado" },
         { title: "Reformas integrales", body: "Redistribución, instalaciones, carpintería y acabados, con licencia gestionada. De 8 a 12 semanas.", price: "480 €/m²", image: "ref-b-worker-ladder", alt: "Operario trabajando en una reforma integral" },
       ],
       finance: "¿Prefieres pagarlo a plazos? Puedes financiarlo hasta en 60 meses con una entidad financiera, siempre sujeto a aprobación.",
@@ -232,7 +232,7 @@ export const home: Record<DemoLang, HomeCopy> = {
         { image: "ref-b-bath-tub", alt: "Bathroom with a freestanding tub and pale walls", title: "Primary bath", meta: "Mount Pleasant · 3 weeks" },
         { image: "ref-b-bath-shower", alt: "Tiled walk-in shower with a glass door", title: "Curbless shower", meta: "James Island" },
         { image: "ref-b-bath-glass", alt: "Bathroom with a fixed glass panel and matte black fixtures", title: "Glass-walled bath", meta: "Daniel Island" },
-        { image: "ref-b-kitchen-finished", alt: "White kitchen with wood accents", title: "White kitchen", meta: "Hampton Park" },
+        { image: "ref-b-kitchen-white-wood", alt: "White kitchen with wood accents", title: "White kitchen", meta: "Hampton Park" },
       ],
     },
     offer: {
@@ -240,8 +240,8 @@ export const home: Record<DemoLang, HomeCopy> = {
       lead: "Starting prices, so you know the range we work in from the very first minute. Your final fixed price comes in writing after the design consultation.",
       from: "from",
       rows: [
-        { title: "Kitchens", body: "Design, custom cabinetry, electrical, plumbing and installation. 6 to 8 weeks.", price: "$58,000", image: "ref-b-kitchen-dark", alt: "Renovated kitchen" },
-        { title: "Bathrooms", body: "Tub or walk-in shower, tile, fixtures and vanity. 3 to 4 weeks.", price: "$28,000", image: "ref-b-bath-shower", alt: "Renovated bathroom" },
+        { title: "Kitchens", body: "Design, custom cabinetry, electrical, plumbing and installation. 6 to 8 weeks.", price: "$58,000", image: "ref-b-kitchen-navy", alt: "Renovated kitchen" },
+        { title: "Bathrooms", body: "Tub or walk-in shower, tile, fixtures and vanity. 3 to 4 weeks.", price: "$28,000", image: "ref-b-bath-vanity", alt: "Renovated bathroom" },
         { title: "Whole-home renovations", body: "New floor plan, systems, millwork and finishes, with permits and historic review handled for you. 12 to 20 weeks.", price: "$185 per sq ft", image: "ref-b-worker-ladder", alt: "Carpenter at work on a whole-home renovation" },
       ],
       finance: "Rather pay over time? Financing over up to 60 months is available through a lending partner, subject to credit approval.",
@@ -359,7 +359,7 @@ export const home: Record<DemoLang, HomeCopy> = {
         { image: "ref-b-bath-tub", alt: "Banheiro com banheira de apoio e revestimento claro", title: "Banheiro com banheira", meta: "Jurerê · 2 semanas" },
         { image: "ref-b-bath-shower", alt: "Box com piso nivelado e vidro", title: "Box sem degrau", meta: "Itacorubi" },
         { image: "ref-b-bath-glass", alt: "Banheiro com vidro fixo e metais pretos", title: "Banheiro de vidro", meta: "Campeche" },
-        { image: "ref-b-kitchen-finished", alt: "Cozinha branca com madeira", title: "Cozinha branca", meta: "Coqueiros" },
+        { image: "ref-b-kitchen-white-wood", alt: "Cozinha branca com madeira", title: "Cozinha branca", meta: "Coqueiros" },
       ],
     },
     offer: {
@@ -367,8 +367,8 @@ export const home: Record<DemoLang, HomeCopy> = {
       lead: "Valores de referência, para você saber desde o começo em que faixa a gente trabalha. O preço final, fechado, vem por escrito depois da visita.",
       from: "a partir de",
       rows: [
-        { title: "Cozinhas", body: "Projeto, marcenaria planejada, instalações e montagem. De 3 a 4 semanas.", price: "R$ 28.000", image: "ref-b-kitchen-dark", alt: "Cozinha reformada" },
-        { title: "Banheiros", body: "Troca de revestimento, impermeabilização, box, louças e gabinete. De 2 a 3 semanas.", price: "R$ 16.500", image: "ref-b-bath-shower", alt: "Banheiro reformado" },
+        { title: "Cozinhas", body: "Projeto, marcenaria planejada, instalações e montagem. De 3 a 4 semanas.", price: "R$ 28.000", image: "ref-b-kitchen-navy", alt: "Cozinha reformada" },
+        { title: "Banheiros", body: "Troca de revestimento, impermeabilização, box, louças e gabinete. De 2 a 3 semanas.", price: "R$ 16.500", image: "ref-b-bath-vanity", alt: "Banheiro reformado" },
         { title: "Reformas completas", body: "Nova planta, instalações, marcenaria e acabamentos, com alvará por nossa conta. De 10 a 14 semanas.", price: "R$ 1.800/m²", image: "ref-b-worker-ladder", alt: "Profissional trabalhando numa reforma completa" },
       ],
       finance: "Prefere parcelar? Dá para financiar em até 60 meses com uma financeira parceira, sujeito à análise de crédito. As etapas também podem ser pagas no Pix.",
@@ -463,7 +463,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Revisamos juntos cada detalle y te entregamos la garantía firmada." },
         ],
         priceFrom: "desde 8.500 €",
-        image: "ref-b-kitchen-dark",
+        image: "ref-b-kitchen-install",
         faq: [
           { q: "¿Podéis abrir la cocina al salón?", a: "En muchos pisos sí. Si el tabique es de carga, calculamos el refuerzo con viga y lo incluimos en el presupuesto, como hicimos en Ruzafa." },
           { q: "¿Trabajáis con alguna marca de muebles en concreto?", a: "Trabajamos con carpinteros y fabricantes de aquí, de Valencia. Te enseñamos acabados en exposición y elegimos lo que encaja con tu presupuesto." },
@@ -490,7 +490,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega y garantía", body: "Repaso final contigo y garantía firmada." },
         ],
         priceFrom: "desde 480 €/m²",
-        image: "ref-b-worker-ladder",
+        image: "ref-b-whole-home-framing",
         faq: [
           { q: "¿Tengo que salir de casa durante la obra?", a: "En una reforma integral, sí lo recomendamos: son de 8 a 12 semanas sin agua ni luz en algunos momentos. Te damos el calendario para que puedas organizarte." },
           { q: "¿Qué incluye el precio por metro cuadrado?", a: "Es un precio orientativo, con IVA. El presupuesto final detalla cada partida, con marcas y modelos, y es cerrado." },
@@ -523,7 +523,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Walkthrough", body: "We go over every detail together and hand over your signed warranty." },
         ],
         priceFrom: "from $58,000",
-        image: "ref-b-kitchen-dark",
+        image: "ref-b-kitchen-install",
         faq: [
           { q: "Can you open the kitchen up to the next room?", a: "In many homes, yes. If the wall is load-bearing, a structural engineer sizes the beam and we include it, and the permit, in the estimate, as we did in Harleston Village." },
           { q: "Do you work with a particular cabinet maker?", a: "We work with cabinet shops and millworkers around Charleston. We’ll show you finishes in person and pick what fits your budget." },
@@ -550,7 +550,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Walkthrough and warranty", body: "A final walkthrough with you and a signed warranty." },
         ],
         priceFrom: "from $185 per sq ft",
-        image: "ref-b-worker-ladder",
+        image: "ref-b-whole-home-framing",
         faq: [
           { q: "Do I need to move out during the work?", a: "For a whole-home renovation, we recommend it: there will be days without water or air conditioning. You get the schedule up front so you can plan around it." },
           { q: "What does the per-square-foot price include?", a: "It’s a guide starting price for a typical Charleston home. Your final estimate lists every line item, with brands and models, and it’s fixed." },
@@ -583,7 +583,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Revisamos cada detalhe juntos e entregamos a garantia assinada." },
         ],
         priceFrom: "a partir de R$ 28.000",
-        image: "ref-b-kitchen-dark",
+        image: "ref-b-kitchen-install",
         faq: [
           { q: "Vocês conseguem abrir a cozinha para a sala?", a: "Em muitos imóveis, sim. Se a parede for estrutural, um engenheiro calcula a viga de reforço e ela já entra no orçamento, como fizemos em Santo Antônio de Lisboa." },
           { q: "Trabalham com alguma marca de móveis?", a: "Trabalhamos com marcenarias da região. Mostramos os acabamentos ao vivo e escolhemos o que cabe no seu bolso." },
@@ -610,7 +610,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega e garantia", body: "Vistoria final com você e garantia assinada." },
         ],
         priceFrom: "a partir de R$ 1.800/m²",
-        image: "ref-b-worker-ladder",
+        image: "ref-b-whole-home-framing",
         faq: [
           { q: "Preciso sair de casa durante a obra?", a: "Numa reforma completa, recomendamos: são de 10 a 14 semanas, com dias sem água ou luz. Passamos o cronograma antes para você se planejar." },
           { q: "O que o preço por metro quadrado inclui?", a: "É um valor de partida para referência. O orçamento final detalha cada item, com marca e modelo, e é fechado." },

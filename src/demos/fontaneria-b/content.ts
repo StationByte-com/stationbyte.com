@@ -525,7 +525,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Presupuesto cerrado", body: "Cada partida por escrito: material, mano de obra y plazo." },
           { title: "Obra en uno o dos días", body: "Protegemos la casa, hacemos el cambio y dejamos todo limpio." },
         ],
-        image: "fon-b-bath-shower",
+        image: "fon-b-tub-removal",
         faq: [
           { q: "¿Cuánto tiempo estaré sin ducha?", a: "Normalmente uno o dos días. El plato se puede usar a las 24 horas del sellado." },
           { q: "¿Hace falta cambiar los azulejos?", a: "Solo rematamos la franja donde estaba la bañera. Si quieres cambiar el alicatado entero, te lo presupuestamos aparte." },
@@ -583,7 +583,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Fixed quote", body: "Every item in writing: materials, labor and schedule." },
           { title: "Done in one or two days", body: "We protect your home, do the conversion and leave everything clean." },
         ],
-        image: "fon-b-bath-shower",
+        image: "fon-b-tub-removal",
         faq: [
           { q: "How long will I be without a shower?", a: "Usually one or two days. The pan can be used 24 hours after it’s sealed." },
           { q: "Does all the tile need replacing?", a: "We only patch the strip where the tub was. If you want the whole bathroom retiled, we’ll quote it separately." },
@@ -641,7 +641,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Orçamento fechado", body: "Cada item por escrito: material, mão de obra e prazo." },
           { title: "Obra no prazo combinado", body: "Protegemos a casa, fazemos o serviço e deixamos tudo limpo." },
         ],
-        image: "fon-b-bath-shower",
+        image: "fon-b-tub-removal",
         faq: [
           { q: "Quanto tempo fico sem banheiro?", a: "Depende do tamanho da reforma. Uma troca de box com tubulação leva de dois a quatro dias, e o prazo vai escrito no orçamento." },
           { q: "Precisa trocar todo o revestimento?", a: "Não. Fazemos o acabamento só onde a gente mexeu. Se quiser trocar tudo, orçamos à parte." },

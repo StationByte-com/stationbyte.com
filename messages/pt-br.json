@@ -1226,7 +1226,7 @@
           "title": "O que coletamos",
           "p1": "<b>Quando você entra em contato.</b> Se você usar o <form>formulário de projeto</form> ou nos enviar um e-mail, recebemos seu nome, seu endereço de e-mail, o que você está criando, uma faixa de orçamento (se você escolher uma), sua mensagem e qualquer outra informação que decida incluir.",
           "p2": "<b>Quando você visita o site.</b> Como a maioria dos sites, nosso servidor registra dados técnicos padrão de cada requisição: endereço IP, tipo de navegador e de dispositivo, a página solicitada e o horário. Não usamos esses dados para identificar você.",
-          "p3": "<b>Cookies e rastreamento.</b> Este site não define cookies e não usa ferramentas de analytics, publicidade ou rastreamento. Fontes, imagens e vídeos são servidos pelo nosso próprio servidor. Se você escolher um idioma ou fechar a barra de sugestão de idioma, seu navegador guarda essa escolha no próprio armazenamento; ela nunca é enviada para nós."
+          "p3": "<b>Cookies e rastreamento.</b> Este site não define cookies e não usa ferramentas de analytics, publicidade ou rastreamento. Fontes, imagens e vídeos são servidos pelo nosso próprio servidor. Se você escolher um idioma ou uma moeda, ou fechar a barra de sugestão de idioma, seu navegador guarda essa escolha no próprio armazenamento; ela nunca é enviada para nós."
         },
         "use": {
           "title": "Por que usamos esses dados e com qual base legal",
@@ -1295,7 +1295,7 @@
         "term": {
           "title": "Fidelidade e cancelamento",
           "p1": "Cada plano tem fidelidade mínima de 12 meses. O prazo começa com a sua primeira mensalidade. Depois dele, o plano segue mês a mês e você pode cancelar quando quiser.",
-          "p2": "Se você cancelar durante a fidelidade de 12 meses, os meses que faltam para completá-la continuam devidos. Você pode pagá-los de uma vez ou seguir pagando mês a mês até o fim do prazo. Não há nenhuma outra taxa de cancelamento.",
+          "p2": "Se você cancelar durante a fidelidade de 12 meses, os meses que faltam para completá-la continuam devidos. Você pode pagá-los de uma vez ou seguir pagando mês a mês até o fim do prazo.",
           "p3": "Não há taxa de adesão para o site em si.",
           "p4": "Para cancelar, escreva para <mail>contact@stationbyte.com</mail> ou chame no WhatsApp. O cancelamento vale a partir do fim do mês em que você o pedir."
         },
@@ -1421,6 +1421,7 @@
         },
         "design": "Modelo {n}",
         "viewDemo": "Ver a demo",
+        "newTab": "(abre em uma nova aba)",
         "altMac": "Site de exemplo de {trade}, modelo {n}, em um MacBook",
         "altPhone": "Site de exemplo de {trade}, modelo {n}, em um iPhone",
         "note": "Empresas, textos e fotos meramente ilustrativos."
@@ -1661,7 +1662,7 @@
     "whatYouGet": "{title}: o que você recebe"
   },
   "llms": {
-    "about": "A StationByte LLC é uma software house enxuta fundada por Pablo Italo. Ela projeta, desenvolve e opera recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantém um produto próprio, o SkedEz (agendamento online para negócios de serviços). Contato: contact@stationbyte.com. Responde em até 48 horas, em qualquer um dos idiomas deste site.",
+    "about": "A StationByte LLC é uma software house enxuta fundada por Pablo Italo. Ela projeta, desenvolve e opera recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantém um produto próprio, o SkedEz (agendamento online para negócios de serviços). Também cria sites para negócios locais, em plano mensal e sem taxa de adesão. Contato: contact@stationbyte.com. Responde em até 48 horas, em qualquer um dos idiomas deste site.",
     "pages": "Páginas",
     "homeLink": "Início",
     "home": "o que o estúdio faz, projetos selecionados, serviços, processo, estúdio e contato.",
@@ -1675,7 +1676,6 @@
     "fullText": "Texto completo para modelos de linguagem",
     "sitemap": "Mapa do site",
     "languages": "Outros idiomas",
-    "languagesNote": "O mesmo site em outros idiomas:",
     "whatYouGet": "O que você recebe:",
     "approach": "Como é feito:",
     "questions": "Perguntas que os clientes fazem:",

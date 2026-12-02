@@ -129,9 +129,9 @@ export const home: Record<DemoLang, HomeCopy> = {
       card: {
         label: "Así pides presupuesto",
         thumbs: [
-          { image: "pin-a-plaster", alt: "Foto de pared con gotelé" },
-          { image: "pin-a-roller", alt: "Foto de dormitorio a pintar" },
-          { image: "pin-a-scaffold", alt: "Foto de pasillo a pintar" },
+          { image: "pin-a-texture-close", alt: "Primer plano de una superficie con gotelé blanco" },
+          { image: "pin-a-bedroom-unpainted", alt: "Foto de dormitorio a pintar" },
+          { image: "pin-a-hallway-unpainted", alt: "Foto de pasillo a pintar" },
         ],
         question: "Salón y dos dormitorios, quitar gotelé. ¿Cuánto sería?",
         answer: "Con alisado y 2 manos. Ahora te paso el precio cerrado y el día que podemos empezar.",
@@ -177,7 +177,7 @@ export const home: Record<DemoLang, HomeCopy> = {
       before: { image: "pin-a-plaster", alt: "Operario alisando una pared con gotelé", caption: "Antes: gotelé en el salón" },
       after: { image: "pin-a-scaffold", alt: "La misma pared ya lisa y pintada", caption: "Después: liso y mate · Ruzafa" },
       gallery: [
-        { image: "pin-a-roller", alt: "Dormitorio pintado con rodillo", caption: "Dormitorio · Benimaclet" },
+        { image: "pin-a-bedroom-roller", alt: "Dormitorio pintado con rodillo", caption: "Dormitorio · Benimaclet" },
         { image: "pin-a-color-wall", alt: "Pared de acento en amarillo", caption: "Pared de acento · Campanar" },
         { image: "pin-a-ladder", alt: "Pintor en escalera pintando un techo alto", caption: "Techos altos · Ciutat Vella" },
         { image: "pin-a-kitchen", alt: "Cocina blanca recién pintada", caption: "Cocina antihumedad · Mislata" },
@@ -253,9 +253,9 @@ export const home: Record<DemoLang, HomeCopy> = {
       card: {
         label: "How to get an estimate",
         thumbs: [
-          { image: "pin-a-plaster", alt: "Photo of a textured ceiling" },
-          { image: "pin-a-roller", alt: "Photo of a bedroom to paint" },
-          { image: "pin-a-scaffold", alt: "Photo of a hallway to paint" },
+          { image: "pin-a-texture-close", alt: "Close-up of a white popcorn-textured surface" },
+          { image: "pin-a-bedroom-unpainted", alt: "Photo of a bedroom to paint" },
+          { image: "pin-a-hallway-unpainted", alt: "Photo of a hallway to paint" },
         ],
         question: "Living room and two bedrooms, plus the popcorn ceiling in the living room. Ballpark?",
         answer: "Fixed price with a skim coat and 2 coats of paint. Sending it over shortly with a start date.",
@@ -301,7 +301,7 @@ export const home: Record<DemoLang, HomeCopy> = {
       before: { image: "pin-a-plaster", alt: "Painter skim-coating a cracked plaster wall", caption: "Before: cracked plaster, living room" },
       after: { image: "pin-a-scaffold", alt: "The same wall, now smooth and painted", caption: "After: smooth, matte finish · South End" },
       gallery: [
-        { image: "pin-a-roller", alt: "Bedroom painted with a roller", caption: "Bedroom · Jamaica Plain" },
+        { image: "pin-a-bedroom-roller", alt: "Bedroom painted with a roller", caption: "Bedroom · Jamaica Plain" },
         { image: "pin-a-color-wall", alt: "Yellow accent wall", caption: "Accent wall · Somerville" },
         { image: "pin-a-ladder", alt: "Painter on a ladder painting a high ceiling", caption: "High ceilings · Back Bay" },
         { image: "pin-a-kitchen", alt: "Freshly painted white kitchen cabinets", caption: "Kitchen cabinets · Dorchester" },
@@ -377,9 +377,9 @@ export const home: Record<DemoLang, HomeCopy> = {
       card: {
         label: "Como pedir orçamento",
         thumbs: [
-          { image: "pin-a-plaster", alt: "Foto de parede com grafiato" },
-          { image: "pin-a-roller", alt: "Foto de quarto para pintar" },
-          { image: "pin-a-scaffold", alt: "Foto de corredor para pintar" },
+          { image: "pin-a-texture-close", alt: "Close de superfície branca com textura de grafiato" },
+          { image: "pin-a-bedroom-unpainted", alt: "Foto de quarto para pintar" },
+          { image: "pin-a-hallway-unpainted", alt: "Foto de corredor para pintar" },
         ],
         question: "Sala e dois quartos, tirar o grafiato da sala. Quanto fica?",
         answer: "Preço fechado com massa corrida e 2 demãos: te mando já já com a data de início.",
@@ -425,7 +425,7 @@ export const home: Record<DemoLang, HomeCopy> = {
       before: { image: "pin-a-plaster", alt: "Pintor aplicando massa corrida sobre parede com grafiato", caption: "Antes: grafiato na sala" },
       after: { image: "pin-a-scaffold", alt: "A mesma parede já lisa e pintada", caption: "Depois: lisa e fosca · Tijuca" },
       gallery: [
-        { image: "pin-a-roller", alt: "Quarto pintado com rolo", caption: "Quarto · Botafogo" },
+        { image: "pin-a-bedroom-roller", alt: "Quarto pintado com rolo", caption: "Quarto · Botafogo" },
         { image: "pin-a-color-wall", alt: "Parede de destaque em amarelo", caption: "Parede de destaque · Laranjeiras" },
         { image: "pin-a-ladder", alt: "Pintor na escada pintando um pé-direito alto", caption: "Pé-direito alto · Santa Teresa" },
         { image: "pin-a-kitchen", alt: "Cozinha branca recém-pintada", caption: "Cozinha antimofo · Niterói" },
@@ -533,7 +533,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Pintura", body: "Imprimación y dos manos en el color que elijas." },
         ],
         priceFrom: "desde 14 €/m²",
-        image: "pin-a-plaster",
+        image: "pin-a-texture-scrape",
         faq: [
           { q: "¿Se ensucia mucho la casa?", a: "Lijamos con aspiración y sellamos puertas con plástico, así que el polvo se queda en la estancia en la que trabajamos." },
           { q: "¿Cuánto se tarda?", a: "Un piso de 70–80 m² lleva entre 4 y 6 días con alisado y pintura." },
@@ -593,7 +593,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Painting", body: "Primer and two coats of ceiling paint." },
         ],
         priceFrom: "from $3 per sq ft",
-        image: "pin-a-plaster",
+        image: "pin-a-texture-scrape",
         faq: [
           { q: "How messy is it?", a: "We seal the doorway, cover everything and sand with HEPA vacuums, so the dust stays in the room we’re working on." },
           { q: "How long does it take?", a: "A typical living room ceiling takes 2 to 3 days, including drying time and paint." },
@@ -653,7 +653,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Pintura", body: "Fundo e duas demãos na cor que você escolher." },
         ],
         priceFrom: "a partir de R$ 38/m²",
-        image: "pin-a-plaster",
+        image: "pin-a-texture-scrape",
         faq: [
           { q: "Faz muita sujeira?", a: "Lixamos com aspirador e vedamos as portas com plástico, então o pó fica só no cômodo onde estamos trabalhando." },
           { q: "Quanto tempo leva?", a: "Um apartamento de 70–80 m² leva de 5 a 7 dias com massa corrida e pintura." },

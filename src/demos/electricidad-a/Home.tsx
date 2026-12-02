@@ -416,7 +416,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
         </div>
       </section>
 
-      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} />
+      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} zonesId={t.ids.zonas} />
 
       {/* Contact */}
       <section id={t.ids.contacto} className="px sec dz lt" style={{ padding: "88px 32px", background: C.paper, color: C.ink, borderTop: "1px solid #DDD9CC" }}>

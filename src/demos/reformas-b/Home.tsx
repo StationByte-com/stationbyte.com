@@ -309,7 +309,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
             <div>
               <h2 style={{ ...h2, margin: "0 0 18px" }}>{t.method.title}</h2>
               <p style={{ margin: "0 0 28px", color: MUTED }}>{t.method.lead}</p>
-              <Pic k="ref-b-worker-ladder" alt={t.method.imageAlt} h={380} sizes="(min-width: 900px) 480px, 100vw" className="tall-m" />
+              <Pic k="ref-b-crew-protected" alt={t.method.imageAlt} h={380} sizes="(min-width: 900px) 480px, 100vw" className="tall-m" />
             </div>
             <div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "0 40px", marginBottom: 64 }}>
@@ -355,7 +355,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
         </div>
       </section>
 
-      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} />
+      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} zonesId={t.anchors.areas} />
 
       {/* FAQ */}
       <section className="sec" style={{ padding: "96px 0 112px" }}>
@@ -405,11 +405,11 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
           <div>
             <Logo variant="full" size={44} />
             <p style={{ margin: "6px 0 0" }}>
-              {t.footer.line} · <a href={tel} {...ext} className="lk" style={{ textDecoration: "underline" }}>{b.phoneDisplay}</a>
+              {t.footer.line} · <a href={tel} {...ext} className="lk" style={{ textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 24 }}>{b.phoneDisplay}</a>
             </p>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 20 }}>
-            {u.legal.map((l) => <a key={l} href={`#${t.anchors.top}`} className="lk" style={{ textDecoration: "underline" }}>{l}</a>)}
+            {u.legal.map((l) => <a key={l} href={`#${t.anchors.top}`} className="lk" style={{ textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 24 }}>{l}</a>)}
           </div>
         </div>
         <div className="wrap" style={{ maxWidth: 1280, margin: "0 auto", padding: "0 32px 32px", fontSize: 13 }}>© {b.name} · {b.city}</div>

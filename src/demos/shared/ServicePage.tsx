@@ -62,7 +62,7 @@ export default function ServicePage({
           </div>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden rounded-[20px]">
-          <Image src={`/images/demos/${service.image}.webp`} alt={service.title} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" preload />
+          <Image src={`/images/demos/${service.image}.webp`} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" preload />
         </div>
       </section>
 

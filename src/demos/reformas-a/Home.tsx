@@ -369,7 +369,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
         </div>
       </section>
 
-      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} />
+      <GoogleProfile lang={lang} business={b} Logo={Logo} contact={contact} zonesId={t.anchors.areas} />
 
       {/* FAQ */}
       <section id={t.anchors.faq} className="sec" style={{ padding: "96px 0", background: "#FFFFFF", borderTop: "1px solid #D9D2C3" }}>
@@ -433,7 +433,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
         <div className="wrap" style={{ maxWidth: 1240, margin: "0 auto", padding: "20px 24px 32px", borderTop: "1px solid #3C4A50", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 12, fontSize: 14 }}>
           <span>© {b.name} · {b.city}</span>
           <span style={{ display: "flex", flexWrap: "wrap", gap: 18 }}>
-            {u.legal.map((l) => <a key={l} href={`#${t.anchors.top}`} style={{ color: "#C9C3B6", textDecoration: "underline" }}>{l}</a>)}
+            {u.legal.map((l) => <a key={l} href={`#${t.anchors.top}`} style={{ color: "#C9C3B6", textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 24 }}>{l}</a>)}
           </span>
         </div>
       </footer>

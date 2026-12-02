@@ -23,7 +23,7 @@ export function DemoHtml({ lang, children }: { lang: DemoLang; children: React.R
     <html lang={demoLocale[lang]} className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="bg-white">
         {/* Small phones (≤400 px): the header logo steps down a little so it never meets the ES/EN/PT switch. */}
-        <style>{"@media (max-width:400px){header [role=img][aria-label]{zoom:.86}}"}</style>
+        <style>{"@media (max-width:400px){header [role=img][aria-label]{zoom:.86}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}}"}</style>
         {children}
       </body>
     </html>

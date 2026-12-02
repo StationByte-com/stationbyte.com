@@ -524,7 +524,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Certificado registrado", body: "Firmamos el CIE, lo registramos y te enviamos la documentación." },
         ],
         priceFrom: "desde 120 €",
-        image: "ele-eu-b-switchbox",
+        image: "ele-eu-b-safety-inspection",
         faq: [
           { q: "¿Cuánto tarda el boletín?", a: "Si la instalación está bien, de 3 a 5 días hábiles desde la visita." },
           { q: "¿Las tasas están incluidas?", a: "Las tasas de la Junta, si las hay, se indican aparte en el presupuesto para que sepas qué pagas a quién." },
@@ -549,7 +549,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Certificado y alta", body: "Emitimos el CIE y te ayudamos con el trámite ante la compañía." },
         ],
         priceFrom: "desde 150 €",
-        image: "ele-eu-b-panel-screw",
+        image: "ele-eu-b-panel-upgrade",
         faq: [
           { q: "¿Cuánta potencia necesito?", a: "Depende de lo que uses a la vez. Con inducción, horno y aire, muchas casas necesitan entre 5,75 y 6,9 kW. Lo calculamos contigo." },
           { q: "¿Siempre hace falta boletín nuevo?", a: "No siempre. Si la potencia supera la que admite tu certificado actual, la distribuidora lo pedirá." },
@@ -581,7 +581,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Repairs if needed", body: "We fix it, retest and update the report." },
         ],
         priceFrom: "from $199",
-        image: "ele-us-b-switchbox",
+        image: "ele-us-b-safety-inspection",
         faq: [
           { q: "Will the power be off all day?", a: "No. Each circuit is off only while we test it, usually a few minutes at a time." },
           { q: "What if you find problems?", a: "We quote a firm price for each item. You choose what to fix, and we pull a permit if the repair needs one." },
@@ -607,7 +607,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Inspection", body: "We meet the inspector and send you the sign-off." },
         ],
         priceFrom: "from $2,600",
-        image: "ele-us-b-panel-screw",
+        image: "ele-us-b-panel-upgrade",
         faq: [
           { q: "Will I need a new meter or service line?", a: "Not always. If your service entrance can already handle 200 amps, we only replace the panel and update the circuits." },
           { q: "Do I really need 200 amps?", a: "Most homes adding an EV charger, a heat pump or an induction range do. We run the load calculation with you." },
@@ -639,7 +639,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Laudo com ART", body: "Assinamos o laudo, registramos a ART e enviamos a documentação." },
         ],
         priceFrom: "a partir de R$ 480",
-        image: "ele-eu-b-switchbox",
+        image: "ele-eu-b-safety-inspection",
         faq: [
           { q: "Quanto tempo demora o laudo?", a: "Se a instalação está em ordem, de 3 a 5 dias úteis depois da visita." },
           { q: "A taxa da ART está inclusa?", a: "A taxa da ART aparece separada no orçamento, para você saber o que paga e para quem." },
@@ -664,7 +664,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Pedido e ligação", body: "Enviamos a documentação à CPFL e acompanhamos até a vistoria." },
         ],
         priceFrom: "a partir de R$ 650",
-        image: "ele-eu-b-panel-screw",
+        image: "ele-eu-b-panel-upgrade",
         faq: [
           { q: "Preciso passar de monofásico para bifásico ou trifásico?", a: "Depende do que você liga ao mesmo tempo. Com chuveiro, forno elétrico e ar-condicionado, muitas casas precisam de bifásico ou trifásico. Calculamos com você." },
           { q: "Sempre precisa trocar o padrão de entrada?", a: "Nem sempre. Se o padrão atual já comporta a nova categoria de ligação, só adequamos o quadro e os circuitos." },

@@ -417,7 +417,7 @@ export default function Home({ lang, copy, business: b, Logo, contact, href, pat
           </div>
           <nav aria-label={u.legal[0]} style={{ display: "flex", flexWrap: "wrap", gap: "6px 20px" }}>
             {u.legal.map((l) => (
-              <a key={l} href="#inicio" style={{ color: "#E3ECF4", textDecoration: "underline" }}>{l}</a>
+              <a key={l} href="#inicio" style={{ color: "#E3ECF4", textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 24 }}>{l}</a>
             ))}
           </nav>
         </div>

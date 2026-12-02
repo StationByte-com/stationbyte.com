@@ -521,7 +521,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Repaso y limpieza", body: "Revisamos contigo cada pared antes de irnos." },
         ],
         priceFrom: "desde 950 €",
-        image: "pin-c-hero-living",
+        image: "pin-c-bedroom-roll",
         faq: [
           { q: "¿Puedo seguir viviendo en casa?", a: "Sí. Pintamos por estancias para que siempre tengas dormitorio, baño y cocina disponibles." },
           { q: "¿Qué pasa si se mancha algo?", a: "Lo cubrimos todo, pero si algo se mancha por nuestro trabajo, lo limpiamos o lo reponemos." },
@@ -547,7 +547,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Trabajo por fases", body: "Planta a planta, con el paso siempre libre." },
           { title: "Entrega", body: "Repaso final con el presidente y garantía de 2 años por escrito." },
         ],
-        image: "pin-c-ladder",
+        image: "pin-c-stairwell",
         faq: [
           { q: "¿Los vecinos pueden usar la escalera?", a: "Sí. Trabajamos por tramos y dejamos siempre un paso seguro y señalizado." },
           { q: "¿Facturáis a la comunidad?", a: "Sí, facturamos a nombre de la comunidad con su CIF y lo que haga falta para el administrador." },
@@ -580,7 +580,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Walkthrough and cleanup", body: "We check every wall with you before we leave." },
         ],
         priceFrom: "from $600 per room",
-        image: "pin-c-hero-living",
+        image: "pin-c-bedroom-roll",
         faq: [
           { q: "Can I stay home while you work?", a: "Yes. We paint room by room so you always have a bedroom, bathroom and kitchen to use." },
           { q: "What if something gets paint on it?", a: "We cover everything, but if anything gets damaged because of our work, we clean it or replace it." },
@@ -606,7 +606,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Work in phases", body: "Floor by floor, or between tenants, with the way through always clear." },
           { title: "Handoff", body: "A final walkthrough, photos for your records and a 2-year written warranty." },
         ],
-        image: "pin-c-ladder",
+        image: "pin-c-stairwell",
         faq: [
           { q: "Can residents still use the stairs?", a: "Yes. We work in sections and always leave a safe, clearly marked way through." },
           { q: "How fast can you turn over a rental?", a: "A 2-bedroom apartment between tenants usually takes 3 to 4 days, so it’s ready for move-in." },
@@ -639,7 +639,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Revisão e limpeza", body: "Conferimos cada parede com você antes de ir embora." },
         ],
         priceFrom: "a partir de R$ 3.600",
-        image: "pin-c-hero-living",
+        image: "pin-c-bedroom-roll",
         faq: [
           { q: "Posso continuar morando em casa?", a: "Pode. Pintamos por cômodos para você ter sempre quarto, banheiro e cozinha liberados." },
           { q: "E se alguma coisa sujar?", a: "A gente cobre tudo, mas se algo sujar por causa do nosso serviço, limpamos ou repomos." },
@@ -665,7 +665,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Serviço por etapas", body: "Andar por andar, com a passagem sempre livre." },
           { title: "Entrega", body: "Revisão final com o síndico e garantia de 2 anos por escrito." },
         ],
-        image: "pin-c-ladder",
+        image: "pin-c-stairwell",
         faq: [
           { q: "Os moradores podem usar a escada?", a: "Podem. Trabalhamos por trechos e deixamos sempre uma passagem segura e sinalizada." },
           { q: "Vocês emitem nota para o condomínio?", a: "Sim, emitimos nota fiscal em nome do condomínio e passamos o que a administradora precisar." },

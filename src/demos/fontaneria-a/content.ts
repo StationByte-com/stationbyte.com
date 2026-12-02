@@ -482,7 +482,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Desatascamos y probamos", body: "Quitamos el tapón, dejamos correr el agua contigo y limpiamos la zona." },
         ],
         priceFrom: "desde 60 €",
-        image: "fon-a-sink-repair",
+        image: "fon-a-drain-snake",
         faq: [
           { q: "¿Tenéis que romper algo?", a: "Casi nunca. La gran mayoría de atascos se resuelven con máquina desde el desagüe o el registro, sin obra." },
           { q: "¿Y si vuelve a atascarse?", a: "Si se repite en el periodo de garantía, volvemos sin coste. Si vemos un problema de fondo, como una pendiente mal hecha, te lo explicamos." },
@@ -508,7 +508,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Factura y garantía", body: "Garantía del fabricante en el aparato y la nuestra en la instalación." },
         ],
         priceFrom: "desde 120 €",
-        image: "fon-a-water-heater",
+        image: "fon-a-heater-swap",
         faq: [
           { q: "¿El precio incluye el termo?", a: "El precio «desde» es la mano de obra y la retirada del viejo. El aparato depende del modelo; te damos el total cerrado antes de empezar." },
           { q: "¿Cuánto tarda la instalación?", a: "Entre dos y tres horas en un cambio sencillo. Si hay que mover tomas o reforzar la pared, te lo decimos antes." },
@@ -540,7 +540,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Cleared and tested", body: "We clear the line, run the water with you and clean up after ourselves." },
         ],
         priceFrom: "from $129",
-        image: "fon-a-sink-repair",
+        image: "fon-a-drain-snake",
         faq: [
           { q: "Will you have to tear anything out?", a: "Almost never. Most clogs clear by machine through the drain or a cleanout, with no digging or demolition." },
           { q: "What if it clogs again?", a: "If it comes back during the warranty period, we return at no charge. If there’s a bigger problem, like a sagging line or root intrusion, we’ll show you on camera." },
@@ -567,7 +567,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Invoice and warranty", body: "Manufacturer’s warranty on the unit and our own warranty on the install." },
         ],
         priceFrom: "from $1,450",
-        image: "fon-a-water-heater",
+        image: "fon-a-heater-swap",
         faq: [
           { q: "Does the price include the water heater?", a: "Yes. The “from” price is a standard 40-gallon gas tank, installed and hauled away. Bigger tanks and tankless units cost more; you get the full fixed price before we start." },
           { q: "How long does installation take?", a: "Two to four hours for a like-for-like tank swap. Switching to tankless takes most of a day, since it usually needs a bigger gas line and new venting." },
@@ -599,7 +599,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Desentupimos e testamos", body: "Tiramos o que está travando, deixamos a água correr com você olhando e limpamos o local." },
         ],
         priceFrom: "a partir de R$ 220",
-        image: "fon-a-sink-repair",
+        image: "fon-a-drain-snake",
         faq: [
           { q: "Vão ter que quebrar alguma coisa?", a: "Quase nunca. A grande maioria dos entupimentos sai com máquina pelo ralo ou pela caixa de inspeção, sem obra." },
           { q: "E se entupir de novo?", a: "Se voltar dentro da garantia, voltamos sem custo. Se tiver um problema de fundo, como cano sem caimento, a gente explica." },
@@ -625,7 +625,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Nota e garantia", body: "Garantia do fabricante no aparelho e a nossa na instalação." },
         ],
         priceFrom: "a partir de R$ 380",
-        image: "fon-a-water-heater",
+        image: "fon-a-heater-swap",
         faq: [
           { q: "O preço inclui o aquecedor?", a: "O valor “a partir de” cobre a mão de obra e a retirada do antigo. O aparelho depende do modelo; passamos o total fechado antes de começar." },
           { q: "Quanto tempo leva a instalação?", a: "Entre duas e três horas numa troca simples. Se precisar mudar o ponto de gás ou a chaminé, avisamos antes." },

@@ -507,7 +507,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Instalamos y certificamos", body: "Dejamos el cargador funcionando y te entregamos el certificado." },
         ],
         priceFrom: "desde 690 €",
-        image: "ele-eu-c-panel-screw",
+        image: "ele-eu-c-ev-charger",
         faq: [
           { q: "¿Necesito permiso de la comunidad?", a: "No. Para un cargador en tu plaza basta con comunicarlo antes a la comunidad. Te preparamos ese escrito." },
           { q: "¿Qué cargador me conviene?", a: "Para la mayoría de coches, uno de 7,4 kW es suficiente para cargar de noche. Te asesoramos según tu coche y tu potencia contratada." },
@@ -532,7 +532,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Ajuste final", body: "Comprobamos cada punto y recogemos todo." },
         ],
         priceFrom: "desde 25 € por punto de luz",
-        image: "ele-c-kitchen-island",
+        image: "ele-c-led-lighting",
         faq: [
           { q: "¿Cuánto se ahorra con LED?", a: "Una LED gasta en torno a un 80 % menos que una halógena equivalente y dura muchas más horas." },
           { q: "¿Hay que hacer obra?", a: "Casi nunca. En la mayoría de casos aprovechamos los puntos de luz existentes." },
@@ -564,7 +564,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Inspection and handoff", body: "We pass the inspection, set up the app and show you how it works." },
         ],
         priceFrom: "from $950",
-        image: "ele-us-c-panel-screw",
+        image: "ele-us-c-ev-charger",
         faq: [
           { q: "Do I need a permit?", a: "Yes. A new 240V circuit needs a permit and an inspection. We take care of both." },
           { q: "Which charger should I get?", a: "A 40- or 48-amp Level 2 charger works for almost every car and home. We’ll recommend one that fits your panel and your rate plan." },
@@ -589,7 +589,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Final check", body: "We test every light and clean up." },
         ],
         priceFrom: "from $145 per recessed light",
-        image: "ele-c-kitchen-island",
+        image: "ele-c-led-lighting",
         faq: [
           { q: "How much will LED save me?", a: "An LED uses around 80% less energy than a comparable incandescent or halogen bulb and lasts many times longer." },
           { q: "Will you need to cut into the ceiling?", a: "Rarely. In most homes we reuse the existing light locations, and a new recessed light only needs one small hole." },
@@ -621,7 +621,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Instalamos e testamos", body: "Deixamos o carregador funcionando e explicamos como usar." },
         ],
         priceFrom: "a partir de R$ 2.700",
-        image: "ele-eu-c-panel-screw",
+        image: "ele-eu-c-ev-charger",
         faq: [
           { q: "Preciso de autorização do condomínio?", a: "Sim, o condomínio precisa aprovar a instalação. Preparamos o pedido com o projeto para facilitar a aprovação." },
           { q: "Qual carregador é melhor para mim?", a: "Para a maioria dos carros, um de 7 kW basta para carregar durante a noite. Indicamos o modelo conforme o seu carro e a carga do seu padrão." },
@@ -646,7 +646,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Ajuste final", body: "Conferimos cada ponto e deixamos tudo limpo." },
         ],
         priceFrom: "a partir de R$ 55 por ponto de luz",
-        image: "ele-c-kitchen-island",
+        image: "ele-c-led-lighting",
         faq: [
           { q: "Quanto se economiza com LED?", a: "Uma lâmpada LED gasta cerca de 80 % menos que uma halógena equivalente e dura muito mais horas." },
           { q: "Precisa quebrar parede ou forro?", a: "Quase nunca. Na maioria dos casos aproveitamos os pontos de luz que já existem." },

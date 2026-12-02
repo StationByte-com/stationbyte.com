@@ -1226,7 +1226,7 @@
           "title": "Les données que nous collectons",
           "p1": "<b>Lorsque vous nous contactez.</b> Si vous utilisez le <form>formulaire projet</form> ou nous écrivez par e-mail, nous recevons votre nom, votre adresse e-mail, la description de votre projet, une fourchette de budget si vous en choisissez une, votre message, ainsi que toute autre information que vous décidez d’y inclure.",
           "p2": "<b>Lorsque vous consultez le site.</b> Comme la plupart des sites web, notre serveur enregistre pour chaque requête des informations techniques standard : adresse IP, type de navigateur et d’appareil, page demandée et heure. Nous ne les utilisons pas pour vous identifier.",
-          "p3": "<b>Cookies et pistage.</b> Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience, de publicité ou de pistage. Les polices, images et vidéos sont servies depuis notre propre serveur. Si vous choisissez une langue ou fermez la barre de suggestion de langue, votre navigateur mémorise ce choix dans son propre espace de stockage ; cette information ne nous est jamais transmise."
+          "p3": "<b>Cookies et pistage.</b> Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience, de publicité ou de pistage. Les polices, images et vidéos sont servies depuis notre propre serveur. Si vous choisissez une langue ou une devise, ou fermez la barre de suggestion de langue, votre navigateur mémorise ce choix dans son propre espace de stockage ; cette information ne nous est jamais transmise."
         },
         "use": {
           "title": "Finalités et bases légales",
@@ -1295,7 +1295,7 @@
         "term": {
           "title": "Durée minimale et résiliation",
           "p1": "Chaque formule a une durée minimale de 12 mois. Elle commence avec votre première mensualité. Ensuite, la formule continue au mois et vous pouvez résilier à tout moment.",
-          "p2": "Si vous résiliez pendant la durée minimale de 12 mois, les mois restants de cette durée restent dus. Vous pouvez les régler en une seule fois, ou continuer à payer chaque mois jusqu’à la fin de la durée minimale. Il n’y a aucun autre frais de résiliation.",
+          "p2": "Si vous résiliez pendant la durée minimale de 12 mois, les mois restants de cette durée restent dus. Vous pouvez les régler en une seule fois, ou continuer à payer chaque mois jusqu’à la fin de la durée minimale.",
           "p3": "Il n’y a pas de frais de mise en service pour le site lui-même.",
           "p4": "Pour résilier, écrivez-nous à <mail>contact@stationbyte.com</mail> ou sur WhatsApp. La résiliation prend effet à la fin du mois en cours."
         },
@@ -1421,6 +1421,7 @@
         },
         "design": "Modèle {n}",
         "viewDemo": "Voir la démo",
+        "newTab": "(s’ouvre dans un nouvel onglet)",
         "altMac": "Exemple de site ({trade}), modèle {n}, sur un MacBook",
         "altPhone": "Exemple de site ({trade}), modèle {n}, sur un iPhone",
         "note": "Entreprises, textes et photos fictifs."
@@ -1661,7 +1662,7 @@
     "whatYouGet": "{title} : ce que vous obtenez"
   },
   "llms": {
-    "about": "StationByte LLC est un petit studio de développement logiciel fondé par Pablo Italo. Il conçoit, développe et exploite des fonctionnalités IA, des plateformes SaaS et des applications web et mobiles pour des fondateurs et des équipes en croissance, et exploite son propre produit, SkedEz (réservation en ligne pour les professionnels qui travaillent sur rendez-vous). Contact : contact@stationbyte.com. Le studio répond sous 48 heures, dans n’importe laquelle des langues du site.",
+    "about": "StationByte LLC est un petit studio de développement logiciel fondé par Pablo Italo. Il conçoit, développe et exploite des fonctionnalités IA, des plateformes SaaS et des applications web et mobiles pour des fondateurs et des équipes en croissance, et exploite son propre produit, SkedEz (réservation en ligne pour les professionnels qui travaillent sur rendez-vous). Il réalise aussi des sites web pour les commerces locaux, en abonnement mensuel sans frais de mise en service. Contact : contact@stationbyte.com. Le studio répond sous 48 heures, dans n’importe laquelle des langues du site.",
     "pages": "Pages",
     "homeLink": "Accueil",
     "home": "ce que fait le studio, réalisations, services, méthode, studio et contact.",
@@ -1675,7 +1676,6 @@
     "fullText": "Texte intégral pour les modèles de langage",
     "sitemap": "Plan du site",
     "languages": "Autres langues",
-    "languagesNote": "Le même site dans d’autres langues :",
     "whatYouGet": "Ce que vous obtenez :",
     "approach": "L’approche :",
     "questions": "Questions fréquentes des clients :",

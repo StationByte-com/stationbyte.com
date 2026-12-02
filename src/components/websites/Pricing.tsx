@@ -9,23 +9,14 @@ import { useReducedMotionSafe } from "@/components/motion/useReducedMotionSafe";
 import { completeIncludedPages, completeWorth, formatMoney, websitePlans, websitePrices, type Currency, type WebsitePlan } from "@/content/websites";
 import { CurrencySwitcher, useCurrency } from "./Currency";
 import ExtraIcon from "./ExtraIcon";
+import Heading, { delay } from "./Heading";
 import WhatsAppCta from "./WhatsAppCta";
 
 type Copy = Messages["pages"]["websites"];
 type ExtraKey = keyof Copy["extras"];
 
-const delay = (ms: number) => ({ style: { "--reveal-delay": `${ms}ms` } as React.CSSProperties });
-
-function Heading({ lines }: { lines: readonly string[] }) {
-  return (
-    <h2 className="display text-[clamp(34px,4vw,56px)]">
-      <span className="line-mask"><span>{lines[0]}</span></span>{" "}
-      {lines[1] && (
-        <span className="line-mask" {...delay(90)}><span>{lines[1]}</span></span>
-      )}
-    </h2>
-  );
-}
+const maxPages = 20;
+const maxLanguages = 3;
 
 /**
  * An amount that rolls to its new value when the quote changes. Callers key it on the currency, so the currency
@@ -52,19 +43,20 @@ function Amount({ value, lang, currency, className = "" }: { value: number; lang
     return () => controls.stop();
   }, [value, reduce]);
   return (
-    <span aria-hidden="true" className={`tabular-nums ${className}`}>
+    <span aria-hidden="true" className={`tabular-nums whitespace-nowrap ${className}`}>
       {formatMoney(lang, currency, reduce ? value : shown)}
     </span>
   );
 }
 
+/** Professional comes first on phones, where it is the card to pick; from lg the three sit in their written order. */
 const order = (k: WebsitePlan) => (k === "professional" ? "order-first lg:order-none" : "");
 
 const Bullet = ({ tone }: { tone: "light" | "dark" }) => (
   <span aria-hidden="true" className={`size-2 shrink-0 translate-y-[-2px] rounded-[2px] ${tone === "dark" ? "bg-signal-ink" : "bg-ink"}`} />
 );
 
-/** The three plans. Each card's button opens WhatsApp with that plan already named. Profesional comes first on phones. */
+/** The three plans. Each card's button opens WhatsApp with that plan already named. */
 export function Plans({ copy }: { copy: Copy }) {
   const { currency, base, money } = useCurrency();
   const P = websitePrices[currency];
@@ -112,7 +104,7 @@ export function Plans({ copy }: { copy: Copy }) {
                 )}
               </div>
               <p className={dark ? "text-fog" : "text-steel"}>{key === "complete" ? p.for.replace("{amount}", money(P.completeOnce)) : p.for}</p>
-              <p className={`w-fit max-w-full overflow-hidden text-ellipsis whitespace-nowrap rounded-md border px-2.5 py-1.5 font-mono text-[13px] ${dark ? "border-edge text-paper" : "border-line text-ink"}`}>
+              <p className={`w-fit max-w-full overflow-hidden text-ellipsis whitespace-nowrap rounded-md border px-2.5 py-1.5 font-mono text-[12px] sm:text-[13px] ${dark ? "border-edge text-paper" : "border-line text-ink"}`}>
                 {p.address}
               </p>
               <ul className="flex flex-col gap-3 text-[15px]">
@@ -158,44 +150,27 @@ export function ExtrasQuote({ copy }: { copy: Copy }) {
   const [plan, setPlan] = useState<WebsitePlan>("professional");
   const [brand, setBrand] = useState(false);
   const [google, setGoogle] = useState(false);
+  // Extra pages on top of the pack's included ones. Kept apart from the pack, so leaving it leaves every choice as it was.
   const [pages, setPages] = useState(0);
   const [languages, setLanguages] = useState(0);
   const isPack = plan === "complete";
+  const includedPages = isPack ? completeIncludedPages : 0;
 
-  // The visitor's own brand/Google choices from before picking the pack, restored when they leave it.
-  const [beforePack, setBeforePack] = useState({ brand: false, google: false });
-
-  // Picking the pack folds the brand, the Google profile and three pages into it; leaving it gives them back.
-  const choose = (next: WebsitePlan) => {
-    if (next === plan) return;
-    if (next === "complete") {
-      setBeforePack({ brand, google });
-      setPages((n) => Math.max(n, completeIncludedPages));
-    }
-    if (plan === "complete") {
-      setBrand(beforePack.brand);
-      setGoogle(beforePack.google);
-      setPages((n) => Math.max(0, n - completeIncludedPages));
-    }
-    setPlan(next);
-  };
-
-  const paidPages = isPack ? Math.max(0, pages - completeIncludedPages) : pages;
   const lines: { label: string; amount: number }[] = [];
   if (isPack) lines.push({ label: `${c.packLine} (${c.once.toLocaleLowerCase(lang)})`, amount: P.completeOnce });
   if (!isPack && brand) lines.push({ label: copy.extras.brand.name, amount: P.extras.brand });
   if (!isPack && google) lines.push({ label: copy.extras.google.name, amount: P.extras.google });
-  if (paidPages) lines.push({ label: `${c.pages} ×${paidPages}`, amount: paidPages * P.extras.page });
+  if (pages) lines.push({ label: `${c.pages} ×${pages}`, amount: pages * P.extras.page });
   if (languages) lines.push({ label: `${c.languages} ×${languages}`, amount: languages * P.extras.language });
   const once = lines.reduce((s, l) => s + l.amount, 0);
   const monthly = P.monthly[plan];
   const summary = [`${copy.plans[plan].name} (${money(monthly)}${copy.perMonth})`, ...lines.map((l) => `${l.label} (${money(l.amount)})`)].join(", ");
 
   const toggles: Record<"brand" | "google", [boolean, (v: boolean) => void]> = { brand: [brand, setBrand], google: [google, setGoogle] };
-  // [value, setter, min, max]: the pack's three pages can't be removed from it.
-  const steppers: Record<"page" | "language", [number, React.Dispatch<React.SetStateAction<number>>, number, number]> = {
-    page: [pages, setPages, isPack ? completeIncludedPages : 0, 20],
-    language: [languages, setLanguages, 0, 3],
+  // The pack's pages are shown on top of the visitor's own, and can't go below its included count.
+  const steppers: Record<"page" | "language", { value: number; min: number; max: number; onChange: (v: number) => void }> = {
+    page: { value: includedPages + pages, min: includedPages, max: maxPages, onChange: (v) => setPages(v - includedPages) },
+    language: { value: languages, min: 0, max: maxLanguages, onChange: setLanguages },
   };
   const extraOrder: ExtraKey[] = ["brand", "google", "page", "language"];
 
@@ -210,18 +185,18 @@ export function ExtrasQuote({ copy }: { copy: Copy }) {
           <p data-reveal className="max-w-[440px] text-steel">{copy.extrasLede}</p>
         </div>
 
-        <form data-reveal className="grid items-start gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12" onSubmit={(e) => e.preventDefault()}>
+        <div data-reveal className="grid items-start gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12">
           <div className="flex min-w-0 flex-col gap-8">
             <fieldset className="flex min-w-0 flex-col gap-3">
               <legend className="eyebrow mb-3 text-steel">{c.plan}</legend>
-              <div className="grid gap-2 sm:grid-cols-3">
+              <div className="grid gap-2 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
                 {websitePlans.map((key) => (
                   <label
                     key={key}
-                    aria-label={copy.plans[key].name}
+                    aria-label={`${copy.plans[key].name}, ${money(P.monthly[key])}${copy.perMonth}`}
                     className="flex cursor-pointer items-center justify-between gap-3 rounded-2xl border border-line bg-paper px-4 py-3.5 transition-[border-color,box-shadow] duration-300 hover:border-steel has-[:checked]:border-ink has-[:checked]:bg-white has-[:checked]:shadow-[0_0_0_1px_var(--color-ink)] has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-signal"
                   >
-                    <input type="radio" name="plan" value={key} checked={plan === key} onChange={() => choose(key)} className="sr-only" />
+                    <input type="radio" name="plan" value={key} checked={plan === key} onChange={() => setPlan(key)} className="sr-only" />
                     <span className="flex flex-col">
                       <span className="font-semibold tracking-[-0.02em]">{copy.plans[key].name}</span>
                       <span className="text-[14px] text-steel tabular-nums">{money(P.monthly[key])}{copy.perMonth}</span>
@@ -254,7 +229,7 @@ export function ExtrasQuote({ copy }: { copy: Copy }) {
                       </div>
                       <div className="col-start-2 sm:col-start-auto">
                         {key === "brand" || key === "google" ? (
-                          <label aria-label={e.name} className={`flex items-center gap-3 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-4 has-[:focus-visible]:outline-signal ${included ? "cursor-default" : "cursor-pointer"}`}>
+                          <label aria-label={e.name} className={`flex min-h-11 items-center gap-3 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-4 has-[:focus-visible]:outline-signal ${included ? "cursor-default" : "cursor-pointer"}`}>
                             <input
                               type="checkbox"
                               aria-label={e.name}
@@ -268,7 +243,7 @@ export function ExtrasQuote({ copy }: { copy: Copy }) {
                             </span>
                           </label>
                         ) : (
-                          <Stepper value={steppers[key][0]} set={steppers[key][1]} min={steppers[key][2]} max={steppers[key][3]} label={e.name} add={c.add} remove={c.remove} />
+                          <Stepper {...steppers[key]} label={e.name} add={c.add} remove={c.remove} />
                         )}
                       </div>
                     </li>
@@ -299,19 +274,19 @@ export function ExtrasQuote({ copy }: { copy: Copy }) {
             <div className="grid gap-6 border-t border-edge pt-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               <div className="flex flex-col gap-1">
                 <span className="eyebrow text-fog">{c.monthly}</span>
-                <Amount key={currency} value={monthly} lang={lang} currency={currency} className="display text-[clamp(40px,4vw,56px)]" />
+                <Amount key={currency} value={monthly} lang={lang} currency={currency} className="display text-[clamp(36px,3.2vw,48px)]" />
                 <span className="text-[14px] text-fog">{c.monthlyNote}</span>
               </div>
               <div className="flex flex-col gap-1">
                 <span className="eyebrow text-fog">{c.once}</span>
-                <Amount key={currency} value={once} lang={lang} currency={currency} className="display text-[clamp(40px,4vw,56px)]" />
+                <Amount key={currency} value={once} lang={lang} currency={currency} className="display text-[clamp(36px,3.2vw,48px)]" />
                 <span className="text-[14px] text-fog">{once ? c.onceSome : c.onceNone}</span>
               </div>
             </div>
             <p className="text-[13px] leading-relaxed text-fog">{copy.currencyNotes[currency]}</p>
             <WhatsAppCta placement="quote" variant="light" label={c.cta} message={copy.wa.quote.replace("{summary}", summary)} opensLabel={copy.waOpens} className="w-full sm:w-fit" />
           </aside>
-        </form>
+        </div>
       </div>
     </section>
   );
@@ -319,28 +294,28 @@ export function ExtrasQuote({ copy }: { copy: Copy }) {
 
 function Stepper({
   value,
-  set,
   min,
   max,
+  onChange,
   label,
   add,
   remove,
 }: {
   value: number;
-  set: React.Dispatch<React.SetStateAction<number>>;
   min: number;
   max: number;
+  onChange: (v: number) => void;
   label: string;
   add: string;
   remove: string;
 }) {
   return (
-    <span className="flex items-center gap-2">
-      <button type="button" aria-label={`${remove}: ${label}`} onClick={() => set((n) => Math.max(min, n - 1))} disabled={value <= min} className="grid size-11 place-items-center rounded-full border border-line text-xl transition-colors hover:border-ink disabled:opacity-40">
+    <span role="group" aria-label={label} className="flex items-center gap-2">
+      <button type="button" aria-label={`${remove}: ${label}`} onClick={() => onChange(value - 1)} disabled={value <= min} className="grid size-11 place-items-center rounded-full border border-line text-xl transition-colors hover:border-ink disabled:opacity-40">
         −
       </button>
       <output className="w-7 text-center font-semibold tabular-nums">{value}</output>
-      <button type="button" aria-label={`${add}: ${label}`} onClick={() => set((n) => Math.min(max, n + 1))} disabled={value === max} className="grid size-11 place-items-center rounded-full border border-line text-xl transition-colors hover:border-ink disabled:opacity-40">
+      <button type="button" aria-label={`${add}: ${label}`} onClick={() => onChange(value + 1)} disabled={value >= max} className="grid size-11 place-items-center rounded-full border border-line text-xl transition-colors hover:border-ink disabled:opacity-40">
         +
       </button>
     </span>

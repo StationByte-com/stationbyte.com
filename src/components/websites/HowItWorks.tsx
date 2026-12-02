@@ -8,10 +8,15 @@ import Image from "next/image";
 import { useReducedMotionSafe } from "@/components/motion/useReducedMotionSafe";
 import { examples, exampleShot } from "@/content/websites";
 import type { DemoLang } from "@/demos/types";
+import Heading from "./Heading";
 
 type Copy = Messages["pages"]["websites"];
-/** What every scene gets: the copy, plus the example site sent in step 1 (a real demo, in the visitor's market). */
-type SceneProps = { v: Copy["stepsVisual"]; lang: DemoLang };
+/**
+ * What every scene gets: the copy, the example site sent in step 1 (a real demo, in the visitor's market), and whether
+ * the visitor asked for less motion. The app-wide MotionConfig only switches off transform animations, so the width,
+ * height and stroke animations below are zeroed here as well.
+ */
+type SceneProps = { v: Copy["stepsVisual"]; lang: DemoLang; reduce: boolean };
 const sent = examples.reformas[0];
 const STEP_MS = 4000;
 const ease = [0.16, 1, 0.3, 1] as const;
@@ -61,7 +66,7 @@ function SceneMaterial({ v }: SceneProps) {
 }
 
 /** Step 3: the site builds, then the badge flips to "live". */
-function SceneLive({ v, lang }: SceneProps) {
+function SceneLive({ v, lang, reduce }: SceneProps) {
   return (
     <div className="flex h-full items-center justify-center p-6">
       <div className="w-full max-w-[340px] overflow-hidden rounded-xl border border-line bg-white shadow-sm">
@@ -71,7 +76,7 @@ function SceneLive({ v, lang }: SceneProps) {
         </div>
         <div className="flex flex-col gap-2.5 p-4">
           {[100, 70, 85, 55].map((w, i) => (
-            <motion.span key={i} initial={{ width: 0 }} animate={{ width: `${w}%` }} transition={{ delay: 0.15 + i * 0.18, duration: 0.6, ease }} className={`block h-3 rounded ${i === 0 ? "h-6 bg-ink" : "bg-line"}`} />
+            <motion.span key={i} initial={{ width: 0 }} animate={{ width: `${w}%` }} transition={{ delay: reduce ? 0 : 0.15 + i * 0.18, duration: reduce ? 0 : 0.6, ease }} className={`block h-3 rounded ${i === 0 ? "h-6 bg-ink" : "bg-line"}`} />
           ))}
           <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1, duration: 0.4 }} className="mt-1 block h-16 rounded-lg bg-[linear-gradient(135deg,#d9d2c3,#efeae2)]" />
         </div>
@@ -90,7 +95,7 @@ function SceneLive({ v, lang }: SceneProps) {
 }
 
 /** Step 4: the monthly care, ticked off month by month. */
-function SceneCare({ v }: SceneProps) {
+function SceneCare({ v, reduce }: SceneProps) {
   return (
     <div className="flex h-full items-center justify-center p-6">
       <ul className="flex w-full max-w-[320px] flex-col gap-2.5">
@@ -98,7 +103,7 @@ function SceneCare({ v }: SceneProps) {
           <motion.li key={c} initial={{ opacity: 0, x: -16 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 + i * 0.25, duration: 0.45, ease }} className="flex items-center justify-between gap-3 rounded-xl border border-line bg-white px-4 py-3 text-[14px] font-medium shadow-sm">
             {c}
             <motion.svg viewBox="0 0 24 24" className="size-5 text-signal" aria-hidden="true">
-              <motion.path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ delay: 0.5 + i * 0.25, duration: 0.5, ease }} />
+              <motion.path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ delay: reduce ? 0 : 0.5 + i * 0.25, duration: reduce ? 0 : 0.5, ease }} />
             </motion.svg>
           </motion.li>
         ))}
@@ -154,16 +159,13 @@ export default function HowItWorks({ copy, lang }: { copy: Copy; lang: DemoLang 
         <div className="flex flex-wrap items-end justify-between gap-8">
           <div className="flex min-w-0 max-w-[720px] flex-col gap-5">
             <div data-reveal><Eyebrow className="text-signal-deep">{copy.stepsEyebrow}</Eyebrow></div>
-            <h2 className="display text-[clamp(34px,4vw,56px)]">
-              <span className="line-mask"><span>{copy.stepsTitle[0]}</span></span>{" "}
-              <span className="line-mask" style={{ "--reveal-delay": "90ms" } as React.CSSProperties}><span>{copy.stepsTitle[1]}</span></span>
-            </h2>
+            <Heading lines={copy.stepsTitle} />
           </div>
+          {/* The label names the action (Pause or Play), so the button has no aria-pressed: a toggle would read "Play, pressed". */}
           {!reduce && (
             <button
               type="button"
               onClick={() => setPaused((p) => !p)}
-              aria-pressed={paused}
               className="eyebrow flex min-h-11 items-center gap-2 rounded-full border border-line px-4 text-steel transition-colors hover:border-ink hover:text-ink"
             >
               <span aria-hidden="true">{paused ? "▶" : "❚❚"}</span>
@@ -218,7 +220,8 @@ export default function HowItWorks({ copy, lang }: { copy: Copy; lang: DemoLang 
                     <span className={`font-mono text-[13px] transition-colors duration-300 ${on ? "text-signal-deep" : "text-steel"}`}>0{i + 1}</span>
                     <span className="flex min-w-0 flex-col gap-2">
                       <span className={`text-[clamp(20px,1.8vw,24px)] font-semibold tracking-[-0.03em] transition-colors duration-300 ${on ? "text-ink" : "text-steel group-hover:text-ink"}`}>{s.title}</span>
-                      <motion.span initial={false} animate={{ height: on ? "auto" : 0, opacity: on ? 1 : 0 }} transition={{ duration: 0.45, ease }} className="overflow-hidden text-[15px] text-steel">
+                      {/* Collapsed bodies are hidden from screen readers too, so the tab is announced by its title alone. */}
+                      <motion.span aria-hidden={!on} initial={false} animate={{ height: on ? "auto" : 0, opacity: on ? 1 : 0 }} transition={{ duration: reduce ? 0 : 0.45, ease }} className="overflow-hidden text-[15px] text-steel">
                         {s.body}
                       </motion.span>
                     </span>
@@ -235,7 +238,7 @@ export default function HowItWorks({ copy, lang }: { copy: Copy; lang: DemoLang 
           <div id="how-panel" role="tabpanel" aria-labelledby={`how-${active}`} className="relative min-h-[340px] overflow-hidden rounded-[22px] border border-line bg-paper">
             <AnimatePresence mode="wait">
               <motion.div key={active} className="absolute inset-0" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}>
-                <Scene v={copy.stepsVisual} lang={lang} />
+                <Scene v={copy.stepsVisual} lang={lang} reduce={reduce} />
               </motion.div>
             </AnimatePresence>
             <span className="eyebrow absolute left-5 top-5 rounded-full bg-ink px-3 py-1.5 text-paper">0{active + 1} / 0{copy.steps.length}</span>

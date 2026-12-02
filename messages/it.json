@@ -1226,7 +1226,7 @@
           "title": "Quali dati raccogliamo",
           "p1": "<b>Quando ci contattate.</b> Se utilizzate il <form>modulo di progetto</form> o ci scrivete via email, riceviamo il vostro nome, il vostro indirizzo email, cosa state costruendo, una fascia di budget se ne indicate una, il vostro messaggio e qualsiasi altra informazione decidiate di includere.",
           "p2": "<b>Quando visitate il sito.</b> Come la maggior parte dei siti web, il nostro server registra per ogni richiesta dati tecnici standard: indirizzo IP, tipo di browser e di dispositivo, pagina richiesta e orario. Non li utilizziamo per identificarvi.",
-          "p3": "<b>Cookie e tracciamento.</b> Questo sito non imposta cookie e non utilizza strumenti di analisi, pubblicità o tracciamento. Font, immagini e video sono forniti dal nostro server. Se scegliete una lingua o chiudete la barra di suggerimento della lingua, il vostro browser memorizza questa scelta nel proprio spazio di archiviazione; l’informazione non ci viene mai inviata."
+          "p3": "<b>Cookie e tracciamento.</b> Questo sito non imposta cookie e non utilizza strumenti di analisi, pubblicità o tracciamento. Font, immagini e video sono forniti dal nostro server. Se scegliete una lingua o una valuta, o chiudete la barra di suggerimento della lingua, il vostro browser memorizza questa scelta nel proprio spazio di archiviazione; l’informazione non ci viene mai inviata."
         },
         "use": {
           "title": "Perché li utilizziamo e su quale base giuridica",
@@ -1295,7 +1295,7 @@
         "term": {
           "title": "Durata minima e disdetta",
           "p1": "Ogni piano ha una durata minima di 12 mesi. Decorre dalla prima mensilità. Dopo, il piano prosegue mese per mese e potete disdire in qualsiasi momento.",
-          "p2": "Se disdite durante la durata minima di 12 mesi, le mensilità restanti di quel periodo sono comunque dovute. Potete pagarle in un’unica soluzione oppure continuare a pagare ogni mese fino alla fine del periodo. Non ci sono altri costi di disdetta.",
+          "p2": "Se disdite durante la durata minima di 12 mesi, le mensilità restanti di quel periodo sono comunque dovute. Potete pagarle in un’unica soluzione oppure continuare a pagare ogni mese fino alla fine del periodo.",
           "p3": "Per il sito in sé non ci sono costi di attivazione.",
           "p4": "Per disdire, scriveteci a <mail>contact@stationbyte.com</mail> o su WhatsApp. La disdetta ha effetto alla fine del mese in cui la comunicate."
         },
@@ -1421,6 +1421,7 @@
         },
         "design": "Design {n}",
         "viewDemo": "Demo dal vivo",
+        "newTab": "(si apre in una nuova scheda)",
         "altMac": "Sito di esempio, settore {trade}, design {n}, su un MacBook",
         "altPhone": "Sito di esempio, settore {trade}, design {n}, su un iPhone",
         "note": "Attività, testi e foto di esempio."
@@ -1661,7 +1662,7 @@
     "whatYouGet": "{title}: cosa ottenete"
   },
   "llms": {
-    "about": "StationByte LLC è un piccolo studio di sviluppo software fondato da Pablo Italo. Progetta, sviluppa e gestisce funzionalità IA, piattaforme SaaS, web app e app mobile per founder e team in crescita, e gestisce un proprio prodotto, SkedEz (prenotazioni online per chi offre servizi). Contatti: contact@stationbyte.com. Risponde entro 48 ore, in qualsiasi lingua del sito.",
+    "about": "StationByte LLC è un piccolo studio di sviluppo software fondato da Pablo Italo. Progetta, sviluppa e gestisce funzionalità IA, piattaforme SaaS, web app e app mobile per founder e team in crescita, e gestisce un proprio prodotto, SkedEz (prenotazioni online per chi offre servizi). Realizza anche siti web per le attività locali, con un piano mensile senza costi di attivazione. Contatti: contact@stationbyte.com. Risponde entro 48 ore, in qualsiasi lingua del sito.",
     "pages": "Pagine",
     "homeLink": "Home",
     "home": "cosa fa lo studio, lavori selezionati, servizi, metodo, studio e contatti.",
@@ -1675,7 +1676,6 @@
     "fullText": "Testo completo per i modelli linguistici",
     "sitemap": "Mappa del sito",
     "languages": "Altre lingue",
-    "languagesNote": "Lo stesso sito in altre lingue:",
     "whatYouGet": "Cosa si ottiene:",
     "approach": "Approccio:",
     "questions": "Domande frequenti dei clienti:",

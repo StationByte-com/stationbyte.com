@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Messages } from "next-intl";
 import Eyebrow from "@/components/motion/Eyebrow";
+import Heading from "./Heading";
 import WhatsAppCta from "./WhatsAppCta";
 
 type Copy = Messages["pages"]["websites"];
@@ -16,10 +17,7 @@ export default function Founder({ copy }: { copy: Copy }) {
         </div>
         <div className="flex min-w-0 flex-col gap-5">
           <Eyebrow className="text-signal-deep">{f.eyebrow}</Eyebrow>
-          <h2 className="display text-[clamp(30px,3.4vw,48px)]">
-            <span className="line-mask"><span>{f.title[0]}</span></span>{" "}
-            <span className="line-mask" style={{ "--reveal-delay": "90ms" } as React.CSSProperties}><span>{f.title[1]}</span></span>
-          </h2>
+          <Heading lines={f.title} className="text-[clamp(30px,3.4vw,48px)]" />
           <p className="max-w-[620px] text-steel">{f.body}</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
             <WhatsAppCta placement="founder" variant="primary" label={f.cta} message={copy.wa.sticky} opensLabel={copy.waOpens} />

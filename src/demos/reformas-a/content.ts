@@ -179,7 +179,7 @@ export const home: Record<DemoLang, HomeCopy> = {
         { image: "ref-a-kitchen-dark", alt: "Cocina en negro mate con encimera de piedra", title: "Cocina negra", place: "Campanar" },
         { image: "ref-a-bath-tub", alt: "Baño con bañera exenta", title: "Baño con bañera", place: "Ruzafa" },
         { image: "ref-a-bath-glass", alt: "Ducha con mampara de vidrio fijo", title: "Ducha de obra", place: "Mislata" },
-        { image: "ref-a-hero-kitchen", alt: "Cocina moderna abierta al salón", title: "Piso completo", place: "El Carmen" },
+        { image: "ref-a-open-plan-living", alt: "Cocina moderna abierta al salón", title: "Piso completo", place: "El Carmen" },
       ],
     },
     process: {
@@ -342,7 +342,7 @@ export const home: Record<DemoLang, HomeCopy> = {
         { image: "ref-a-kitchen-dark", alt: "Matte black kitchen with a stone countertop", title: "Black kitchen", place: "Mueller" },
         { image: "ref-a-bath-tub", alt: "Bathroom with a freestanding tub", title: "Primary bath", place: "Hyde Park" },
         { image: "ref-a-bath-glass", alt: "Curbless shower with a fixed glass panel", title: "Curbless shower", place: "Allandale" },
-        { image: "ref-a-hero-kitchen", alt: "Modern kitchen open to the living room", title: "Whole-home remodel", place: "Travis Heights" },
+        { image: "ref-a-open-plan-living", alt: "Modern kitchen open to the living room", title: "Whole-home remodel", place: "Travis Heights" },
       ],
     },
     process: {
@@ -505,7 +505,7 @@ export const home: Record<DemoLang, HomeCopy> = {
         { image: "ref-a-kitchen-dark", alt: "Cozinha preta fosca com bancada de pedra", title: "Cozinha preta", place: "Batel" },
         { image: "ref-a-bath-tub", alt: "Banheiro com banheira de apoio", title: "Banheiro com banheira", place: "Cabral" },
         { image: "ref-a-bath-glass", alt: "Box com vidro fixo do chão ao teto", title: "Box de vidro", place: "Bigorrilho" },
-        { image: "ref-a-hero-kitchen", alt: "Cozinha moderna integrada à sala", title: "Apartamento inteiro", place: "Juvevê" },
+        { image: "ref-a-open-plan-living", alt: "Cozinha moderna integrada à sala", title: "Apartamento inteiro", place: "Juvevê" },
       ],
     },
     process: {
@@ -593,7 +593,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Revisamos juntos cada detalle y te damos la garantía firmada." },
         ],
         priceFrom: "desde 4.900 €",
-        image: "ref-a-bath-shower",
+        image: "ref-a-bath-subway",
         faq: [
           { q: "¿Me quedo sin baño durante la obra?", a: "Unos días, sí. Si es tu único baño, organizamos la obra para dejarte el inodoro funcionando el máximo tiempo posible y te avisamos de los días sin ducha." },
           { q: "¿Qué pasa si al levantar el suelo aparece una tubería en mal estado?", a: "La fontanería nueva ya va incluida en el precio. Si apareciera algo fuera de lo previsto, te lo enseñamos y te pasamos el importe por escrito antes de tocarlo." },
@@ -620,7 +620,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Repasamos cada cajón y cada enchufe antes del último pago." },
         ],
         priceFrom: "desde 8.500 €",
-        image: "ref-a-kitchen-island",
+        image: "ref-a-kitchen-sage",
         faq: [
           { q: "¿Podemos tirar el tabique y abrir la cocina al salón?", a: "Muchas veces, sí. En la visita miramos si el muro es de carga; si lo es, calculamos el refuerzo y va incluido en el presupuesto." },
           { q: "¿Los electrodomésticos van incluidos?", a: "Pueden ir incluidos o puedes comprarlos tú por tu cuenta. En los dos casos, los montamos y conectamos nosotros." },
@@ -653,7 +653,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Final walkthrough", body: "We check every detail together and hand over the signed warranty." },
         ],
         priceFrom: "from $16,500",
-        image: "ref-a-bath-shower",
+        image: "ref-a-bath-subway",
         faq: [
           { q: "Will I be without a bathroom during the work?", a: "For a while, yes. If it’s your only bathroom, we keep the toilet working as long as possible and tell you ahead of time which days you’ll be without a shower." },
           { q: "What if you find rotted subfloor or a leak behind the wall?", a: "It happens in older Austin homes. We show you what we found, and you get a written change order with the price before we touch anything outside the contract." },
@@ -680,7 +680,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Final walkthrough", body: "We check every drawer and outlet before the final payment." },
         ],
         priceFrom: "from $42,000",
-        image: "ref-a-kitchen-island",
+        image: "ref-a-kitchen-sage",
         faq: [
           { q: "Can we open the kitchen up to the living room?", a: "Often, yes. At the visit we check whether the wall is load-bearing. If it is, a structural engineer sizes the beam and we include it, and the permit, in the estimate." },
           { q: "Are appliances included?", a: "They can be, or you can buy your own. Either way, we install and hook them up." },
@@ -713,7 +713,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Revisamos cada detalhe juntos e você recebe a garantia assinada." },
         ],
         priceFrom: "a partir de R$ 14.900",
-        image: "ref-a-bath-shower",
+        image: "ref-a-bath-subway",
         faq: [
           { q: "Vou ficar sem banheiro durante a obra?", a: "Por alguns dias, sim. Se for o único banheiro da casa, organizamos a obra para manter o vaso funcionando o máximo possível e avisamos antes os dias sem chuveiro." },
           { q: "E se aparecer um cano podre quando quebrar o piso?", a: "A hidráulica nova já está no preço. Se aparecer algo fora do previsto, mostramos para você e mandamos o valor por escrito antes de mexer." },
@@ -740,7 +740,7 @@ export const copy: Record<DemoLang, DemoCopy> = {
           { title: "Entrega", body: "Conferimos cada gaveta e cada tomada antes da última parcela." },
         ],
         priceFrom: "a partir de R$ 24.900",
-        image: "ref-a-kitchen-island",
+        image: "ref-a-kitchen-sage",
         faq: [
           { q: "Dá para derrubar a parede e integrar a cozinha com a sala?", a: "Muitas vezes, sim. Na visita vemos se a parede é estrutural; se for, um engenheiro calcula o reforço e ele já entra no orçamento." },
           { q: "Os eletrodomésticos estão inclusos?", a: "Podem estar inclusos ou você pode comprar por conta. Nos dois casos, a gente instala e liga tudo." },

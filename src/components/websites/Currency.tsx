@@ -79,7 +79,7 @@ export function CurrencySwitcher({ label, tone = "light", id }: { label: string;
             type="button"
             aria-pressed={currency === c}
             onClick={() => setCurrency(c)}
-            className={`relative min-h-9 rounded-full px-3.5 font-mono text-[13px] font-medium transition-colors duration-300 ${
+            className={`relative min-h-11 rounded-full px-3.5 font-mono text-[13px] font-medium transition-colors duration-300 sm:min-h-9 ${
               currency === c ? (dark ? "text-ink" : "text-paper") : dark ? "text-fog hover:text-paper" : "text-steel hover:text-ink"
             }`}
           >
