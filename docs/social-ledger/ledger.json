@@ -197,18 +197,18 @@
       "date": "2026-12-09",
       "kind": "change",
       "platform": "instagram",
-      "summary": "@stationbyte: profile photo (avatar-1080), approved 3-line bio, category Web Designer with the label shown. The WhatsApp number is entered in Professional profile but waits for the owner to type the WhatsApp confirmation code. The website link can only be edited in the mobile app (Instagram web says so).",
+      "summary": "@stationbyte: profile photo (avatar-1080), approved 3-line bio, category Web Designer with the label shown. The WhatsApp number is entered in Professional profile but waits for the owner to type the WhatsApp confirmation code. The website link can only be edited in the mobile app (Instagram web says so). Update: owner entered the code; the WhatsApp number shows as connected in Professional profile.",
       "evidence": [
         "https://www.instagram.com/stationbyte/"
       ],
-      "status": "open"
+      "status": "done"
     },
     {
       "id": "S-0018",
       "date": "2026-12-09",
       "kind": "change",
       "platform": "youtube",
-      "summary": "@stationbyte channel (UC1Oh6B4vZPvrvIeW3iskqNw, not the Calenspot channel): banner, picture, watermark, English description, links (Get your website with utm_source=youtube; Instagram), contact email. Published and verified on the public About page. ES/PT description translations and playlists are still to do.",
+      "summary": "@stationbyte channel (UC1Oh6B4vZPvrvIeW3iskqNw, not the Calenspot channel): banner, picture, watermark, English description, links (Get your website with utm_source=youtube; Instagram), contact email. Published and verified on the public About page. Spanish and Portuguese name/description translations added and published the same day. Playlists wait for the first videos (empty public playlists look abandoned).",
       "evidence": [
         "https://www.youtube.com/@stationbyte/about"
       ],
@@ -263,9 +263,20 @@
       "date": "2026-12-09",
       "kind": "change",
       "platform": "linkedin",
-      "summary": "LinkedIn company form filled in the Work profile (studio track): name StationByte, linkedin.com/company/stationbyte, website / with utm_source=linkedin, industry Software Development, 0-1 employees, privately held, logo linkedin-logo-400, studio tagline. The authorized-representative checkbox and Create page are left to the owner; about text, cover and specialties follow after creation.",
+      "summary": "LinkedIn company form filled in the Work profile (studio track): name StationByte, linkedin.com/company/stationbyte, website / with utm_source=linkedin, industry Software Development, 0-1 employees, privately held, logo linkedin-logo-400, studio tagline. The authorized-representative checkbox and Create page are left to the owner; about text, cover and specialties follow after creation. Update: owner created the page (company id 147100976, linkedin.com/company/stationbyte). Overview (about text), six specialties and the studio cover were added; the share-as-post prompt was declined. Company size reads 2-10 employees (the owner chose 0-1 on the review page), left unchanged pending the owner.",
       "evidence": [
-        "https://www.linkedin.com/company/setup/new/"
+        "https://www.linkedin.com/company/stationbyte/"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0024",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "linkedin",
+      "summary": "LinkedIn shows 'Add a valid email domain' (verifies stationbyte.com through a code sent to an @stationbyte.com address) and 'Add location'. Both need owner input; not done.",
+      "evidence": [
+        "https://www.linkedin.com/company/147100976/admin/dashboard/"
       ],
       "status": "open"
     }
