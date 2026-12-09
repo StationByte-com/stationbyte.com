@@ -108,6 +108,28 @@
         "/Users/pabloitaloac/.claude/scheduled-tasks/stationbyte-social-weekly/SKILL.md"
       ],
       "status": "done"
+    },
+    {
+      "id": "S-0010",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "tiktok",
+      "summary": "A TikTok account already exists in the StationByte Chrome profile: @stationbytellc, empty, with the StationByte mark as its photo. No new sign-up needed; the handle @stationbyte is available (TikTok's check, 2026-12-09).",
+      "evidence": [
+        "https://www.tiktok.com/@stationbytellc"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0011",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "all",
+      "summary": "Account forms filled and left open for the owner's final click (owner asked 2026-12-09: 'open all and let open so i can just click to confirm, but fill all'). Facebook: Business Suite > Pages > Create, name StationByte, categories Web Designer + Software Company, bio (96/100), on the confirm step (terms box and Create Page left to the owner). YouTube: Create a channel, name StationByte, handle @stationbyte (available), Create channel left to the owner; picture to be set after creation. TikTok @stationbytellc: Edit profile with username stationbyte, name StationByte, bio; Save left to the owner. Threads: onboarding from @stationbyte, public profile, at 'Allow and join Threads'. LinkedIn (Work Chrome profile, the owner's personal LinkedIn): Company page, StationByte, linkedin.com/company/stationbyte, website with UTM, Software Development, 2-10 employees, Privately held, logo, tagline; the authorised-representative box and Create page left to the owner. Cookie prompts: optional cookies declined (Threads), generic ads chosen (TikTok).",
+      "evidence": [
+        "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp"
+      ],
+      "status": "open"
     }
   ]
 }
