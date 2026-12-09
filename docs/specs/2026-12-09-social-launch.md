@@ -28,22 +28,24 @@ task, review pages, native schedulers) with a lighter content format.
 | --- | --- | --- |
 | D1 | Offer | Lead with `/websites` (local-business websites, fixed monthly price, WhatsApp). The software studio (AI, SaaS, web and mobile) is the second theme. |
 | D2 | Languages | English first, with Spanish (Spain) and Portuguese (Brazil). One global account per platform. |
-| D3 | Platforms | All: Instagram, Facebook Page, LinkedIn company page, YouTube, TikTok, plus Threads (comes with Instagram). Account creation is the owner's step; the agent opens each page. |
+| D3 | Platforms | All: Instagram, Facebook Page, LinkedIn company page, YouTube, TikTok, plus Threads (comes with Instagram). Account creation is the owner's step; the agent opens each page. Created 2026-12-09: Facebook Page StationByte (portfolio asset 1519971587861604, connected to @stationbyte), YouTube @stationbyte (UC1Oh6B4vZPvrvIeW3iskqNw), TikTok @stationbyte (renamed from @stationbytellc), Threads @stationbyte. LinkedIn waits for D12. |
 | D4 | Meta portfolio | Use the existing portfolio 675558588299908, rename it "StationByte", and add `@stationbyte` (and the new Page) to it. |
 | D5 | Voice and face | AI voice, no face, for now. |
-| D6 | Volume | 3 posts a week: 1 Reel (cut to Shorts and TikTok), 1 carousel (also a LinkedIn document post), 1 Story. |
+| D6 | Volume | 3 posts a week: 1 Reel (cut to Shorts and TikTok), 1 carousel, 1 Story. LinkedIn has its own track (D12). |
 | D7 | Approval | Every batch goes on a review page; nothing is published or scheduled until the owner approves that batch (same rule as Calenspot). |
 | D8 | Analytics | Google Analytics 4 on stationbyte.com, with consent (see Website). |
 | D9 | Profile | Bio link to `/websites` with UTM; Instagram, Facebook and WhatsApp buttons use the same WhatsApp number as the site. |
 | D10 | Paid | Organic only. No boosting, ads or spend. |
 | D11 | Weekly run | Tuesday 10:00 Madrid (Calenspot runs Monday 10:00 in the same Chrome profile). |
 
+| D12 | LinkedIn (owner, 2026-12-09, proposal awaiting confirmation) | LinkedIn has a different audience from every other platform, so it gets its own track: the software studio for founders and growing teams, not the `/websites` offer. Details in "LinkedIn track". The page is created only after the owner confirms its copy. |
+
 ### Defaults the agent chose (owner may change)
 
 - **How three languages share one account:** the English version is the master. Captions are English, followed by
   a short Spanish and a short Portuguese version after a separator. Burned-in subtitles are English. Platform
   translation is turned on where it exists (Meta Reels translation, YouTube auto dubbing), and YouTube gets ES and
-  PT titles, descriptions and subtitles. LinkedIn posts are English only. Every fourth week the Reel can be a
+  PT titles, descriptions and subtitles. LinkedIn is English only (D12). Every fourth week the Reel can be a
   Spanish or Portuguese master aimed at that market's demo (`/es/websites`, `/pt-br/websites`).
 - **Handle:** `stationbyte` everywhere (`@stationbyte`, `linkedin.com/company/stationbyte`).
 - **Links:** `https://stationbyte.com/websites?utm_source=<platform>&utm_medium=organic-social&utm_campaign=brand-always-on`
@@ -65,6 +67,29 @@ task, review pages, native schedulers) with a lighter content format.
 4. **Tips for local businesses**: Google profile, WhatsApp button, mobile speed, reviews. General advice, no
    invented statistics.
 5. **Studio work** (second theme): Calenspot case study and the studio's services, from `/work` and `/services`.
+
+## LinkedIn track (D12)
+
+- **Audience:** founders, product and operations leads at small and growing companies (US and Europe first) who need
+  software built or rescued: AI features, SaaS platforms, internal tools, web and mobile apps. Not contractors.
+- **Offer:** the studio, as on the home page: "We design, build, and run AI features, SaaS platforms, and web and
+  mobile apps for founders and growing teams, from first prototype to production." `/websites` appears only as a
+  studio case ("how we productised websites for local businesses"), never as the call to action.
+- **Language:** English only.
+- **Pillars:** (1) case studies of what the studio built and runs (Calenspot: booking, reminders, Google Calendar,
+  teams, billing tested end to end), only facts from `/work`; (2) how we build: the 4 stages from `/process`,
+  architecture and stack decisions; (3) AI in real products: practical patterns from `/services/ai-product-engineering`;
+  (4) shipped this week: short build notes with a screenshot or screen recording.
+- **Formats:** document posts (PDF carousels, 6-8 slides, 1080x1350, the strongest organic format on LinkedIn),
+  text + one image, short silent screen recordings with captions. No AI voice needed; no face (D5).
+- **Cadence:** 2 posts a week, separate from the consumer track: Tuesday 09:00 document post, Thursday 09:00 text +
+  image (Madrid). Reviewed in the same weekly batch, in its own section.
+- **Links:** `https://stationbyte.com/<path>?utm_source=linkedin&utm_medium=organic-social&utm_campaign=brand-always-on`
+  to `/work`, `/services/<slug>`, `/process` and `/contact`; never `/websites`.
+- **KPIs:** impressions, followers, page views, link clicks, and `/contact` form messages (Slack
+  #stationbyte-website-contacts) with `utm_source=linkedin`.
+- **Reach:** company pages reach few people on their own. The agent drafts an optional reshare text for the owner's
+  personal profile with each post; posting it is the owner's choice and action.
 
 ## Scope
 

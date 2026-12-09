@@ -130,6 +130,43 @@
         "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp"
       ],
       "status": "open"
+    },
+    {
+      "id": "S-0012",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "all",
+      "summary": "Owner created the accounts from the prefilled forms (2026-12-09): Facebook Page StationByte (portfolio asset 1519971587861604, profile 61597099724030); YouTube channel StationByte @stationbyte (UC1Oh6B4vZPvrvIeW3iskqNw); TikTok renamed @stationbytellc -> @stationbyte (name StationByte, bio set); Threads @stationbyte (public). LinkedIn not created: the owner flagged its audience as different (see next entries). Verified in the StationByte Chrome profile.",
+      "evidence": [
+        "https://www.youtube.com/@stationbyte",
+        "https://www.tiktok.com/@stationbyte",
+        "https://www.threads.com/@stationbyte"
+      ],
+      "status": "done",
+      "supersedes": "S-0011"
+    },
+    {
+      "id": "S-0013",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "facebook",
+      "summary": "Facebook Page StationByte connected to Instagram @stationbyte in Business Suite (Pages > StationByte > Connect assets > Instagram), with Instagram messages allowed in the Business Suite inbox. Meta confirmed 'Instagram connected'.",
+      "evidence": [
+        "https://business.facebook.com/latest/settings/pages?business_id=675558588299908&selected_asset_id=1519971587861604&selected_asset_type=page"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0014",
+      "date": "2026-12-09",
+      "kind": "decision",
+      "platform": "linkedin",
+      "summary": "Owner (2026-12-09): 'the only difference is the linkedin... the public here is complete different for any other kind of social media'. Proposal D12 written into the spec: LinkedIn is a separate studio track (founders and growing teams; AI, SaaS, web and mobile; English only; 2 posts a week, document post Tue 09:00 and text + image Thu 09:00; links to /work, /services, /process, /contact, never /websites). LinkedIn copy in profiles.json rewritten for the studio, cover rebuilt without the local-websites line, sample document-post cover added; review page updated with the track and a decision (studio track / same content / skip; size 0-1 or 2-10). The page is created only after the owner confirms.",
+      "evidence": [
+        "docs/specs/2026-12-09-social-launch.md",
+        "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp"
+      ],
+      "status": "open"
     }
   ]
 }

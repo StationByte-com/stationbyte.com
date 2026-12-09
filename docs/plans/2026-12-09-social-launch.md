@@ -7,7 +7,7 @@ Every provider change gets a ledger entry (`docs/social-ledger/ledger.json`).
 
 - [x] 1. Audit of the Calenspot system and of StationByte's accounts, repo and site; owner decisions D1-D11.
 - [x] 2. Meta: portfolio 675558588299908 renamed "SkedEz" → "StationByte"; `@stationbyte` was already in it (S-0007).
-- [ ] 3. Owner account steps (agent opens each page):
+- [x] 3. Owner account steps (agent opens each page). Done 2026-12-09 except LinkedIn (waits for D12) and YouTube phone verification:
   - create the Facebook Page "StationByte" (category Website designer / Software company);
   - create the YouTube channel "StationByte", handle `@stationbyte` (under contact@stationbyte.com), and verify it
     by phone (Advanced features: custom thumbnails, own audio tracks);

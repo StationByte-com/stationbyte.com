@@ -26,6 +26,8 @@ StationByte's profiles (`stationbyte` on Instagram, Facebook, LinkedIn, YouTube,
   Nothing is published or scheduled until the owner approves that batch, recorded in its `batch.json`. Profile
   settings, the toolkit, renders and the ledger need no approval.
 - English first, with Spanish (Spain) and Portuguese (Brazil). AI voice, no face. Organic only, no spend.
+- LinkedIn is its own track (spec D12): the software studio for founders and growing teams, English only, never
+  the `/websites` offer.
 - Claims only from `src/content/` and the live site; no invented clients, reviews or numbers.
 - The Chrome profile signed in as contact@stationbyte.com also runs Calenspot's accounts: confirm the acting profile
   is `@stationbyte`/StationByte before any change, and never touch `@calenspot` from StationByte work.

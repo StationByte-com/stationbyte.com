@@ -34,14 +34,23 @@
     "instagram_link": "@stationbyte"
   },
   "linkedin": {
+    "track": "studio (D12)",
     "name": "StationByte",
     "url": "linkedin.com/company/stationbyte",
     "industry": "Software Development",
-    "size": "2-10 employees",
+    "size": "0-1 or 2-10 employees (owner to choose)",
     "type": "Privately held",
-    "tagline": "Software studio for AI, SaaS, web and mobile. Websites for local businesses, live in 48 hours.",
-    "about": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps, from first prototype to production.\n\nFor contractors and local businesses we build professional websites with your logo, colors, and photos, live in 48 hours, with no hidden fees, from $29 a month.\n\nStationByte LLC, Newark, Delaware. Founded by Pablo Italo.",
-    "website": "https://stationbyte.com/?utm_source=linkedin&utm_medium=organic-social&utm_campaign=brand-always-on"
+    "tagline": "Software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps.",
+    "about": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, from first prototype to production.\n\nHow we work: discover, design, build, operate. A clickable prototype before production code, weekly releases to a staging link you can open, and we stay on after go-live.\n\nWhat we build and run ourselves: Calenspot, online booking for service businesses, from the database to the reminders.\n\nStationByte LLC · stationbyte.com",
+    "website": "https://stationbyte.com/?utm_source=linkedin&utm_medium=organic-social&utm_campaign=brand-always-on",
+    "specialties": [
+      "AI product engineering",
+      "SaaS platforms",
+      "Web and mobile apps",
+      "Product design",
+      "Next.js",
+      "React Native"
+    ]
   },
   "youtube": {
     "name": "StationByte",

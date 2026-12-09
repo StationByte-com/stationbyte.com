@@ -190,15 +190,16 @@ const add = async (...a) => files.push(path.relative(root, await save(...a)));
 }
 
 // 5. LinkedIn company cover 1128×191 (the logo covers the bottom-left corner on desktop, so text sits right of centre).
+// LinkedIn is the studio track (spec D12): no local-websites offer here.
 {
   const W = 1128;
   const H = 191;
   const body =
     tileField(W, H, 22, { opacity: 0.06 }) +
     `<rect x="300" y="0" width="${W - 300}" height="${H}" fill="${INK}" opacity=".9"/>` +
-    text(MONO, "SOFTWARE STUDIO  ·  WEBSITES FOR LOCAL BUSINESSES", 340, 70, 13, SIGNAL_INK, { tracking: 0.12 }) +
+    text(MONO, "SOFTWARE STUDIO  ·  AI  ·  SAAS  ·  WEB  ·  MOBILE", 340, 70, 13, SIGNAL_INK, { tracking: 0.12 }) +
     text(SEMI, "We build software that ships.", 340, 116, 34, PAPER, { tracking: -0.02 }) +
-    text(REG, "AI products, SaaS, web and mobile apps  ·  stationbyte.com", 340, 150, 15, FOG);
+    text(REG, "For founders and growing teams, from first prototype to production  ·  stationbyte.com", 340, 150, 15, FOG);
   await add("linkedin-cover-1128x191", W, H, body, { format: "jpg" });
 }
 
@@ -276,6 +277,20 @@ const add = async (...a) => files.push(path.relative(root, await save(...a)));
     lines(SEMI, ["Electrician", "website", ["tour", SIGNAL_INK]], 70, 260, 96, PAPER, 1.02, { tracking: -0.03 }) +
     mark(70, 610, 16);
   await add("template-youtube-thumbnail-1280x720", W, H, body, { format: "jpg", composites: [{ input: mac.buf, left: 600, top: 180 }], overlay: chip(616, 196, "EXAMPLE", 16) });
+}
+
+// LinkedIn document post (studio track, D12): cover slide, 1080×1350.
+{
+  const W = 1080;
+  const H = 1350;
+  const steps = [["01", "Discover", "Scope, risks and what done looks like"], ["02", "Design", "A prototype you can tap through"], ["03", "Build", "Weekly releases to a staging link"], ["04", "Operate", "Launch, monitoring, iteration"]];
+  const body =
+    text(MONO, "HOW WE BUILD  ·  STATIONBYTE", 90, 150, 26, SIGNAL_INK, { tracking: 0.12 }) +
+    lines(SEMI, ["From idea to running", ["software in four", FOG], ["stages.", FOG]], 90, 260, 76, PAPER, 1.08, { tracking: -0.03 }) +
+    steps.map(([n, t, d], i) => `<rect x="90" y="${560 + i * 150}" width="900" height="124" rx="22" fill="${GRAPHITE}" stroke="${EDGE}" stroke-width="2"/>` + text(MONO, n, 130, 634 + i * 150, 30, SIGNAL_INK) + text(SEMI, t, 210, 612 + i * 150, 38, PAPER) + text(REG, d, 210, 656 + i * 150, 28, FOG)).join("") +
+    mark(90, 1230, 14) +
+    text(MONO, "SWIPE →", W - 90, 1262, 24, FOG, { tracking: 0.1, align: "end" });
+  await add("linkedin-document-cover-1080x1350", W, H, body);
 }
 
 console.log(files.join("\n"));
