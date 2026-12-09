@@ -10,7 +10,7 @@ import TileGlyph, { glyphs } from "@/components/brand/TileGlyph";
 import { BrowserFrame, PhoneFrame } from "@/components/site/Frames";
 import BookingFlow from "@/components/visuals/BookingFlow";
 import Architecture from "@/components/visuals/Architecture";
-import { appScreens, appShot, calenspot } from "@/content/work";
+import { appScreens, appShot, calenspot, calenspotOffers } from "@/content/work";
 import { absoluteUrl } from "@/content/seo";
 import { loadLocale } from "@/i18n/copy";
 import { localeInfo } from "@/i18n/locales";
@@ -61,6 +61,7 @@ export default async function CalenspotCaseStudy({ params }: PageProps<"/[locale
             applicationCategory: "BusinessApplication",
             operatingSystem: "Web, iOS, iPadOS, Android",
             installUrl: [calenspot.appStore, calenspot.googlePlay],
+            offers: calenspotOffers,
           },
         }}
       />
