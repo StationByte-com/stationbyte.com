@@ -285,12 +285,12 @@
       "date": "2026-12-09",
       "kind": "decision",
       "platform": "linkedin",
-      "summary": "Owner's answer on the LinkedIn page location, relayed from the Calenspot-rebrand session: 'world wide or us'. LinkedIn has no worldwide option, so United States, state Delaware (stationbyte.com/terms: 'a limited liability company organized in Delaware, USA'). LinkedIn's location form requires a City even with 'My organization doesn't have a street address' ticked, and StationByte publishes no city, so nothing was saved (form discarded). Waiting for the owner to name the city to show (for example the registered-office city), or to leave the location empty.",
+      "summary": "Owner's answer on the LinkedIn page location, relayed from the Calenspot-rebrand session: 'world wide or us'. LinkedIn has no worldwide option, so United States, state Delaware (stationbyte.com/terms: 'a limited liability company organized in Delaware, USA'). LinkedIn's location form requires a City even with 'My organization doesn't have a street address' ticked, and StationByte publishes no city, so nothing was saved (form discarded). Waiting for the owner to name the city to show (for example the registered-office city), or to leave the location empty. Owner, 2026-12-09: \"Leave it empty\". The page keeps no location.",
       "evidence": [
         "https://stationbyte.com/terms",
         "https://www.linkedin.com/company/147100976/admin/edit/?editPageActiveTab=locations"
       ],
-      "status": "open"
+      "status": "done"
     }
   ]
 }
