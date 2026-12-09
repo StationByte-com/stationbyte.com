@@ -25,7 +25,7 @@
     ],
     "nextStepBody": "Quelques lignes suffisent pour commencer. Nous répondons sous 48 heures, avec nos questions ou un créneau pour en parler.",
     "readCaseStudy": "Lire l’étude de cas",
-    "visitSkedez": "Visiter skedez.com",
+    "visitCalenspot": "Visiter calenspot.com",
     "aboutStudio": "À propos du studio",
     "tags": {
       "agents": "Agents",
@@ -93,12 +93,12 @@
         "puis faire tourner."
       ],
       "lede": "Nous faisons tourner notre propre produit en production. C’est ce qui guide notre façon de développer pour nos clients.",
-      "cardLabel": "Lire l’étude de cas SkedEz",
-      "desktopAlt": "Page d’accueil de SkedEz : vos clients réservent 24 h/24, 7 j/7. Vous n’avez plus qu’à venir.",
-      "mobileAlt": "SkedEz sur un téléphone : vos clients réservent 24 h/24, 7 j/7. Vous n’avez plus qu’à venir.",
+      "cardLabel": "Lire l’étude de cas Calenspot",
+      "desktopAlt": "Page d’accueil de Calenspot : vos clients réservent 24 h/24, 7 j/7. Vous n’avez plus qu’à venir.",
+      "mobileAlt": "Calenspot sur un téléphone : vos clients réservent 24 h/24, 7 j/7. Vous n’avez plus qu’à venir.",
       "cursor": "Étude de cas",
       "productEyebrow": "Produit maison · En ligne",
-      "productBody": "La réservation en ligne pour les professionnels qui travaillent sur rendez-vous. Les clients réservent n’importe quel créneau libre, les rappels partent tout seuls et, avec les offres payantes, chaque rendez-vous s’ajoute à Google Calendar.",
+      "productBody": "La réservation en ligne pour les professionnels qui travaillent sur rendez-vous. Les clients réservent un créneau libre sur le web ou dans l’application gratuite, les rappels partent tout seuls et une notification prévient le professionnel dès qu’un client réserve.",
       "facts": [
         {
           "k": "Offre",
@@ -109,8 +109,8 @@
           "v": "Zéro commission"
         },
         {
-          "k": "Langues",
-          "v": "Réservation en 6 langues"
+          "k": "Applications",
+          "v": "iPhone, iPad, Android"
         }
       ],
       "clientEyebrow": "Projets clients",
@@ -424,8 +424,8 @@
       ],
       "proof": {
         "label": "Étude de cas",
-        "body": "SkedEz, notre propre plateforme de prise de rendez-vous : comptes et équipes multi-tenant, abonnements Stripe, intégrations Google Calendar et WhatsApp, en production.",
-        "cta": "Lire l’étude de cas SkedEz"
+        "body": "Calenspot, notre propre plateforme de prise de rendez-vous : comptes et équipes multi-tenant, abonnements Stripe, intégrations Google Calendar et WhatsApp, en production.",
+        "cta": "Lire l’étude de cas Calenspot"
       },
       "questions": [
         {
@@ -503,8 +503,8 @@
       ],
       "proof": {
         "label": "Étude de cas",
-        "body": "L’app SkedEz repose sur une seule base de code multiplateforme, pensée d’abord pour le web et prête pour les stores, avec à côté un site vitrine en Next.js.",
-        "cta": "Lire l’étude de cas SkedEz"
+        "body": "Calenspot repose sur une seule base de code multiplateforme : l’application web et les applications iPhone, iPad et Android sur l’App Store et Google Play, avec à côté un site vitrine en Next.js.",
+        "cta": "Lire l’étude de cas Calenspot"
       },
       "questions": [
         {
@@ -601,9 +601,9 @@
       ]
     }
   },
-  "skedez": {
-    "description": "Comment StationByte a conçu et exploite SkedEz, la prise de rendez-vous en ligne : pages de réservation, rappels, Google Calendar, équipes, abonnements.",
-    "summary": "La réservation en ligne pour les professionnels qui travaillent sur rendez-vous. Nous l’avons conçue et développée, et nous la faisons tourner, de la base de données aux rappels.",
+  "calenspot": {
+    "description": "Comment StationByte a conçu et exploite Calenspot, la prise de rendez-vous en ligne : pages de réservation, apps mobiles, rappels, Google Calendar, équipes.",
+    "summary": "La réservation en ligne pour les professionnels qui travaillent sur rendez-vous, sur le web et dans des applications iPhone, iPad et Android. Nous l’avons conçue et développée, et nous la faisons tourner, de la base de données aux rappels.",
     "facts": [
       {
         "k": "Type",
@@ -615,18 +615,18 @@
       },
       {
         "k": "Plateformes",
-        "v": "Application web et pages de réservation"
+        "v": "Web, et applications iPhone, iPad et Android"
       },
       {
         "k": "Statut",
-        "v": "En ligne sur skedez.com"
+        "v": "En ligne sur calenspot.com"
       }
     ],
     "problem": "Salons de coiffure, kinés, coachs sportifs et consultants perdent des heures en allers-retours de messages pour caler un horaire, et à cause des clients qui oublient leur rendez-vous. Beaucoup d’outils de réservation prennent une commission sur chaque rendez-vous ou facturent au nombre de clients. Nous en voulions un qui ne fasse ni l’un ni l’autre, et qu’une entreprise puisse mettre en place seule.",
     "built": [
       {
         "title": "Une page de réservation par entreprise",
-        "body": "Partagée en lien dans une bio, une fiche Google ou un site web. Le client choisit une prestation et n’importe quel créneau libre."
+        "body": "Partagée en lien dans une bio, une fiche Google ou un site web. Le client choisit une prestation et n’importe quel créneau libre, sur le web ou dans l’application Calenspot gratuite."
       },
       {
         "title": "Des rappels qui partent tout seuls",
@@ -650,7 +650,7 @@
       },
       {
         "title": "Offres et facturation",
-        "body": "Offres Free, Pro et Teams, 15 jours d’essai sur les offres payantes, et aucune commission sur les rendez-vous."
+        "body": "Offres Free, Pro et Teams. Chaque compte démarre avec 30 jours tout compris, sans carte bancaire, et aucune commission sur les rendez-vous."
       },
       {
         "title": "Confidentialité intégrée",
@@ -664,7 +664,7 @@
       },
       {
         "title": "Une seule base de code pour l’app",
-        "body": "Une base de code multiplateforme sert l’application web et est prête pour iOS et Android : chaque fonctionnalité n’est développée qu’une fois."
+        "body": "Une base de code multiplateforme sert l’application web et les applications iPhone, iPad et Android : chaque fonctionnalité n’est développée qu’une fois."
       },
       {
         "title": "Autonome dès la première minute",
@@ -675,7 +675,7 @@
       {
         "plan": "Free",
         "price": "0 €",
-        "note": "1 personne, 1 prestation, 10 rendez-vous par mois"
+        "note": "1 personne, prestations illimitées, 30 rendez-vous par mois"
       },
       {
         "plan": "Pro",
@@ -684,10 +684,44 @@
       },
       {
         "plan": "Teams",
-        "price": "14,90 €/mois",
+        "price": "24,90 €/mois",
         "note": "Jusqu’à 20 personnes, chacune avec ses horaires, tout ce qu’inclut l’offre Pro"
       }
-    ]
+    ],
+    "app": {
+      "eyebrow": "Dans votre poche",
+      "title": [
+        "Applications iPhone,",
+        "iPad et Android."
+      ],
+      "body": "L’application Calenspot, gratuite, met les rendez-vous du jour sur le téléphone du professionnel et envoie une notification dès qu’un client réserve. Les clients réservent sur la page web sans rien installer, ou dans la même application s’ils préfèrent.",
+      "points": [
+        "Gratuite à télécharger, incluse dans toutes les offres, Free compris",
+        "Une notification à chaque réservation, modification et annulation",
+        "Clients de passage et réservations par téléphone ajoutés en quelques secondes",
+        "Le même compte, la même offre, la même équipe et les mêmes clients que sur le web"
+      ],
+      "appStore": "Calenspot sur l’App Store",
+      "googlePlay": "Calenspot sur Google Play",
+      "screens": [
+        {
+          "title": "Aujourd’hui",
+          "body": "Le planning du jour avec le prochain client mis en avant, les totaux et un bouton pour un nouveau rendez-vous.",
+          "alt": "Application Calenspot sur un téléphone : le planning du jour avec le prochain client mis en avant"
+        },
+        {
+          "title": "Agenda",
+          "body": "Les rendez-vous du jour sur une frise par membre de l’équipe, avec les vues jour, semaine, mois et liste.",
+          "alt": "Agenda de l’application Calenspot : les rendez-vous du jour sur une frise par membre de l’équipe"
+        },
+        {
+          "title": "Rendez-vous",
+          "body": "Un rendez-vous avec le client, la prestation, le membre de l’équipe et le prix, prêt à être déplacé.",
+          "alt": "Application Calenspot : un rendez-vous avec client, prestation, membre de l’équipe, prix et bouton pour le déplacer"
+        }
+      ],
+      "sample": "Écrans réels de l’application Calenspot, avec des données de démonstration."
+    }
   },
   "contactForm": {
     "formTitle": "Formulaire projet",
@@ -846,7 +880,7 @@
           "text": "Rendez-vous dans une heure chez Studio Lumière."
         }
       ],
-      "poweredBy": "Page de réservation SkedEz"
+      "poweredBy": "Page de réservation Calenspot"
     },
     "dataFlow": {
       "you": "Vous",
@@ -862,9 +896,9 @@
       ]
     },
     "deviceDuo": {
-      "desktopAlt": "Page d’accueil de SkedEz dans un navigateur sur ordinateur",
-      "phoneAlt": "SkedEz sur un téléphone",
-      "live": "En ligne · skedez.com"
+      "desktopAlt": "Page d’accueil de Calenspot dans un navigateur sur ordinateur",
+      "phoneAlt": "L’application Calenspot sur un téléphone, avec les rendez-vous du jour",
+      "live": "En ligne · calenspot.com"
     },
     "stages": {
       "scope": "Périmètre · v1",
@@ -984,8 +1018,8 @@
       "caption": "Illustration · une requête à travers la plateforme"
     },
     "apps": {
-      "desktopAlt": "SkedEz dans un navigateur sur ordinateur",
-      "phoneAlt": "SkedEz sur un téléphone",
+      "desktopAlt": "Calenspot dans un navigateur sur ordinateur",
+      "phoneAlt": "L’application Calenspot sur un téléphone, avec les rendez-vous du jour",
       "shared": "Commun aux deux",
       "items": [
         "Types",
@@ -993,7 +1027,7 @@
         "Validation",
         "Design tokens"
       ],
-      "caption": "SkedEz · une seule base de code, web et mobile"
+      "caption": "Calenspot · une seule base de code, web et mobile"
     },
     "design": {
       "screen": "Écran de réservation",
@@ -1013,9 +1047,9 @@
   },
   "pages": {
     "work": {
-      "title": "Réalisations et étude de cas SkedEz",
-      "description": "Les réalisations de StationByte : SkedEz, notre plateforme de prise de rendez-vous en production, et des projets clients présentés lors d’un appel.",
-      "ogAlt": "SkedEz dans un navigateur sur ordinateur, à côté des mots Construire, puis faire tourner",
+      "title": "Réalisations et étude de cas Calenspot",
+      "description": "Les réalisations de StationByte : Calenspot, notre plateforme de prise de rendez-vous en production, et des projets clients présentés lors d’un appel.",
+      "ogAlt": "Calenspot dans un navigateur sur ordinateur, à côté des mots Construire, puis faire tourner",
       "eyebrow": "Réalisations",
       "heading": [
         "Construire,",
@@ -1027,16 +1061,16 @@
         "proches du vôtre ?"
       ]
     },
-    "skedez": {
-      "title": "Étude de cas SkedEz",
-      "ogAlt": "La page d’accueil de SkedEz à côté des mots L’agenda en pilote automatique",
-      "articleHeadline": "SkedEz : l’agenda en pilote automatique",
+    "calenspot": {
+      "title": "Étude de cas Calenspot",
+      "ogAlt": "La page d’accueil de Calenspot à côté des mots L’agenda en pilote automatique",
+      "articleHeadline": "Calenspot : l’agenda en pilote automatique",
       "eyebrow": "Étude de cas · Produit maison",
       "heading": [
-        "SkedEz : l’agenda",
+        "Calenspot : l’agenda",
         "en pilote automatique."
       ],
-      "disclaimerBold": "SkedEz est notre propre produit, pas un projet client.",
+      "disclaimerBold": "Calenspot est notre propre produit, pas un projet client.",
       "disclaimer": "Nous le montrons parce que c’est le seul produit que nous pouvons ouvrir entièrement : les décisions comme l’application en ligne.",
       "problemEyebrow": "Le problème",
       "problemTitle": [
@@ -1066,12 +1100,13 @@
         "Trois offres,",
         "zéro commission."
       ],
-      "liveNote": "Tarifs tels que publiés sur skedez.com. Les offres payantes commencent par 15 jours d’essai (carte bancaire requise) ; l’offre gratuite ne demande pas de carte.",
-      "seeLive": "Voir SkedEz en ligne sur skedez.com",
+      "liveNote": "Tarifs tels que publiés sur calenspot.com pour l’Espagne, TVA comprise. Chaque compte démarre avec 30 jours tout compris, sans carte bancaire, puis reste gratuit ou passe à Pro ou Teams. Les applications iPhone, iPad et Android sont incluses dans toutes les offres.",
+      "seeLive": "Voir Calenspot en ligne sur calenspot.com",
       "nextStep": [
         "Un projet",
         "dans cet esprit ?"
-      ]
+      ],
+      "formerly": "Jusqu’en novembre 2026, il s’appelait SkedEz, sur skedez.com, qui redirige désormais vers calenspot.com."
     },
     "services": {
       "title": "Services : IA, SaaS, web, mobile et design",
@@ -1148,7 +1183,7 @@
         "Petit studio.",
         "Que des seniors."
       ],
-      "lede": "StationByte LLC est un studio de développement logiciel. Nous concevons, développons et faisons tourner des fonctionnalités IA, des plateformes SaaS et des applications web et mobiles pour les fondateurs et les équipes en croissance, et nous exploitons notre propre produit, <link>SkedEz</link>.",
+      "lede": "StationByte LLC est un studio de développement logiciel. Nous concevons, développons et faisons tourner des fonctionnalités IA, des plateformes SaaS et des applications web et mobiles pour les fondateurs et les équipes en croissance, et nous exploitons notre propre produit, <link>Calenspot</link>.",
       "videoAlt": "Carreaux de céramique blanc cassé empilés en grille dans la lumière matinale d’une fenêtre, un carreau bleu sur la pile la plus haute",
       "figCaption": "Fig. 02 · Lumière du matin, un seul bleu",
       "howEyebrow": "Notre méthode",
@@ -1170,7 +1205,7 @@
       "legalName": "Raison sociale",
       "whatWeDo": "Ce que nous faisons",
       "ourProduct": "Notre produit",
-      "ourProductValue": "<link>SkedEz</link>, la réservation en ligne pour les professionnels qui travaillent sur rendez-vous",
+      "ourProductValue": "<link>Calenspot</link>, la réservation en ligne pour les professionnels qui travaillent sur rendez-vous",
       "contact": "Contact",
       "languages": "Langues"
     },
@@ -1661,17 +1696,17 @@
       "Développement d’applications mobiles",
       "Design produit"
     ],
-    "skedezCategory": "Logiciel de prise de rendez-vous en ligne",
+    "calenspotCategory": "Logiciel de prise de rendez-vous en ligne",
     "areaServed": "Monde entier",
     "whatYouGet": "{title} : ce que vous obtenez"
   },
   "llms": {
-    "about": "StationByte LLC est un petit studio de développement logiciel fondé par Pablo Italo. Il conçoit, développe et exploite des fonctionnalités IA, des plateformes SaaS et des applications web et mobiles pour des fondateurs et des équipes en croissance, et exploite son propre produit, SkedEz (réservation en ligne pour les professionnels qui travaillent sur rendez-vous). Il réalise aussi des sites web pour les commerces locaux, en abonnement mensuel sans frais cachés, plus des options facultatives payées une seule fois. Contact : contact@stationbyte.com. Le studio répond sous 48 heures, dans n’importe laquelle des langues du site.",
+    "about": "StationByte LLC est un petit studio de développement logiciel fondé par Pablo Italo. Il conçoit, développe et exploite des fonctionnalités IA, des plateformes SaaS et des applications web et mobiles pour des fondateurs et des équipes en croissance, et exploite son propre produit, Calenspot (réservation en ligne pour les professionnels qui travaillent sur rendez-vous). Il réalise aussi des sites web pour les commerces locaux, en abonnement mensuel sans frais cachés, plus des options facultatives payées une seule fois. Contact : contact@stationbyte.com. Le studio répond sous 48 heures, dans n’importe laquelle des langues du site.",
     "pages": "Pages",
     "homeLink": "Accueil",
     "home": "ce que fait le studio, réalisations, services, méthode, studio et contact.",
-    "work": "SkedEz, le produit maison du studio, et comment voir des projets proches du vôtre.",
-    "skedez": "le problème, ce qui a été construit, les choix techniques, la stack et les offres en ligne.",
+    "work": "Calenspot, le produit maison du studio, et comment voir des projets proches du vôtre.",
+    "calenspot": "le problème, ce qui a été construit, les choix techniques, la stack et les offres en ligne.",
     "services": "les quatre services et ce que chacun apporte.",
     "process": "cadrage, conception, développement, exploitation ; le rythme hebdomadaire ; les formules de collaboration ; les engagements de travail.",
     "studio": "comment travaille le studio et qui le compose.",
@@ -1691,11 +1726,11 @@
     "fitsWhen": "Pour vous si :",
     "howItWorks": "Comment ça marche :",
     "agreements": "Engagements de travail :",
-    "workHeading": "Réalisations : étude de cas SkedEz",
-    "skedezIntro": "URL : {url}. En ligne sur {live}. SkedEz est le produit maison du studio, pas un projet client.",
+    "workHeading": "Réalisations : étude de cas Calenspot",
+    "calenspotIntro": "URL : {url}. En ligne sur {live}. Calenspot est le produit maison du studio, pas un projet client.",
     "built": "Ce qui a été construit :",
     "notes": "Notes techniques :",
-    "plans": "Offres (telles que publiées sur skedez.com) :",
+    "plans": "Offres (telles que publiées sur calenspot.com) :",
     "clientWork": "Pour les projets clients, le studio présente lors d’un appel les projets les plus proches de celui du prospect.",
     "projects": "Projets que Pablo a dirigés, développés ou auxquels il a contribué (d’après pabloitalo.com) :",
     "stack": "Outils avec lesquels le studio livre : {list}.",

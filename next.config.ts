@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { defaultLocale, locales } from "./src/i18n/locales";
 
 // Typed message keys come from the English source; every other language must match it (npm run i18n:check).
 const withNextIntl = createNextIntlPlugin({ experimental: { createMessagesDeclaration: "./messages/en.json" } });
@@ -15,6 +16,9 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), browsing-topics=()" },
   { key: "Strict-Transport-Security", value: "max-age=63072000" },
 ];
+
+// Prefixed languages, as a path-to-regexp group, for redirects that keep the language: "es|pt-br|…".
+const prefixed = locales.filter((l) => l !== defaultLocale).join("|");
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
@@ -39,6 +43,12 @@ const nextConfig: NextConfig = {
     return [
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
+      // Calenspot was called SkedEz until 2026-11-23: keep old case-study links, screenshots and social cards working.
+      { source: "/work/skedez", destination: "/work/calenspot", permanent: true },
+      { source: `/:locale(${prefixed})/work/skedez`, destination: "/:locale/work/calenspot", permanent: true },
+      { source: "/images/skedez-:shot(desktop|mobile).webp", destination: "/images/calenspot-:shot.webp", permanent: true },
+      { source: "/og/skedez.jpg", destination: "/og/calenspot.jpg", permanent: true },
+      { source: `/og/:locale(${prefixed})/skedez.jpg`, destination: "/og/:locale/calenspot.jpg", permanent: true },
     ];
   },
   async headers() {

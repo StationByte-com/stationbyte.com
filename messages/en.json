@@ -25,7 +25,7 @@
     ],
     "nextStepBody": "A few lines are enough to start. We reply within 48 hours, with questions or a time to talk.",
     "readCaseStudy": "Read the case study",
-    "visitSkedez": "Visit skedez.com",
+    "visitCalenspot": "Visit calenspot.com",
     "aboutStudio": "About the studio",
     "tags": {
       "agents": "Agents",
@@ -93,12 +93,12 @@
         "and run."
       ],
       "lede": "Running our own product in production shapes how we build for clients.",
-      "cardLabel": "Read the SkedEz case study",
-      "desktopAlt": "SkedEz homepage: Clients book you 24/7. You just show up.",
-      "mobileAlt": "SkedEz on a phone: Clients book you 24/7. You just show up.",
+      "cardLabel": "Read the Calenspot case study",
+      "desktopAlt": "Calenspot homepage: Clients book you 24/7. You just show up.",
+      "mobileAlt": "Calenspot on a phone: Clients book you 24/7. You just show up.",
       "cursor": "Case study",
       "productEyebrow": "In-house product · Live",
-      "productBody": "Online booking for service businesses. Clients book any open time, reminders go out automatically, and on paid plans every booking lands in Google Calendar.",
+      "productBody": "Online booking for service businesses. Clients book any open time on the web or in the free app, reminders go out on their own, and a push tells the owner the moment someone books.",
       "facts": [
         {
           "k": "Plan",
@@ -109,8 +109,8 @@
           "v": "No commission"
         },
         {
-          "k": "Languages",
-          "v": "Clients book in 6"
+          "k": "Apps",
+          "v": "iPhone, iPad, Android"
         }
       ],
       "clientEyebrow": "Client work",
@@ -424,8 +424,8 @@
       ],
       "proof": {
         "label": "Case study",
-        "body": "SkedEz, our own booking platform: multi-tenant accounts and teams, Stripe subscriptions, Google Calendar and WhatsApp integrations, in production.",
-        "cta": "Read the SkedEz case study"
+        "body": "Calenspot, our own booking platform: multi-tenant accounts and teams, Stripe subscriptions, Google Calendar and WhatsApp integrations, in production.",
+        "cta": "Read the Calenspot case study"
       },
       "questions": [
         {
@@ -503,8 +503,8 @@
       ],
       "proof": {
         "label": "Case study",
-        "body": "SkedEz’s app is one cross-platform codebase, built for the web first and ready for the app stores, alongside a Next.js marketing site.",
-        "cta": "Read the SkedEz case study"
+        "body": "Calenspot is one cross-platform codebase: the web app plus the iPhone, iPad, and Android apps on the App Store and Google Play, alongside a Next.js marketing site.",
+        "cta": "Read the Calenspot case study"
       },
       "questions": [
         {
@@ -601,9 +601,9 @@
       ]
     }
   },
-  "skedez": {
-    "description": "How StationByte designed, built, and runs SkedEz, online booking for service businesses: booking pages, reminders, Google Calendar, teams, and subscriptions.",
-    "summary": "Online booking for service businesses. We designed, built, and run it, from the database to the reminders.",
+  "calenspot": {
+    "description": "How StationByte designed, built, and runs Calenspot, online booking for service businesses: booking pages, mobile apps, reminders, Google Calendar, and teams.",
+    "summary": "Online booking for service businesses, on the web and in apps for iPhone, iPad, and Android. We designed, built, and run it, from the database to the reminders.",
     "facts": [
       {
         "k": "Type",
@@ -615,18 +615,18 @@
       },
       {
         "k": "Platforms",
-        "v": "Web app and booking pages"
+        "v": "Web, plus iPhone, iPad, and Android apps"
       },
       {
         "k": "Status",
-        "v": "Live at skedez.com"
+        "v": "Live at calenspot.com"
       }
     ],
     "problem": "Hair salons, physical therapists, personal trainers, and consultants lose hours to back-and-forth messages about times, and to clients who forget. Many booking tools take a commission on each booking or charge per client. We wanted one that does neither, and that a business can set up on its own.",
     "built": [
       {
         "title": "A booking page per business",
-        "body": "Shared as a link in a bio, a Google profile, or a website. Clients pick a service and any free time."
+        "body": "Shared as a link in a bio, a Google profile, or a website. Clients pick a service and any free time, on the web or in the free Calenspot app."
       },
       {
         "title": "Reminders that send themselves",
@@ -650,7 +650,7 @@
       },
       {
         "title": "Plans and billing",
-        "body": "Free, Pro, and Teams plans with a 15-day trial on paid plans, no commission on bookings."
+        "body": "Free, Pro, and Teams plans. Every account starts with 30 days of everything, no card, and there’s no commission on bookings."
       },
       {
         "title": "Privacy built in",
@@ -664,7 +664,7 @@
       },
       {
         "title": "One codebase for the app",
-        "body": "One cross-platform codebase serves the web app and is ready for iOS and Android, so a feature is built once."
+        "body": "One cross-platform codebase serves the web app and the iPhone, iPad, and Android apps, so a feature is built once."
       },
       {
         "title": "Self-serve from the first minute",
@@ -675,7 +675,7 @@
       {
         "plan": "Free",
         "price": "€0",
-        "note": "1 person, 1 service, 10 bookings a month"
+        "note": "1 person, unlimited services, 30 bookings a month"
       },
       {
         "plan": "Pro",
@@ -684,10 +684,44 @@
       },
       {
         "plan": "Teams",
-        "price": "€14.90/mo",
+        "price": "€24.90/mo",
         "note": "Up to 20 people, each with their own hours, everything in Pro"
       }
-    ]
+    ],
+    "app": {
+      "eyebrow": "On your phone",
+      "title": [
+        "Apps for iPhone,",
+        "iPad, and Android."
+      ],
+      "body": "The free Calenspot app puts the day’s bookings on the owner’s phone and sends a push the moment a client books. Clients book on the web page with nothing to install, or in the same app if they prefer.",
+      "points": [
+        "Free to download, on every plan including Free",
+        "A push for every booking, change, and cancellation",
+        "Walk-ins and phone bookings added in seconds",
+        "Same account, plan, team, and clients as the web app"
+      ],
+      "appStore": "Calenspot on the App Store",
+      "googlePlay": "Calenspot on Google Play",
+      "screens": [
+        {
+          "title": "Today",
+          "body": "Today’s schedule with the next client marked, the day’s totals, and a button for a new appointment.",
+          "alt": "Calenspot app on a phone: today’s schedule, with the next client marked"
+        },
+        {
+          "title": "Calendar",
+          "body": "The day’s bookings on a timeline for each team member, with day, week, month, and agenda views.",
+          "alt": "Calenspot app calendar: the day’s bookings on a timeline for each team member"
+        },
+        {
+          "title": "Booking",
+          "body": "One booking with the client, service, team member, and price, ready to reschedule.",
+          "alt": "Calenspot app: one booking with the client, service, team member, price, and a Reschedule button"
+        }
+      ],
+      "sample": "Real screens from the Calenspot app, with demo data."
+    }
   },
   "contactForm": {
     "formTitle": "Project form",
@@ -846,7 +880,7 @@
           "text": "See you in an hour at Studio Lumière."
         }
       ],
-      "poweredBy": "Booking page by SkedEz"
+      "poweredBy": "Booking page by Calenspot"
     },
     "dataFlow": {
       "you": "You",
@@ -862,9 +896,9 @@
       ]
     },
     "deviceDuo": {
-      "desktopAlt": "SkedEz homepage in a desktop browser",
-      "phoneAlt": "SkedEz on a phone",
-      "live": "Live · skedez.com"
+      "desktopAlt": "Calenspot homepage in a desktop browser",
+      "phoneAlt": "The Calenspot app on a phone, showing today’s bookings",
+      "live": "Live · calenspot.com"
     },
     "stages": {
       "scope": "Scope · v1",
@@ -984,8 +1018,8 @@
       "caption": "Illustration · one request through the platform"
     },
     "apps": {
-      "desktopAlt": "SkedEz in a desktop browser",
-      "phoneAlt": "SkedEz on a phone",
+      "desktopAlt": "Calenspot in a desktop browser",
+      "phoneAlt": "The Calenspot app on a phone, showing today’s bookings",
       "shared": "Shared by both",
       "items": [
         "Types",
@@ -993,7 +1027,7 @@
         "Validation",
         "Design tokens"
       ],
-      "caption": "SkedEz · one codebase, web and mobile"
+      "caption": "Calenspot · one codebase, web and mobile"
     },
     "design": {
       "screen": "Booking screen",
@@ -1014,8 +1048,8 @@
   "pages": {
     "work": {
       "title": "Work",
-      "description": "Selected work by StationByte: SkedEz, our own booking platform in production, and client projects we walk through on a call.",
-      "ogAlt": "SkedEz on a desktop browser beside the words Products we build and run",
+      "description": "Selected work by StationByte: Calenspot, our own booking platform in production, and client projects we walk through on a call.",
+      "ogAlt": "Calenspot on a desktop browser beside the words Products we build and run",
       "eyebrow": "Selected work",
       "heading": [
         "Products we build",
@@ -1027,16 +1061,16 @@
         "like yours?"
       ]
     },
-    "skedez": {
-      "title": "SkedEz case study",
-      "ogAlt": "The SkedEz homepage beside the words Booking that runs itself",
-      "articleHeadline": "SkedEz: booking that runs itself",
+    "calenspot": {
+      "title": "Calenspot case study",
+      "ogAlt": "The Calenspot homepage beside the words Booking that runs itself",
+      "articleHeadline": "Calenspot: booking that runs itself",
       "eyebrow": "Case study · In-house product",
       "heading": [
-        "SkedEz: booking",
+        "Calenspot: booking",
         "that runs itself."
       ],
-      "disclaimerBold": "SkedEz is our own product, not client work.",
+      "disclaimerBold": "Calenspot is our own product, not client work.",
       "disclaimer": "We show it because it’s the one product we can open up completely: the decisions and the live app.",
       "problemEyebrow": "The problem",
       "problemTitle": [
@@ -1066,12 +1100,13 @@
         "Three plans,",
         "no commission."
       ],
-      "liveNote": "Prices as published on skedez.com. Paid plans start with a 15-day trial (card required); the free plan needs no card.",
-      "seeLive": "See it live at skedez.com",
+      "liveNote": "Prices as published on calenspot.com for Spain, VAT included. Every account starts with 30 days of everything, no card, then stays free or moves to Pro or Teams. The iPhone, iPad, and Android apps are included on every plan.",
+      "seeLive": "See it live at calenspot.com",
       "nextStep": [
         "Building something",
         "like this?"
-      ]
+      ],
+      "formerly": "Until November 2026 it was called SkedEz, at skedez.com, which now redirects to calenspot.com."
     },
     "services": {
       "title": "Services",
@@ -1148,7 +1183,7 @@
         "Small studio.",
         "Senior hands."
       ],
-      "lede": "StationByte LLC is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and we run a product of our own, <link>SkedEz</link>.",
+      "lede": "StationByte LLC is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and we run a product of our own, <link>Calenspot</link>.",
       "videoAlt": "Off-white ceramic tiles stacked in a grid under morning window light, one blue tile on the tallest stack",
       "figCaption": "Fig. 02 · Morning light, one blue",
       "howEyebrow": "How we work",
@@ -1170,7 +1205,7 @@
       "legalName": "Legal name",
       "whatWeDo": "What we do",
       "ourProduct": "Our product",
-      "ourProductValue": "<link>SkedEz</link>, online booking for service businesses",
+      "ourProductValue": "<link>Calenspot</link>, online booking for service businesses",
       "contact": "Contact",
       "languages": "Languages"
     },
@@ -1661,17 +1696,17 @@
       "Mobile app development",
       "Product design"
     ],
-    "skedezCategory": "Online booking software",
+    "calenspotCategory": "Online booking software",
     "areaServed": "Worldwide",
     "whatYouGet": "{title}: what you get"
   },
   "llms": {
-    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, SkedEz (online booking for service businesses). It also builds websites for local businesses, on a monthly plan with no hidden fees, plus optional one-time extras. Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site’s languages.",
+    "about": "StationByte LLC is a small software studio founded by Pablo Italo. It designs, builds, and runs AI features, SaaS platforms, and web and mobile apps for founders and growing teams, and runs its own product, Calenspot (online booking for service businesses). It also builds websites for local businesses, on a monthly plan with no hidden fees, plus optional one-time extras. Contact: contact@stationbyte.com. It replies within 48 hours, in any of this site’s languages.",
     "pages": "Pages",
     "homeLink": "Home",
     "home": "what the studio does, selected work, services, process, studio, and contact.",
-    "work": "SkedEz, the studio’s own product, and how to see work close to yours.",
-    "skedez": "problem, what was built, how it is engineered, stack, and live plans.",
+    "work": "Calenspot, the studio’s own product, and how to see work close to yours.",
+    "calenspot": "problem, what was built, how it is engineered, stack, and live plans.",
     "services": "the four services and what each delivers.",
     "process": "discover, design, build, operate; the weekly rhythm; ways to engage; working agreements.",
     "studio": "how the studio works and who it is.",
@@ -1691,11 +1726,11 @@
     "fitsWhen": "Fits when:",
     "howItWorks": "How it works:",
     "agreements": "Working agreements:",
-    "workHeading": "Work: SkedEz case study",
-    "skedezIntro": "URL: {url}. Live at {live}. SkedEz is the studio’s own product, not client work.",
+    "workHeading": "Work: Calenspot case study",
+    "calenspotIntro": "URL: {url}. Live at {live}. Calenspot is the studio’s own product, not client work.",
     "built": "What was built:",
     "notes": "Engineering notes:",
-    "plans": "Plans (as published on skedez.com):",
+    "plans": "Plans (as published on calenspot.com):",
     "clientWork": "For client work, the studio walks prospective clients through the closest projects on a call.",
     "projects": "Projects Pablo led, built or worked on (from pabloitalo.com):",
     "stack": "Tools the studio ships with: {list}.",

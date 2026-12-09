@@ -1,8 +1,8 @@
 /** The four services. Everything a visitor reads is in messages `services.<slug>`; this is what stays the same in every language. */
 export const services = [
   { slug: "ai-product-engineering", loop: "ai", image: "/images/services/ai.webp", tags: ["OpenAI", "Anthropic", "RAG", "Agents", "Evals"], proofHref: "/studio" },
-  { slug: "saas-platforms", loop: "saas", image: "/images/services/saas.webp", tags: ["Next.js", "Node.js", "PostgreSQL", "Stripe", "AWS"], proofHref: "/work/skedez" },
-  { slug: "web-and-mobile-apps", loop: "apps", image: "/images/services/apps.webp", tags: ["React", "Next.js", "React Native", "Expo"], proofHref: "/work/skedez" },
+  { slug: "saas-platforms", loop: "saas", image: "/images/services/saas.webp", tags: ["Next.js", "Node.js", "PostgreSQL", "Stripe", "AWS"], proofHref: "/work/calenspot" },
+  { slug: "web-and-mobile-apps", loop: "apps", image: "/images/services/apps.webp", tags: ["React", "Next.js", "React Native", "Expo"], proofHref: "/work/calenspot" },
   { slug: "product-design", loop: "design", image: "/images/services/design.webp", tags: ["Figma", "Prototyping", "Design systems"], proofHref: "/work" },
 ] as const;
 

@@ -25,7 +25,7 @@
     ],
     "nextStepBody": "最初は数行で十分です。48時間以内に、質問か打ち合わせの候補日時をお送りします。",
     "readCaseStudy": "事例を読む",
-    "visitSkedez": "skedez.comを見る",
+    "visitCalenspot": "calenspot.comを見る",
     "aboutStudio": "スタジオについて",
     "tags": {
       "agents": "エージェント",
@@ -93,12 +93,12 @@
         "自ら運用する。"
       ],
       "lede": "自社プロダクトを本番で運用している経験を、クライアントの開発にも活かしています。",
-      "cardLabel": "SkedEzの事例を読む",
-      "desktopAlt": "SkedEzのトップページ。見出しは「お客様は24時間いつでも予約。あなたは当日行くだけ。」",
-      "mobileAlt": "スマホで表示したSkedEz。見出しは「お客様は24時間いつでも予約。あなたは当日行くだけ。」",
+      "cardLabel": "Calenspotの事例を読む",
+      "desktopAlt": "Calenspotのトップページ。見出しは「お客様は24時間いつでも予約。あなたは当日行くだけ。」",
+      "mobileAlt": "スマホで表示したCalenspot。見出しは「お客様は24時間いつでも予約。あなたは当日行くだけ。」",
       "cursor": "事例を読む",
       "productEyebrow": "自社プロダクト · 運用中",
-      "productBody": "サービス業向けのオンライン予約。お客様は空いている時間ならいつでも予約でき、リマインダーは自動で届きます。有料プランでは、すべての予約がGoogle カレンダーに入ります。",
+      "productBody": "サービス業向けのオンライン予約。お客様はWebでも無料アプリでも空き時間を予約でき、リマインダーは自動で届きます。予約が入るとすぐにプッシュ通知でお知らせします。",
       "facts": [
         {
           "k": "プラン",
@@ -109,8 +109,8 @@
           "v": "予約手数料なし"
         },
         {
-          "k": "言語",
-          "v": "6言語で予約可能"
+          "k": "アプリ",
+          "v": "iPhone・iPad・Android"
         }
       ],
       "clientEyebrow": "クライアントワーク",
@@ -424,8 +424,8 @@
       ],
       "proof": {
         "label": "事例",
-        "body": "自社の予約プラットフォームSkedEz。マルチテナントのアカウントとチーム、Stripeによるサブスクリプション、Google カレンダーとWhatsAppとの連携を本番で運用しています。",
-        "cta": "SkedEzの事例を読む"
+        "body": "自社の予約プラットフォームCalenspot。マルチテナントのアカウントとチーム、Stripeによるサブスクリプション、Google カレンダーとWhatsAppとの連携を本番で運用しています。",
+        "cta": "Calenspotの事例を読む"
       },
       "questions": [
         {
@@ -503,8 +503,8 @@
       ],
       "proof": {
         "label": "事例",
-        "body": "SkedEzのアプリは、ひとつのクロスプラットフォームのコードベースで構築しています。Webを優先しつつアプリストアにも出せる状態で、Next.jsでつくったマーケティングサイトと並行して動いています。",
-        "cta": "SkedEzの事例を読む"
+        "body": "Calenspotは、ひとつのクロスプラットフォームのコードベースで構築しています。WebアプリとiPhone・iPad・Androidアプリ（App Store・Google Play）を、Next.jsでつくったマーケティングサイトと並行して運用しています。",
+        "cta": "Calenspotの事例を読む"
       },
       "questions": [
         {
@@ -601,9 +601,9 @@
       ]
     }
   },
-  "skedez": {
-    "description": "サービス業向け予約システムSkedEzの開発事例。予約ページ、リマインダー、Google カレンダー連携、チーム、サブスク課金の設計・開発・運用を紹介します。",
-    "summary": "サービス業向けのオンライン予約。データベースからリマインダーまで、設計・開発・運用のすべてを担っています。",
+  "calenspot": {
+    "description": "サービス業向け予約システムCalenspotの開発事例。予約ページ、モバイルアプリ、リマインダー、Google カレンダー連携、チームの設計・開発・運用を紹介します。",
+    "summary": "サービス業向けのオンライン予約。Webに加え、iPhone・iPad・Androidのアプリでも使えます。データベースからリマインダーまで、設計・開発・運用のすべてを担っています。",
     "facts": [
       {
         "k": "種別",
@@ -615,18 +615,18 @@
       },
       {
         "k": "プラットフォーム",
-        "v": "Webアプリと予約ページ"
+        "v": "Web、iPhone・iPad・Androidアプリ"
       },
       {
         "k": "ステータス",
-        "v": "skedez.comで公開中"
+        "v": "calenspot.comで公開中"
       }
     ],
     "problem": "美容室、整体院、パーソナルトレーナー、コンサルタントは、日時調整のやりとりや、予約を忘れるお客様のために、多くの時間を失っています。予約ツールの多くは、予約ごとに手数料を取るか、顧客数に応じて課金します。私たちが目指したのは、そのどちらもせず、事業者が自分だけで設定できるツールです。",
     "built": [
       {
         "title": "事業者ごとの予約ページ",
-        "body": "SNSのプロフィール、Googleのビジネスプロフィール、Webサイトにリンクで掲載。お客様はメニューと空き時間を選ぶだけです。"
+        "body": "SNSのプロフィール、Googleのビジネスプロフィール、Webサイトにリンクで掲載。お客様はWebでも無料のCalenspotアプリでも、メニューと空き時間を選ぶだけです。"
       },
       {
         "title": "自動で届くリマインダー",
@@ -650,7 +650,7 @@
       },
       {
         "title": "プランと課金",
-        "body": "Free、Pro、Teamsの3プラン。有料プランは15日間の無料トライアル付きで、予約手数料はかかりません。"
+        "body": "Free、Pro、Teamsの3プラン。どのアカウントも最初の30日間は全機能を使え、カード登録は不要。予約手数料はかかりません。"
       },
       {
         "title": "プライバシーを標準装備",
@@ -664,7 +664,7 @@
       },
       {
         "title": "アプリはひとつのコードベースで",
-        "body": "ひとつのクロスプラットフォームのコードベースがWebアプリを動かし、iOSとAndroidにも対応できます。機能は一度つくれば済みます。"
+        "body": "ひとつのクロスプラットフォームのコードベースが、WebアプリとiPhone・iPad・Androidアプリを動かしています。機能は一度つくれば済みます。"
       },
       {
         "title": "登録したその場から、自分で使える",
@@ -675,7 +675,7 @@
       {
         "plan": "Free",
         "price": "€0",
-        "note": "1名、1メニュー、月10件まで"
+        "note": "1名、メニュー無制限、月30件まで"
       },
       {
         "plan": "Pro",
@@ -684,10 +684,44 @@
       },
       {
         "plan": "Teams",
-        "price": "€14.90/月",
+        "price": "€24.90/月",
         "note": "最大20名、各自の勤務時間を設定可能、Proの全機能"
       }
-    ]
+    ],
+    "app": {
+      "eyebrow": "スマホでも",
+      "title": [
+        "Calenspotアプリを、",
+        "iPhone・iPad・Androidで。"
+      ],
+      "body": "無料のCalenspotアプリなら、その日の予約をスマホで確認でき、お客様が予約するとすぐにプッシュ通知が届きます。お客様は何もインストールせずにWebページから予約でき、希望すれば同じアプリからも予約できます。",
+      "points": [
+        "無料でダウンロード。Freeを含むすべてのプランで利用可能",
+        "予約・変更・キャンセルのたびにプッシュ通知",
+        "飛び込みや電話の予約も数秒で登録",
+        "Webアプリと同じアカウント、プラン、チーム、顧客"
+      ],
+      "appStore": "App StoreでCalenspotを見る",
+      "googlePlay": "Google PlayでCalenspotを見る",
+      "screens": [
+        {
+          "title": "今日",
+          "body": "次のお客様が分かる今日のスケジュール、当日の集計、新規予約ボタン。",
+          "alt": "スマホで表示したCalenspotアプリ。次のお客様が分かる今日のスケジュール"
+        },
+        {
+          "title": "カレンダー",
+          "body": "スタッフごとのタイムラインで当日の予約を表示。日・週・月・リストの表示に対応。",
+          "alt": "Calenspotアプリのカレンダー。スタッフごとのタイムラインに当日の予約"
+        },
+        {
+          "title": "予約",
+          "body": "お客様、メニュー、担当スタッフ、料金をひと目で確認し、そのまま日時を変更できます。",
+          "alt": "Calenspotアプリの予約詳細。お客様、メニュー、担当スタッフ、料金と日時変更ボタン"
+        }
+      ],
+      "sample": "Calenspotアプリの実際の画面（英語版）で、デモ用データを表示しています。"
+    }
   },
   "contactForm": {
     "formTitle": "ご相談フォーム",
@@ -846,7 +880,7 @@
           "text": "1時間後、Studio Lumièreでお待ちしています。"
         }
       ],
-      "poweredBy": "予約ページ提供：SkedEz"
+      "poweredBy": "予約ページ提供：Calenspot"
     },
     "dataFlow": {
       "you": "あなた",
@@ -862,9 +896,9 @@
       ]
     },
     "deviceDuo": {
-      "desktopAlt": "PCのブラウザで表示したSkedEzのトップページ",
-      "phoneAlt": "スマホで表示したSkedEz",
-      "live": "公開中 · skedez.com"
+      "desktopAlt": "PCのブラウザで表示したCalenspotのトップページ",
+      "phoneAlt": "スマホで表示したCalenspotアプリ。今日の予約一覧",
+      "live": "公開中 · calenspot.com"
     },
     "stages": {
       "scope": "スコープ · v1",
@@ -984,8 +1018,8 @@
       "caption": "イメージ図 · プラットフォームを通るひとつのリクエスト"
     },
     "apps": {
-      "desktopAlt": "PCのブラウザで表示したSkedEz",
-      "phoneAlt": "スマホで表示したSkedEz",
+      "desktopAlt": "PCのブラウザで表示したCalenspot",
+      "phoneAlt": "スマホで表示したCalenspotアプリ。今日の予約一覧",
       "shared": "両方で共有",
       "items": [
         "型",
@@ -993,7 +1027,7 @@
         "バリデーション",
         "デザイントークン"
       ],
-      "caption": "SkedEz · Webとモバイルでひとつのコードベース"
+      "caption": "Calenspot · Webとモバイルでひとつのコードベース"
     },
     "design": {
       "screen": "予約画面",
@@ -1014,8 +1048,8 @@
   "pages": {
     "work": {
       "title": "開発実績",
-      "description": "StationByteの開発実績。本番で運用中の自社予約プラットフォームSkedEzと、打ち合わせでご紹介するクライアントプロジェクトについて。",
-      "ogAlt": "PCのブラウザで表示したSkedEzと、「自らつくり、自ら運用する。」の文字",
+      "description": "StationByteの開発実績。本番で運用中の自社予約プラットフォームCalenspotと、打ち合わせでご紹介するクライアントプロジェクトについて。",
+      "ogAlt": "PCのブラウザで表示したCalenspotと、「自らつくり、自ら運用する。」の文字",
       "eyebrow": "主な実績",
       "heading": [
         "自らつくり、",
@@ -1027,16 +1061,16 @@
         "見てみませんか。"
       ]
     },
-    "skedez": {
-      "title": "SkedEz開発事例",
-      "ogAlt": "SkedEzのトップページと、「自走する予約システム。」の文字",
-      "articleHeadline": "SkedEz：自走する予約システム",
+    "calenspot": {
+      "title": "Calenspot開発事例",
+      "ogAlt": "Calenspotのトップページと、「自走する予約システム。」の文字",
+      "articleHeadline": "Calenspot：自走する予約システム",
       "eyebrow": "事例 · 自社プロダクト",
       "heading": [
-        "SkedEz：",
+        "Calenspot：",
         "自走する予約システム。"
       ],
-      "disclaimerBold": "SkedEzは自社プロダクトであり、クライアントワークではありません。",
+      "disclaimerBold": "Calenspotは自社プロダクトであり、クライアントワークではありません。",
       "disclaimer": "意思決定の過程から稼働中のアプリまで、すべてを公開できる唯一のプロダクトなので、ここで紹介しています。",
       "problemEyebrow": "課題",
       "problemTitle": [
@@ -1066,12 +1100,13 @@
         "3つのプラン。",
         "手数料なし。"
       ],
-      "liveNote": "料金はskedez.comの掲載価格です。有料プランは15日間のトライアルから始まり（カード登録が必要）、無料プランはカード登録不要です。",
-      "seeLive": "skedez.comで実際に見る",
+      "liveNote": "料金はcalenspot.comに掲載されたスペイン向け価格（税込）です。どのアカウントも最初の30日間は全機能をカード登録なしで使え、その後は無料のまま続けるか、ProかTeamsを選べます。iPhone・iPad・Androidアプリはすべてのプランに含まれます。",
+      "seeLive": "calenspot.comで実際に見る",
       "nextStep": [
         "こんなプロダクトを、",
         "お考えですか？"
-      ]
+      ],
+      "formerly": "2026年11月まではSkedEz（skedez.com）という名前で、現在はcalenspot.comに転送されます。"
     },
     "services": {
       "title": "サービス：AI・SaaS・アプリ開発",
@@ -1148,7 +1183,7 @@
         "小さなスタジオ。",
         "つくるのはシニア。"
       ],
-      "lede": "StationByte LLCはソフトウェアスタジオです。スタートアップや成長中の企業のために、AI機能、SaaS、Web・モバイルアプリを設計・開発・運用しています。自社プロダクト<link>SkedEz</link>も運営しています。",
+      "lede": "StationByte LLCはソフトウェアスタジオです。スタートアップや成長中の企業のために、AI機能、SaaS、Web・モバイルアプリを設計・開発・運用しています。自社プロダクト<link>Calenspot</link>も運営しています。",
       "videoAlt": "朝の窓の光の下、グリッド状に積まれたオフホワイトの陶器タイル。いちばん高い山の上に青いタイルが1枚",
       "figCaption": "Fig. 02 · 朝の光と、ひとつの青",
       "howEyebrow": "進め方",
@@ -1170,7 +1205,7 @@
       "legalName": "商号",
       "whatWeDo": "事業内容",
       "ourProduct": "自社プロダクト",
-      "ourProductValue": "<link>SkedEz</link>（サービス業向けオンライン予約）",
+      "ourProductValue": "<link>Calenspot</link>（サービス業向けオンライン予約）",
       "contact": "連絡先",
       "languages": "対応言語"
     },
@@ -1661,17 +1696,17 @@
       "モバイルアプリ開発",
       "プロダクトデザイン"
     ],
-    "skedezCategory": "オンライン予約システム",
+    "calenspotCategory": "オンライン予約システム",
     "areaServed": "全世界",
     "whatYouGet": "{title}：成果物"
   },
   "llms": {
-    "about": "StationByte LLCは、Pablo Italoが創業した小規模なソフトウェアスタジオです。スタートアップや成長中の企業向けに、AI機能、SaaSプラットフォーム、Web・モバイルアプリを設計・開発・運用しています。自社プロダクトとして、サービス業向けオンライン予約のSkedEzも運営しています。また、地域の事業者向けのホームページを、隠れた費用なしの月額プランで制作しています。連絡先：contact@stationbyte.com。本サイトのどの言語でも、48時間以内に返信します。",
+    "about": "StationByte LLCは、Pablo Italoが創業した小規模なソフトウェアスタジオです。スタートアップや成長中の企業向けに、AI機能、SaaSプラットフォーム、Web・モバイルアプリを設計・開発・運用しています。自社プロダクトとして、サービス業向けオンライン予約のCalenspotも運営しています。また、地域の事業者向けのホームページを、隠れた費用なしの月額プランで制作しています。連絡先：contact@stationbyte.com。本サイトのどの言語でも、48時間以内に返信します。",
     "pages": "ページ",
     "homeLink": "ホーム",
     "home": "スタジオの事業内容、主な実績、サービス、進め方、スタジオ紹介、お問い合わせ。",
-    "work": "スタジオの自社プロダクトSkedEzと、自社の案件に近い実績を見る方法。",
-    "skedez": "課題、構築したもの、技術的な設計、技術スタック、公開中のプラン。",
+    "work": "スタジオの自社プロダクトCalenspotと、自社の案件に近い実績を見る方法。",
+    "calenspot": "課題、構築したもの、技術的な設計、技術スタック、公開中のプラン。",
     "services": "4つのサービスと、それぞれの成果物。",
     "process": "ディスカバリー、デザイン、開発、運用。毎週のリズム、契約形態、取り決め。",
     "studio": "スタジオの働き方と、どんなチームか。",
@@ -1691,11 +1726,11 @@
     "fitsWhen": "向いているケース：",
     "howItWorks": "進め方：",
     "agreements": "取り決め：",
-    "workHeading": "実績：SkedEz開発事例",
-    "skedezIntro": "URL：{url}。{live}で公開中です。SkedEzはスタジオの自社プロダクトであり、クライアントワークではありません。",
+    "workHeading": "実績：Calenspot開発事例",
+    "calenspotIntro": "URL：{url}。{live}で公開中です。Calenspotはスタジオの自社プロダクトであり、クライアントワークではありません。",
     "built": "構築したもの：",
     "notes": "技術メモ：",
-    "plans": "プラン（skedez.comの掲載内容）：",
+    "plans": "プラン（calenspot.comの掲載内容）：",
     "clientWork": "クライアントワークについては、検討中の顧客に最も近いプロジェクトを打ち合わせで説明しています。",
     "projects": "Pabloが主導・構築・参加したプロジェクト（pabloitalo.comより）：",
     "stack": "スタジオが使用するツール：{list}。",

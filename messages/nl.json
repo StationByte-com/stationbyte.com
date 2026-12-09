@@ -25,7 +25,7 @@
     ],
     "nextStepBody": "Een paar regels is genoeg om te beginnen. Binnen 48 uur hoor je van ons, met vragen of een voorstel voor een gesprek.",
     "readCaseStudy": "Lees de case",
-    "visitSkedez": "Naar skedez.com",
+    "visitCalenspot": "Naar calenspot.com",
     "aboutStudio": "Over de studio",
     "tags": {
       "agents": "Agents",
@@ -93,12 +93,12 @@
         "bouwen en beheren."
       ],
       "lede": "We draaien ons eigen product in productie. Dat bepaalt hoe we voor klanten bouwen.",
-      "cardLabel": "Lees de SkedEz-case",
-      "desktopAlt": "Homepage van SkedEz met de tekst “Clients book you 24/7. You just show up.”",
-      "mobileAlt": "SkedEz op een telefoon met de tekst “Clients book you 24/7. You just show up.”",
+      "cardLabel": "Lees de Calenspot-case",
+      "desktopAlt": "Homepage van Calenspot met de tekst “Clients book you 24/7. You just show up.”",
+      "mobileAlt": "Calenspot op een telefoon met de tekst “Clients book you 24/7. You just show up.”",
       "cursor": "Case",
       "productEyebrow": "Eigen product · Live",
-      "productBody": "Online afspraken boeken voor dienstverleners. Klanten boeken elk vrij moment, herinneringen gaan vanzelf de deur uit en bij betaalde abonnementen komt elke afspraak in Google Calendar.",
+      "productBody": "Online afspraken boeken voor dienstverleners. Klanten boeken elk vrij moment op het web of in de gratis app, herinneringen gaan vanzelf de deur uit en een pushmelding laat meteen weten dat er geboekt is.",
       "facts": [
         {
           "k": "Abonnement",
@@ -109,8 +109,8 @@
           "v": "Geen commissie"
         },
         {
-          "k": "Talen",
-          "v": "Klanten boeken in 6 talen"
+          "k": "Apps",
+          "v": "iPhone, iPad, Android"
         }
       ],
       "clientEyebrow": "Klantwerk",
@@ -424,8 +424,8 @@
       ],
       "proof": {
         "label": "Case",
-        "body": "SkedEz, ons eigen boekingsplatform: multi-tenant accounts en teams, Stripe-abonnementen, integraties met Google Calendar en WhatsApp, in productie.",
-        "cta": "Lees de SkedEz-case"
+        "body": "Calenspot, ons eigen boekingsplatform: multi-tenant accounts en teams, Stripe-abonnementen, integraties met Google Calendar en WhatsApp, in productie.",
+        "cta": "Lees de Calenspot-case"
       },
       "questions": [
         {
@@ -503,8 +503,8 @@
       ],
       "proof": {
         "label": "Case",
-        "body": "De app van SkedEz is één cross-platform codebase, eerst gebouwd voor het web en klaar voor de app stores, naast een marketingsite in Next.js.",
-        "cta": "Lees de SkedEz-case"
+        "body": "Calenspot is één cross-platform codebase: de webapp en de apps voor iPhone, iPad en Android in de App Store en Google Play, naast een marketingsite in Next.js.",
+        "cta": "Lees de Calenspot-case"
       },
       "questions": [
         {
@@ -601,9 +601,9 @@
       ]
     }
   },
-  "skedez": {
-    "description": "Hoe StationByte SkedEz ontwierp, bouwde en beheert: online boeken voor dienstverleners, met herinneringen, Google Calendar, teams en abonnementen.",
-    "summary": "Online afspraken boeken voor dienstverleners. We hebben het ontworpen en gebouwd, en we beheren het zelf, van de database tot de herinneringen.",
+  "calenspot": {
+    "description": "Hoe StationByte Calenspot ontwierp, bouwde en beheert: online boeken voor dienstverleners, met boekingspagina’s, apps, herinneringen, Google Calendar en teams.",
+    "summary": "Online afspraken boeken voor dienstverleners, op het web en in apps voor iPhone, iPad en Android. We hebben het ontworpen en gebouwd, en we beheren het zelf, van de database tot de herinneringen.",
     "facts": [
       {
         "k": "Type",
@@ -615,18 +615,18 @@
       },
       {
         "k": "Platforms",
-        "v": "Webapp en boekingspagina’s"
+        "v": "Web, plus apps voor iPhone, iPad en Android"
       },
       {
         "k": "Status",
-        "v": "Live op skedez.com"
+        "v": "Live op calenspot.com"
       }
     ],
     "problem": "Kapsalons, fysiotherapeuten, personal trainers en consultants verliezen uren aan heen-en-weerberichten over tijden, en aan klanten die hun afspraak vergeten. Veel boekingstools rekenen commissie per boeking of kosten per klant. Wij wilden er een die geen van beide doet, en die een ondernemer helemaal zelf kan inrichten.",
     "built": [
       {
         "title": "Een boekingspagina per bedrijf",
-        "body": "Te delen als link in je bio, je Google-bedrijfsprofiel of op je website. Klanten kiezen een dienst en elk vrij moment."
+        "body": "Te delen als link in je bio, je Google-bedrijfsprofiel of op je website. Klanten kiezen een dienst en elk vrij moment, op het web of in de gratis Calenspot-app."
       },
       {
         "title": "Herinneringen die zichzelf versturen",
@@ -650,7 +650,7 @@
       },
       {
         "title": "Abonnementen en facturatie",
-        "body": "Free, Pro en Teams, met 15 dagen proefperiode op betaalde abonnementen en geen commissie op boekingen."
+        "body": "Free, Pro en Teams. Elk account begint met 30 dagen alles inbegrepen, zonder creditcard, en er is geen commissie op boekingen."
       },
       {
         "title": "Privacy ingebouwd",
@@ -664,7 +664,7 @@
       },
       {
         "title": "Eén codebase voor de app",
-        "body": "Eén cross-platform codebase draait als webapp en is klaar voor iOS en Android, dus een feature bouwen we maar één keer."
+        "body": "Eén cross-platform codebase draait als webapp en als app voor iPhone, iPad en Android, dus een feature bouwen we maar één keer."
       },
       {
         "title": "Selfservice vanaf de eerste minuut",
@@ -675,7 +675,7 @@
       {
         "plan": "Free",
         "price": "€ 0",
-        "note": "1 persoon, 1 dienst, 10 boekingen per maand"
+        "note": "1 persoon, onbeperkt diensten, 30 boekingen per maand"
       },
       {
         "plan": "Pro",
@@ -684,10 +684,44 @@
       },
       {
         "plan": "Teams",
-        "price": "€ 14,90/mnd",
+        "price": "€ 24,90/mnd",
         "note": "Tot 20 mensen, elk met eigen werktijden, alles uit Pro"
       }
-    ]
+    ],
+    "app": {
+      "eyebrow": "Op je telefoon",
+      "title": [
+        "Apps voor iPhone,",
+        "iPad en Android."
+      ],
+      "body": "De gratis Calenspot-app zet de afspraken van de dag op je telefoon en stuurt een pushmelding zodra een klant boekt. Klanten boeken op de webpagina zonder iets te installeren, of in dezelfde app als ze dat liever willen.",
+      "points": [
+        "Gratis te downloaden, in elk abonnement, ook Free",
+        "Een pushmelding bij elke boeking, wijziging en annulering",
+        "Inlopers en telefonische afspraken in een paar seconden ingevoerd",
+        "Hetzelfde account, abonnement, team en dezelfde klanten als in de webapp"
+      ],
+      "appStore": "Calenspot in de App Store",
+      "googlePlay": "Calenspot in Google Play",
+      "screens": [
+        {
+          "title": "Vandaag",
+          "body": "De planning van vandaag met de volgende klant gemarkeerd, de totalen en een knop voor een nieuwe afspraak.",
+          "alt": "Calenspot-app op een telefoon: de planning van vandaag met de volgende klant gemarkeerd"
+        },
+        {
+          "title": "Agenda",
+          "body": "De afspraken van de dag op een tijdlijn per teamlid, met dag-, week-, maand- en lijstweergave.",
+          "alt": "Agenda in de Calenspot-app: de afspraken van de dag op een tijdlijn per teamlid"
+        },
+        {
+          "title": "Afspraak",
+          "body": "Eén afspraak met klant, dienst, teamlid en prijs, klaar om te verzetten.",
+          "alt": "Calenspot-app: één afspraak met klant, dienst, teamlid, prijs en een knop om te verzetten"
+        }
+      ],
+      "sample": "Echte schermen uit de Calenspot-app (in het Engels), met voorbeelddata."
+    }
   },
   "contactForm": {
     "formTitle": "Projectformulier",
@@ -846,7 +880,7 @@
           "text": "Tot over een uur bij Salon Jordaan."
         }
       ],
-      "poweredBy": "Boekingspagina via SkedEz"
+      "poweredBy": "Boekingspagina via Calenspot"
     },
     "dataFlow": {
       "you": "Jij",
@@ -862,9 +896,9 @@
       ]
     },
     "deviceDuo": {
-      "desktopAlt": "Homepage van SkedEz in een desktopbrowser",
-      "phoneAlt": "SkedEz op een telefoon",
-      "live": "Live · skedez.com"
+      "desktopAlt": "Homepage van Calenspot in een desktopbrowser",
+      "phoneAlt": "De Calenspot-app op een telefoon, met de afspraken van vandaag",
+      "live": "Live · calenspot.com"
     },
     "stages": {
       "scope": "Scope · v1",
@@ -984,8 +1018,8 @@
       "caption": "Illustratie · één request door het platform"
     },
     "apps": {
-      "desktopAlt": "SkedEz in een desktopbrowser",
-      "phoneAlt": "SkedEz op een telefoon",
+      "desktopAlt": "Calenspot in een desktopbrowser",
+      "phoneAlt": "De Calenspot-app op een telefoon, met de afspraken van vandaag",
       "shared": "Gedeeld door beide",
       "items": [
         "Types",
@@ -993,7 +1027,7 @@
         "Validatie",
         "Designtokens"
       ],
-      "caption": "SkedEz · één codebase, web en mobiel"
+      "caption": "Calenspot · één codebase, web en mobiel"
     },
     "design": {
       "screen": "Boekingsscherm",
@@ -1014,8 +1048,8 @@
   "pages": {
     "work": {
       "title": "Ons werk",
-      "description": "Geselecteerd werk van StationByte: SkedEz, ons eigen boekingsplatform in productie, en klantprojecten die we in een call met je doorlopen.",
-      "ogAlt": "SkedEz in een desktopbrowser naast de woorden Producten die we bouwen en beheren",
+      "description": "Geselecteerd werk van StationByte: Calenspot, ons eigen boekingsplatform in productie, en klantprojecten die we in een call met je doorlopen.",
+      "ogAlt": "Calenspot in een desktopbrowser naast de woorden Producten die we bouwen en beheren",
       "eyebrow": "Geselecteerd werk",
       "heading": [
         "Producten die we",
@@ -1027,16 +1061,16 @@
         "het jouwe lijkt?"
       ]
     },
-    "skedez": {
-      "title": "Case SkedEz: online afspraken boeken",
-      "ogAlt": "De homepage van SkedEz naast de woorden Afspraken die zichzelf regelen",
-      "articleHeadline": "SkedEz: afspraken die zichzelf regelen",
+    "calenspot": {
+      "title": "Case Calenspot: online afspraken boeken",
+      "ogAlt": "De homepage van Calenspot naast de woorden Afspraken die zichzelf regelen",
+      "articleHeadline": "Calenspot: afspraken die zichzelf regelen",
       "eyebrow": "Case · Eigen product",
       "heading": [
-        "SkedEz: afspraken",
+        "Calenspot: afspraken",
         "die zichzelf regelen."
       ],
-      "disclaimerBold": "SkedEz is ons eigen product, geen klantwerk.",
+      "disclaimerBold": "Calenspot is ons eigen product, geen klantwerk.",
       "disclaimer": "We laten het zien omdat het het enige product is dat we volledig kunnen openleggen: de beslissingen en de live app.",
       "problemEyebrow": "Het probleem",
       "problemTitle": [
@@ -1066,12 +1100,13 @@
         "Drie abonnementen,",
         "geen commissie."
       ],
-      "liveNote": "Prijzen zoals gepubliceerd op skedez.com. Betaalde abonnementen beginnen met 15 dagen proefperiode (creditcard vereist); voor het gratis abonnement is geen creditcard nodig.",
-      "seeLive": "Bekijk het live op skedez.com",
+      "liveNote": "Prijzen zoals gepubliceerd op calenspot.com voor Spanje, inclusief btw. Elk account begint met 30 dagen alles inbegrepen, zonder creditcard, en blijft daarna gratis of gaat naar Pro of Teams. De apps voor iPhone, iPad en Android zitten in elk abonnement.",
+      "seeLive": "Bekijk het live op calenspot.com",
       "nextStep": [
         "Bouw je iets",
         "vergelijkbaars?"
-      ]
+      ],
+      "formerly": "Tot november 2026 heette het SkedEz, op skedez.com, dat nu doorstuurt naar calenspot.com."
     },
     "services": {
       "title": "Diensten: AI, SaaS, web en apps",
@@ -1148,7 +1183,7 @@
         "Kleine studio.",
         "Senior vakwerk."
       ],
-      "lede": "StationByte LLC is een softwarestudio. We ontwerpen, bouwen en beheren AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en we hebben een eigen product: <link>SkedEz</link>.",
+      "lede": "StationByte LLC is een softwarestudio. We ontwerpen, bouwen en beheren AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en we hebben een eigen product: <link>Calenspot</link>.",
       "videoAlt": "Gebroken witte keramische tegels in een raster gestapeld in ochtendlicht door het raam, één blauwe tegel op de hoogste stapel",
       "figCaption": "Fig. 02 · Ochtendlicht, één blauw",
       "howEyebrow": "Zo werken we",
@@ -1170,7 +1205,7 @@
       "legalName": "Statutaire naam",
       "whatWeDo": "Wat we doen",
       "ourProduct": "Ons product",
-      "ourProductValue": "<link>SkedEz</link>, online afspraken boeken voor dienstverleners",
+      "ourProductValue": "<link>Calenspot</link>, online afspraken boeken voor dienstverleners",
       "contact": "Contact",
       "languages": "Talen"
     },
@@ -1661,17 +1696,17 @@
       "App-ontwikkeling",
       "Productdesign"
     ],
-    "skedezCategory": "Online boekingssoftware",
+    "calenspotCategory": "Online boekingssoftware",
     "areaServed": "Wereldwijd",
     "whatYouGet": "{title}: wat je krijgt"
   },
   "llms": {
-    "about": "StationByte LLC is een kleine softwarestudio, opgericht door Pablo Italo. De studio ontwerpt, bouwt en beheert AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en heeft een eigen product, SkedEz (online afspraken boeken voor dienstverleners). Daarnaast bouwt de studio websites voor lokale bedrijven, met een maandabonnement zonder verborgen kosten, plus optionele extra’s die je eenmalig betaalt. Contact: contact@stationbyte.com. De studio reageert binnen 48 uur, in elke taal van deze site.",
+    "about": "StationByte LLC is een kleine softwarestudio, opgericht door Pablo Italo. De studio ontwerpt, bouwt en beheert AI-functies, SaaS-platforms en web- en mobiele apps voor founders en groeiende teams, en heeft een eigen product, Calenspot (online afspraken boeken voor dienstverleners). Daarnaast bouwt de studio websites voor lokale bedrijven, met een maandabonnement zonder verborgen kosten, plus optionele extra’s die je eenmalig betaalt. Contact: contact@stationbyte.com. De studio reageert binnen 48 uur, in elke taal van deze site.",
     "pages": "Pagina’s",
     "homeLink": "Home",
     "home": "wat de studio doet, geselecteerd werk, diensten, werkwijze, studio en contact.",
-    "work": "SkedEz, het eigen product van de studio, en hoe je werk kunt zien dat op het jouwe lijkt.",
-    "skedez": "probleem, wat er gebouwd is, hoe het technisch in elkaar zit, stack en actuele abonnementen.",
+    "work": "Calenspot, het eigen product van de studio, en hoe je werk kunt zien dat op het jouwe lijkt.",
+    "calenspot": "probleem, wat er gebouwd is, hoe het technisch in elkaar zit, stack en actuele abonnementen.",
     "services": "de vier diensten en wat elk ervan oplevert.",
     "process": "verkennen, ontwerpen, bouwen, beheren; het weekritme; samenwerkingsvormen; werkafspraken.",
     "studio": "hoe de studio werkt en wie erachter zit.",
@@ -1691,11 +1726,11 @@
     "fitsWhen": "Past als:",
     "howItWorks": "Zo werkt het:",
     "agreements": "Werkafspraken:",
-    "workHeading": "Werk: SkedEz-case",
-    "skedezIntro": "URL: {url}. Live op {live}. SkedEz is het eigen product van de studio, geen klantwerk.",
+    "workHeading": "Werk: Calenspot-case",
+    "calenspotIntro": "URL: {url}. Live op {live}. Calenspot is het eigen product van de studio, geen klantwerk.",
     "built": "Wat er gebouwd is:",
     "notes": "Technische notities:",
-    "plans": "Abonnementen (zoals gepubliceerd op skedez.com):",
+    "plans": "Abonnementen (zoals gepubliceerd op calenspot.com):",
     "clientWork": "Voor klantwerk loopt de studio in een call met potentiële klanten de projecten door die het dichtst bij die van hen liggen.",
     "projects": "Projecten die Pablo leidde, bouwde of waaraan hij meewerkte (volgens pabloitalo.com):",
     "stack": "Tools waarmee de studio bouwt: {list}.",

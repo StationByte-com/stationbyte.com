@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/studio">
 }
 
 const productLink = (chunks: React.ReactNode) => (
-  <Link href="/work/skedez" className="text-ink underline decoration-line underline-offset-4 transition-colors hover:decoration-signal">
+  <Link href="/work/calenspot" className="text-ink underline decoration-line underline-offset-4 transition-colors hover:decoration-signal">
     {chunks}
   </Link>
 );
@@ -179,7 +179,7 @@ export default async function StudioPage({ params }: PageProps<"/[locale]/studio
             <dd>
               {t.rich("ourProductValue", {
                 link: (chunks) => (
-                  <Link href="/work/skedez" className="underline decoration-line underline-offset-4 transition-colors hover:decoration-signal">
+                  <Link href="/work/calenspot" className="underline decoration-line underline-offset-4 transition-colors hover:decoration-signal">
                     {chunks}
                   </Link>
                 ),
