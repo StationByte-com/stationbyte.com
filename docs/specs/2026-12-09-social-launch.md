@@ -38,7 +38,9 @@ task, review pages, native schedulers) with a lighter content format.
 | D10 | Paid | Organic only. No boosting, ads or spend. |
 | D11 | Weekly run | Tuesday 10:00 Madrid (Calenspot runs Monday 10:00 in the same Chrome profile). |
 
-| D12 | LinkedIn (owner, 2026-12-09, proposal awaiting confirmation) | LinkedIn has a different audience from every other platform, so it gets its own track: the software studio for founders and growing teams, not the `/websites` offer. Details in "LinkedIn track". The page is created only after the owner confirms its copy. |
+| D12 | LinkedIn (owner, 2026-12-09, confirmed: studio track, company size 0-1) | LinkedIn has a different audience from every other platform, so it gets its own track: the software studio for founders and growing teams, not the `/websites` offer. Details in "LinkedIn track". Confirmed with the kit approval. |
+| D13 | Style (owner, 2026-12-09) | "All posts need to be animated and professional targeting its public preferences. Some publics may prefer something clear and premium, some other something more highlighted." Every post is motion (Reels, animated carousel slides, animated LinkedIn visuals). Local-business track (trades in the US, Spain, Brazil): clear and highlighted: big type, high contrast, signal-blue highlights on prices and promises, quick cuts, captions burned in, one idea per slide. Studio track (LinkedIn): clean and premium: more space, restrained palette, slow eased motion, diagrams and real product footage, no hype. |
+| D14 | Kit and profiles (owner, 2026-12-09) | Brand kit, templates and profile text approved; Instagram category Web Designer; WhatsApp +34697375603 for the site and every profile, and the WhatsApp Business profile rebranded to StationByte; a 6-post starter grid before the first weekly batch. |
 
 ### Defaults the agent chose (owner may change)
 

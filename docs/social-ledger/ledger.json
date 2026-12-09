@@ -167,6 +167,107 @@
         "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp"
       ],
       "status": "open"
+    },
+    {
+      "id": "S-0015",
+      "date": "2026-12-09",
+      "kind": "decision",
+      "platform": "all",
+      "summary": "Owner approved the review page (9 Dec 2026): brand kit, post templates and profile text approved; Instagram category Web Designer; LinkedIn studio track (D12) with size 0-1 employees; a 6-post starter grid before the first weekly batch; WhatsApp +34 697 37 56 03 on the site and every profile, and WhatsApp Business rebranded. Style note recorded as D13: local-business track clear and highlighted, studio track clean and premium, every post animated. D14 records the kit and profile approval.",
+      "evidence": [
+        "docs/specs/2026-12-09-social-launch.md",
+        "marketing/social/profiles/profiles.json",
+        "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0016",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "facebook",
+      "summary": "StationByte Facebook Page: profile picture (avatar-1080), cover (facebook-cover-1640x624), phone +34 697 37 56 03, email contact@stationbyte.com, website /websites with utm_source=facebook, social links Instagram @stationbyte, YouTube @stationbyte, TikTok @stationbyte. Bio and categories were set at creation.",
+      "evidence": [
+        "https://business.facebook.com/latest/home?asset_id=1519971587861604&business_id=675558588299908"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0017",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "instagram",
+      "summary": "@stationbyte: profile photo (avatar-1080), approved 3-line bio, category Web Designer with the label shown. The WhatsApp number is entered in Professional profile but waits for the owner to type the WhatsApp confirmation code. The website link can only be edited in the mobile app (Instagram web says so).",
+      "evidence": [
+        "https://www.instagram.com/stationbyte/"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0018",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "youtube",
+      "summary": "@stationbyte channel (UC1Oh6B4vZPvrvIeW3iskqNw, not the Calenspot channel): banner, picture, watermark, English description, links (Get your website with utm_source=youtube; Instagram), contact email. Published and verified on the public About page. ES/PT description translations and playlists are still to do.",
+      "evidence": [
+        "https://www.youtube.com/@stationbyte/about"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0019",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "threads",
+      "summary": "@stationbyte on Threads: picture, bio (first two lines of the Instagram bio), link 'Get your website' with utm_source=threads. Verified on the public profile.",
+      "evidence": [
+        "https://www.threads.com/@stationbyte"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0020",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "tiktok",
+      "summary": "TikTok @stationbyte already has the picture and approved bio. The web Edit profile has no website field (TikTok gives it to Business accounts or after a follower threshold), so the link waits.",
+      "evidence": [
+        "https://www.tiktok.com/@stationbyte"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0021",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "all",
+      "summary": "WhatsApp Business on +34 697 37 56 03 rebranded on WhatsApp Web: picture (avatar-1080), cover (16:9, youtube-banner), description, websites (stationbyte.com/websites, instagram.com/stationbyte) and email contact@stationbyte.com. The previous personal-brand profile is saved in marketing/social/profiles/whatsapp-business-before-2026-12-09.json. The business name is read-only on the web and must be changed in the phone app (still 'Pablo Italo, Fractional CTO ...').",
+      "evidence": [
+        "marketing/social/profiles/whatsapp-business-before-2026-12-09.json"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0022",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "site",
+      "summary": "Coolify app l4osggs4o00okk44c8kkk00c: NEXT_PUBLIC_WEBSITES_WHATSAPP=34697375603 created (build time and runtime, literal) and the app redeployed (deployment oe56t9totecclvh4svxngsid, same commit a04d4b1), so /websites and demo CTAs open wa.me instead of /contact. Verified after deploy: /websites has 7 and /demos/fontaneria-a/en has 27 wa.me/34697375603 links.",
+      "evidence": [
+        "Coolify deployment oe56t9totecclvh4svxngsid"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0023",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "linkedin",
+      "summary": "LinkedIn company form filled in the Work profile (studio track): name StationByte, linkedin.com/company/stationbyte, website / with utm_source=linkedin, industry Software Development, 0-1 employees, privately held, logo linkedin-logo-400, studio tagline. The authorized-representative checkbox and Create page are left to the owner; about text, cover and specialties follow after creation.",
+      "evidence": [
+        "https://www.linkedin.com/company/setup/new/"
+      ],
+      "status": "open"
     }
   ]
 }

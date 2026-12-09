@@ -1,5 +1,5 @@
 {
-  "status": "awaiting-approval",
+  "status": "approved",
   "note": "Profile copy for every StationByte profile (spec docs/specs/2026-12-09-social-launch.md, D2 English first, D9 links). Profiles show English; es and pt-br are the reference versions used where a platform allows a second language (YouTube) and in caption blocks. Claims from messages/*.json pages.websites and src/content/websites.ts.",
   "handle": "stationbyte",
   "instagram": {
@@ -10,7 +10,7 @@
     "link_title": "Get your website",
     "contact_buttons": [
       "Email: contact@stationbyte.com",
-      "WhatsApp: the site's number (pending owner)"
+      "WhatsApp: +34697375603"
     ],
     "highlights": [
       "Websites",
@@ -38,7 +38,7 @@
     "name": "StationByte",
     "url": "linkedin.com/company/stationbyte",
     "industry": "Software Development",
-    "size": "0-1 or 2-10 employees (owner to choose)",
+    "size": "0-1 employees",
     "type": "Privately held",
     "tagline": "Software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps.",
     "about": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps for founders and growing teams, from first prototype to production.\n\nHow we work: discover, design, build, operate. A clickable prototype before production code, weekly releases to a staging link you can open, and we stay on after go-live.\n\nWhat we build and run ourselves: Calenspot, online booking for service businesses, from the database to the reminders.\n\nStationByte LLC · stationbyte.com",
@@ -82,5 +82,20 @@
   "threads": {
     "bio": "Imported from Instagram",
     "link": "https://stationbyte.com/websites?utm_source=threads&utm_medium=organic-social&utm_campaign=brand-always-on"
+  },
+  "approved": {
+    "date": "2026-12-09",
+    "by": "owner, in chat (pasted review-page summary)",
+    "words": "Brand kit (pictures, covers, highlights): Approve; Post templates (carousel, Reel cover, Story, thumbnail): Approve; Profile text (all platforms): Approve; Instagram category: Web Designer; LinkedIn: Studio track, as above; LinkedIn company size: 0–1 employees; Before the first weekly batch: A 6-post starter grid first; WhatsApp number: +34697375603 (its open in the stationbyte browser. you should also rebrand it.); Notes: all posts need to be animated and professional targeting its public preferences. some publics may prefer something clear and premium, some other something more highlighted, etc. use best approach here.",
+    "review_page": "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp"
+  },
+  "whatsapp": "+34697375603",
+  "whatsapp_business": {
+    "name": "StationByte",
+    "category": "Web Designer / IT Services",
+    "description": "Websites for contractors and local businesses. Live in 48 hours. No hidden fees. From $29/month. Software studio for AI, SaaS, web and mobile apps.",
+    "email": "contact@stationbyte.com",
+    "website": "https://stationbyte.com/websites",
+    "photo": "avatar-1080.png"
   }
 }
