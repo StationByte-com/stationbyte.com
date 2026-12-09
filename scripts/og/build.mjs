@@ -94,8 +94,8 @@ function mark(x, y, tile, color = PAPER) {
 }
 
 const pages = [
-  { file: "work", eyebrow: "SELECTED WORK", title: ["Products we build", "and run."], image: "images/skedez-desktop.webp", fit: "contain-top" },
-  { file: "skedez", eyebrow: "CASE STUDY · SKEDEZ", title: ["Booking that", "runs itself."], image: "images/skedez-desktop.webp", fit: "contain-top" },
+  { file: "work", eyebrow: "SELECTED WORK", title: ["Products we build", "and run."], image: "images/calenspot-desktop.webp", fit: "contain-top" },
+  { file: "calenspot", eyebrow: "CASE STUDY · CALENSPOT", title: ["Booking that", "runs itself."], image: "images/calenspot-desktop.webp", fit: "contain-top" },
   { file: "services", eyebrow: "SERVICES", title: ["What we design,", "build and run."], mosaic: ["ai", "saas", "apps", "design"] },
   { file: "ai-product-engineering", eyebrow: "AI PRODUCT ENGINEERING", title: ["AI features your", "customers rely on."], image: "images/services/ai.webp" },
   { file: "saas-platforms", eyebrow: "SAAS AND PLATFORMS", title: ["SaaS that grows", "without a rewrite."], image: "images/services/saas.webp" },
@@ -148,7 +148,7 @@ function localizedPages(m) {
   const service = (slug) => ({ eyebrow: m.services[slug].title, title: m.services[slug].headline });
   const t = {
     work: { eyebrow: m.pages.work.eyebrow, title: m.pages.work.heading },
-    skedez: { eyebrow: m.pages.skedez.eyebrow, title: m.pages.skedez.heading },
+    calenspot: { eyebrow: m.pages.calenspot.eyebrow, title: m.pages.calenspot.heading },
     services: { eyebrow: m.pages.services.eyebrow, title: m.pages.services.heading },
     "ai-product-engineering": service("ai-product-engineering"),
     "saas-platforms": service("saas-platforms"),

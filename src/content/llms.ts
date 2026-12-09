@@ -1,6 +1,6 @@
 import { founder, services, site, stack } from "./site";
 import { tagLabel } from "./services";
-import { skedez } from "./work";
+import { calenspot } from "./work";
 import { absoluteUrl } from "./seo";
 import { getCopy } from "@/i18n/copy";
 import { defaultLocale, localeInfo, localePath, locales, type Locale } from "@/i18n/locales";
@@ -35,7 +35,7 @@ export async function llmsIndex(locale: Locale) {
     `## ${l.pages}`,
     `- [${l.homeLink}](${u("/")}): ${l.home}`,
     `- [${copy.pages.work.title}](${u("/work")}): ${l.work}`,
-    `- [${copy.pages.skedez.title}](${u("/work/skedez")}): ${l.skedez}`,
+    `- [${copy.pages.calenspot.title}](${u("/work/calenspot")}): ${l.calenspot}`,
     `- [${copy.pages.services.title}](${u("/services")}): ${l.services}`,
     ...services.map((s) => `- [${copy.services[s.slug].title}](${u(`/services/${s.slug}`)}): ${copy.services[s.slug].description}`),
     `- [${copy.pages.websites.title}](${u("/websites")}): ${copy.pages.websites.description}`,
@@ -94,12 +94,16 @@ export async function llmsFull(locale: Locale) {
   copy.process.agreements.forEach((a) => lines.push(`- ${a.title}: ${a.body}`));
 
   h(`## ${l.workHeading}`);
-  lines.push(fill(l.skedezIntro, { url: `<${u("/work/skedez")}>`, live: `<${skedez.url}>` }), "", copy.skedez.problem, "", l.built);
-  copy.skedez.built.forEach((b) => lines.push(`- ${b.title}: ${b.body}`));
+  lines.push(fill(l.calenspotIntro, { url: `<${u("/work/calenspot")}>`, live: `<${calenspot.url}>` }), copy.pages.calenspot.formerly, "", copy.calenspot.problem, "", l.built);
+  copy.calenspot.built.forEach((b) => lines.push(`- ${b.title}: ${b.body}`));
+  const app = copy.calenspot.app;
+  lines.push("", `${app.title.join(" ")} ${app.body}`);
+  app.points.forEach((p) => lines.push(`- ${p}`));
+  lines.push(`- ${app.appStore}: <${calenspot.appStore}>`, `- ${app.googlePlay}: <${calenspot.googlePlay}>`);
   lines.push("", l.notes);
-  copy.skedez.notes.forEach((n) => lines.push(`- ${n.title}: ${n.body}`));
+  copy.calenspot.notes.forEach((n) => lines.push(`- ${n.title}: ${n.body}`));
   lines.push("", l.plans);
-  copy.skedez.pricing.forEach((p) => lines.push(`- ${p.plan}, ${p.price}: ${p.note}`));
+  copy.calenspot.pricing.forEach((p) => lines.push(`- ${p.plan}, ${p.price}: ${p.note}`));
   lines.push("", l.clientWork);
 
   h(`## ${copy.pages.studio.title}`);

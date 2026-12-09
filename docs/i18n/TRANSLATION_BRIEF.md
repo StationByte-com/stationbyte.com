@@ -17,7 +17,7 @@ The goal is **transcreation**: the text a senior copywriter in that market would
 
 ## Never translate
 
-StationByte, StationByte LLC, SkedEz, Pablo Italo, Iluy.ai, Climate4Buildings, AorForms, ElevateAB, Studio Lumière (unless adapting the sample salon), product and tech names (Next.js, React, React Native, Expo, TypeScript, Node.js, PostgreSQL, Stripe, AWS, OpenAI, Anthropic, Shopify, Figma, Google Calendar, Google Meet, Google Play, App Store, WhatsApp, iOS, Android, CSV, CI/CD, REST, API), email addresses, URLs and domains (skedez.com, pabloitalo.com, stationbyte.com), "GDPR Art. 6(1)(b)" style legal references (use the local name of the GDPR where one exists: RGPD in es/fr, GDPR in pt-BR (Brazilians know it by that name), DSGVO in de, AVG in nl, GDPR in it; ja: GDPR (EU一般データ保護規則); ko: GDPR(EU 일반 개인정보 보호법)).
+StationByte, StationByte LLC, Calenspot (one word, only the C capitalised; called SkedEz until November 2026), Pablo Italo, Iluy.ai, Climate4Buildings, AorForms, ElevateAB, Studio Lumière (unless adapting the sample salon), product and tech names (Next.js, React, React Native, Expo, TypeScript, Node.js, PostgreSQL, Stripe, AWS, OpenAI, Anthropic, Shopify, Figma, Google Calendar, Google Meet, Google Play, App Store, WhatsApp, iOS, Android, CSV, CI/CD, REST, API), email addresses, URLs and domains (calenspot.com, pabloitalo.com, stationbyte.com), "GDPR Art. 6(1)(b)" style legal references (use the local name of the GDPR where one exists: RGPD in es/fr, GDPR in pt-BR (Brazilians know it by that name), DSGVO in de, AVG in nl, GDPR in it; ja: GDPR (EU一般データ保護規則); ko: GDPR(EU 일반 개인정보 보호법)).
 
 ## Placeholders, tags and ICU (the build fails if you break these)
 
@@ -37,8 +37,8 @@ StationByte, StationByte LLC, SkedEz, Pablo Italo, Iluy.ai, Climate4Buildings, A
 - `language.change`: the switcher button's accessible label, e.g. "Idioma: {name}. Cambiar de idioma".
 - `pages.privacy.translationNote`: in English this is empty. In your language, write one sentence: "This is a translation for convenience; if it differs from the English version, the English version prevails."
 - `pages.privacy.*`: legal text. Translate **accurately and completely**, in the register of a real privacy policy in that market. Don't add or drop obligations.
-- `skedez.built[5]` ("Six languages") and `visuals.architecture.clients[1].v` refer to **SkedEz's** booking pages (English, Portuguese, Spanish, French, German, Italian). Keep that meaning.
-- `home.work.facts[2].v` ("Clients book in 6") means SkedEz clients can book in 6 languages.
+- `calenspot.built[5]` ("Six languages") and `visuals.architecture.clients[1].v` refer to **Calenspot's** booking pages (English, Portuguese, Spanish, French, German, Italian). Keep that meaning.
+- `home.work.facts[2]` ("Apps: iPhone, iPad, Android") and `calenspot.app` are about the Calenspot apps. They are free and on every plan, and clients can book in them as well as on the web page. The app screenshots exist in en, es, pt-br, fr, de and it; nl, ja and ko show the English screens, so their `calenspot.app.sample` says so.
 - `contactForm.mail.*` builds an email the visitor sends from their own mail app, so write it in your language.
 - `llms.*` is read by AI assistants. Plain, factual language.
 - The studio **replies in every language of the site** ("We reply within 48 hours, in your language"). Keep that promise exactly where English makes it.

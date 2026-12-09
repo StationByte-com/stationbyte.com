@@ -8,7 +8,7 @@ import { useTicker } from "./useTicker";
 const node = (on: boolean) =>
   `flex flex-col gap-1 rounded-2xl border px-4 py-3.5 transition-[border-color,background-color] duration-500 ${on ? "border-ink bg-white" : "border-line bg-paper"}`;
 
-/** The SkedEz system at a glance: the ways in, one API, and what it talks to. A pulse follows one booking through it. */
+/** The Calenspot system at a glance: the ways in, one API, and what it talks to. A pulse follows one booking through it. */
 export default function Architecture() {
   const t = useMessages().visuals.architecture;
   const CLIENTS = t.clients;

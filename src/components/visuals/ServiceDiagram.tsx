@@ -2,7 +2,9 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { BrowserFrame, PhoneFrame } from "@/components/site/Frames";
-import { useMessages, useTranslations } from "next-intl";
+import { appShot } from "@/content/work";
+import type { Locale } from "@/i18n/locales";
+import { useLocale, useMessages, useTranslations } from "next-intl";
 import { useTicker } from "./useTicker";
 
 const ease = [0.16, 1, 0.3, 1] as const;
@@ -144,6 +146,7 @@ function SaasDiagram() {
 /* ------------------------------------------------------------------ Web & mobile: one core, two surfaces */
 function AppsDiagram() {
   const t = useMessages().visuals.apps;
+  const locale = useLocale() as Locale;
   const SHARED = t.items;
   const { ref, tick } = useTicker(1100, 0);
   const lit = tick % SHARED.length;
@@ -152,9 +155,10 @@ function AppsDiagram() {
     <div ref={ref}>
       <div className="relative rounded-[22px] border border-edge bg-graphite p-6 pb-10 md:p-10 md:pb-14">
         <div className="relative pr-[22%]">
-          <BrowserFrame src="/images/skedez-desktop.webp" alt={t.desktopAlt} url="skedez.com" sizes="(min-width: 1024px) 640px, 80vw" />
+          <BrowserFrame src="/images/calenspot-desktop.webp" alt={t.desktopAlt} url="calenspot.com" sizes="(min-width: 1024px) 640px, 80vw" />
           <div className="absolute -bottom-6 right-0 w-[30%] md:-bottom-10">
-            <PhoneFrame src="/images/skedez-mobile.webp" alt={t.phoneAlt} sizes="220px" />
+            {/* The top of the 600 × 1304 app screen on purpose: the full height would make this phone too small to read. */}
+            <PhoneFrame src={appShot(locale, "today")} alt={t.phoneAlt} sizes="220px" aspect="aspect-[390/640]" />
           </div>
         </div>
         <div className="mt-12 flex flex-wrap items-center gap-2.5 md:mt-16">

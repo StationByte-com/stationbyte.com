@@ -92,7 +92,7 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
                 </Link>
               ),
               product: (chunks) => (
-                <Link href="/work/skedez" className={inline}>
+                <Link href="/work/calenspot" className={inline}>
                   {chunks}
                 </Link>
               ),

@@ -10,16 +10,16 @@ import TileGlyph, { glyphs } from "@/components/brand/TileGlyph";
 import { BrowserFrame, PhoneFrame } from "@/components/site/Frames";
 import BookingFlow from "@/components/visuals/BookingFlow";
 import Architecture from "@/components/visuals/Architecture";
-import { skedez } from "@/content/work";
+import { appScreens, appShot, calenspot } from "@/content/work";
 import { absoluteUrl } from "@/content/seo";
 import { loadLocale } from "@/i18n/copy";
 import { localeInfo } from "@/i18n/locales";
 import ClientMessages from "@/i18n/ClientMessages";
 
-export async function generateMetadata({ params }: PageProps<"/[locale]/work/skedez">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/[locale]/work/calenspot">): Promise<Metadata> {
   const { locale, copy } = await loadLocale(params);
-  const p = copy.pages.skedez;
-  return pageMetadata({ locale, title: p.title, description: copy.skedez.description, path: "/work/skedez", og: "skedez", ogAlt: p.ogAlt, type: "article" });
+  const p = copy.pages.calenspot;
+  return pageMetadata({ locale, title: p.title, description: copy.calenspot.description, path: "/work/calenspot", og: "calenspot", ogAlt: p.ogAlt, type: "article" });
 }
 
 const heading = (lines: readonly string[]) => (
@@ -31,10 +31,11 @@ const heading = (lines: readonly string[]) => (
   </h2>
 );
 
-export default async function SkedezCaseStudy({ params }: PageProps<"/[locale]/work/skedez">) {
+export default async function CalenspotCaseStudy({ params }: PageProps<"/[locale]/work/calenspot">) {
   const { locale, copy } = await loadLocale(params);
-  const p = copy.pages.skedez;
-  const k = copy.skedez;
+  const p = copy.pages.calenspot;
+  const k = copy.calenspot;
+  const a = k.app;
   return (
     <ClientMessages locale={locale} copy={copy} visuals={["booking", "architecture"]}>
     <main id="main">
@@ -44,26 +45,34 @@ export default async function SkedezCaseStudy({ params }: PageProps<"/[locale]/w
           "@type": "Article",
           headline: p.articleHeadline,
           description: k.description,
-          url: absoluteUrl(locale, "/work/skedez"),
+          url: absoluteUrl(locale, "/work/calenspot"),
           inLanguage: localeInfo[locale].hreflang,
-          image: "https://stationbyte.com/images/skedez-desktop.webp",
+          image: "https://stationbyte.com/images/calenspot-desktop.webp",
           datePublished: "2026-11-05",
-          dateModified: "2026-11-05",
+          dateModified: "2026-12-09",
           author: { "@id": ids.org },
           publisher: { "@id": ids.org },
           isPartOf: { "@id": ids.site },
-          about: { "@type": "SoftwareApplication", name: "SkedEz", url: skedez.url, applicationCategory: "BusinessApplication" },
+          about: {
+            "@type": "SoftwareApplication",
+            name: calenspot.name,
+            alternateName: calenspot.formerName,
+            url: calenspot.url,
+            applicationCategory: "BusinessApplication",
+            operatingSystem: "Web, iOS, iPadOS, Android",
+            installUrl: [calenspot.appStore, calenspot.googlePlay],
+          },
         }}
       />
       <PageHero
         trail={[{ href: "/work", label: copy.nav.work }]}
-        current={skedez.name}
+        current={calenspot.name}
         eyebrow={p.eyebrow}
         title={p.heading}
         lede={k.summary}
       >
-        <Cta href={skedez.url} arrow="↗" external>
-          {copy.common.visitSkedez}
+        <Cta href={calenspot.url} arrow="↗" external>
+          {copy.common.visitCalenspot}
         </Cta>
       </PageHero>
 
@@ -78,9 +87,9 @@ export default async function SkedezCaseStudy({ params }: PageProps<"/[locale]/w
         </dl>
         <div>
           <BrowserFrame
-            src="/images/skedez-desktop.webp"
+            src="/images/calenspot-desktop.webp"
             alt={copy.home.work.desktopAlt}
-            url="skedez.com"
+            url="calenspot.com"
             sizes="(min-width: 1440px) 1312px, 92vw"
             priority
           />
@@ -88,7 +97,7 @@ export default async function SkedezCaseStudy({ params }: PageProps<"/[locale]/w
         <p data-reveal className="flex items-start gap-3 rounded-2xl border border-line bg-white p-5 text-[15px] text-steel">
           <span aria-hidden="true" className="mt-1.5 size-2.5 shrink-0 rounded-[3px] bg-signal" />
           <span>
-            <b className="font-medium text-ink">{p.disclaimerBold}</b> {p.disclaimer}
+            <b className="font-medium text-ink">{p.disclaimerBold}</b> {p.disclaimer} {p.formerly}
           </span>
         </p>
       </section>
@@ -139,10 +148,54 @@ export default async function SkedezCaseStudy({ params }: PageProps<"/[locale]/w
         </div>
       </section>
 
+      {/* The apps: real screens from the iPhone, iPad and Android app */}
+      <section className="border-b border-line">
+        <div className="shell flex flex-col gap-14 py-28 md:py-32">
+          <div className="flex flex-wrap items-end justify-between gap-10">
+            <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5">
+              <div data-reveal><Eyebrow className="text-steel">{a.eyebrow}</Eyebrow></div>
+              {heading(a.title)}
+            </div>
+            <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-6">
+              <p data-reveal className="text-[clamp(18px,1.6vw,22px)] leading-normal text-steel">{a.body}</p>
+              <ul data-reveal className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
+                {a.points.map((point) => (
+                  <li key={point} className="flex items-start gap-3 text-[15px]">
+                    <span aria-hidden="true" className="mt-[7px] size-2 shrink-0 rounded-[2px] bg-signal" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <div data-reveal className="flex flex-wrap items-center gap-6">
+                <Cta href={calenspot.appStore} variant="link" arrow="↗" external>{a.appStore}</Cta>
+                <Cta href={calenspot.googlePlay} variant="link" arrow="↗" external>{a.googlePlay}</Cta>
+              </div>
+            </div>
+          </div>
+          <ul className="mx-[calc(-1*clamp(16px,4.5vw,64px))] flex snap-x snap-mandatory gap-5 overflow-x-auto overflow-y-hidden px-[clamp(16px,4.5vw,64px)] pb-4 md:mx-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:px-0 md:pb-0">
+            {appScreens.map((screen, i) => (
+              <li
+                key={screen}
+                data-reveal
+                style={{ "--reveal-delay": `${i * 90}ms` } as React.CSSProperties}
+                className="flex w-[72%] shrink-0 snap-center flex-col gap-5 sm:w-[44%] md:w-auto"
+              >
+                <PhoneFrame src={appShot(locale, screen)} alt={a.screens[i].alt} aspect="aspect-[600/1304]" sizes="(min-width: 768px) 30vw, 72vw" className="mx-auto w-full max-w-[320px]" />
+                <div className="mx-auto flex w-full max-w-[320px] flex-col gap-1.5">
+                  <h3 className="text-[19px] font-semibold tracking-[-0.03em]">{a.screens[i].title}</h3>
+                  <p className="text-[15px] text-steel">{a.screens[i].body}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p data-reveal className="text-[13px] text-steel">{a.sample}</p>
+        </div>
+      </section>
+
       {/* How: phone + engineering notes */}
       <section className="shell flex flex-wrap items-center gap-16 py-28 md:py-32">
         <div data-reveal className="relative mx-auto w-full max-w-[340px] flex-[0_1_340px]">
-          <PhoneFrame src="/images/skedez-mobile.webp" alt={copy.home.work.mobileAlt} sizes="340px" />
+          <PhoneFrame src="/images/calenspot-mobile.webp" alt={copy.home.work.mobileAlt} sizes="340px" />
         </div>
         <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-10">
           <div className="flex flex-col gap-5">
@@ -205,7 +258,7 @@ export default async function SkedezCaseStudy({ params }: PageProps<"/[locale]/w
           ))}
         </ul>
         <div data-reveal>
-          <Cta href={skedez.url} variant="link" arrow="↗" external>
+          <Cta href={calenspot.url} variant="link" arrow="↗" external>
             {p.seeLive}
           </Cta>
         </div>

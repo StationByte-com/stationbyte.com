@@ -55,7 +55,7 @@ export default function Work({ intro = true }: { intro?: boolean }) {
             initial="hidden"
             whileInView="shown"
             viewport={{ once: true, amount: 0.3 }}
-            href="/work/skedez"
+            href="/work/calenspot"
             aria-label={t.cardLabel}
             className="group relative min-w-0 flex-[999_1_560px] cursor-none overflow-hidden rounded-2xl border border-edge bg-ink"
             onPointerMove={(e) => {
@@ -76,7 +76,7 @@ export default function Work({ intro = true }: { intro?: boolean }) {
               className="relative hidden aspect-[1440/756] sm:block"
             >
               <Image
-                src="/images/skedez-desktop.webp"
+                src="/images/calenspot-desktop.webp"
                 alt={t.desktopAlt}
                 fill
                 sizes="(min-width: 1440px) 820px, 60vw"
@@ -85,7 +85,7 @@ export default function Work({ intro = true }: { intro?: boolean }) {
             </motion.div>
             <div className="relative aspect-[390/640] sm:hidden">
               <Image
-                src="/images/skedez-mobile.webp"
+                src="/images/calenspot-mobile.webp"
                 alt={t.mobileAlt}
                 fill
                 sizes="100vw"
@@ -103,7 +103,7 @@ export default function Work({ intro = true }: { intro?: boolean }) {
 
           <div className="flex min-w-0 flex-[1_1_320px] flex-col gap-5 px-2 pb-4 md:p-0">
             <Eyebrow className="text-signal-ink">{t.productEyebrow}</Eyebrow>
-            <Heading className="text-5xl font-semibold tracking-[-0.04em]">SkedEz</Heading>
+            <Heading className="text-5xl font-semibold tracking-[-0.04em]">Calenspot</Heading>
             <p className="text-fog">
               {t.productBody}
             </p>
@@ -116,9 +116,9 @@ export default function Work({ intro = true }: { intro?: boolean }) {
               ))}
             </dl>
             <div className="flex flex-wrap items-center gap-5">
-              <Cta href="/work/skedez" variant="light">{common.readCaseStudy}</Cta>
-              <Cta href="https://skedez.com" variant="link" arrow="↗" external className="hover:!text-signal-ink">
-                {common.visitSkedez}
+              <Cta href="/work/calenspot" variant="light">{common.readCaseStudy}</Cta>
+              <Cta href="https://calenspot.com" variant="link" arrow="↗" external className="hover:!text-signal-ink">
+                {common.visitCalenspot}
               </Cta>
             </div>
           </div>

@@ -44,8 +44,8 @@ export default async function Footer({ locale }: { locale: Locale }) {
             </div>
             <div className="flex flex-col gap-2.5">
               <p className="eyebrow text-[11px] text-fog/80">{t("footer.products")}</p>
-              <a href="https://skedez.com" target="_blank" rel="noopener" className={linkClass}>
-                SkedEz ↗
+              <a href="https://calenspot.com" target="_blank" rel="noopener" className={linkClass}>
+                Calenspot ↗
               </a>
               <p className="eyebrow mt-6 text-[11px] text-fog/80">{t("footer.contact")}</p>
               <a href={`mailto:${site.email}`} className={linkClass}>

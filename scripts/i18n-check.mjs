@@ -20,7 +20,7 @@ const all = [...localesSource.match(/export const locales = \[([^\]]+)\]/)[1].ma
 const wanted = process.argv.slice(2).length ? process.argv.slice(2) : all;
 
 // Strings that are legitimately identical in every language: names, numbers, symbols.
-const SAME_OK = /^(StationByte.*|SkedEz.*|Pablo Italo|Studio Lumière|API|REST|Webhooks|Auth|PostgreSQL|Studio|Design|Prototype|Email|WhatsApp|Pro|Free|Teams|Balayage|SL|Figma|Google Calendar|Google Meet|Design systems|Design tokens|Web app|.{0,3})$/;
+const SAME_OK = /^(StationByte.*|Calenspot.*|Pablo Italo|Studio Lumière|API|REST|Webhooks|Auth|PostgreSQL|Studio|Design|Prototype|Email|WhatsApp|Pro|Free|Teams|Balayage|SL|Figma|Google Calendar|Google Meet|Design systems|Design tokens|Web app|.{0,3})$/;
 // English strings allowed to be empty (filled only in other languages).
 const EMPTY_IN_EN = new Set(["pages.privacy.translationNote", "pages.terms.translationNote"]);
 

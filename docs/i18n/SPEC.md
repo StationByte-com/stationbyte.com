@@ -9,7 +9,7 @@ UI design (Claude Design canvas): https://claude.ai/artifact/Sua9KamyaHPpubLk83y
 
 Serve every page of stationbyte.com in nine languages, each written the way a native speaker in that market would write it, so the studio can rank, be cited by AI assistants and convert in each market. English stays the default and keeps every URL it has today.
 
-**Out of scope for this change:** per-country pricing and legal entities, translated SkedEz screenshots, a translation management system (TMS) UI. The format chosen below plugs into Crowdin, Tolgee, Weblate or Lokalise later without code changes.
+**Out of scope for this change:** per-country pricing and legal entities, translated Calenspot screenshots, a translation management system (TMS) UI. The format chosen below plugs into Crowdin, Tolgee, Weblate or Lokalise later without code changes.
 
 ## 2. Locales
 
@@ -95,7 +95,7 @@ Data stays in TypeScript: slugs, images, loops, hrefs, tags, stats and stack nam
 |---|---|
 | `site.ts` | title, description, `replyTime`, `nav` labels, `nowBuilding`, `process` (4 stages × 6 fields), `rhythm`, `engagements`, `agreements`, `principles`, founder role, bio, stat labels and project notes |
 | `services.ts` | 4 services × (title, body, metaTitle, description, headline, image alt, diagram heading, problem, 6 deliverables, 4 approach steps, proof, 3 FAQs) |
-| `work.ts` | SkedEz description, summary, facts, problem, built ×8, notes ×3, pricing notes. Prices stay in € as published on skedez.com |
+| `work.ts` | Calenspot description, summary, facts, problem, built ×8, notes ×3, pricing notes. Prices stay in € as published on calenspot.com |
 | `contact.ts` | `kinds` and `budgets` become **stable ids** (`ai`, `saas`, `apps`, `design`, `unsure`; `lt15`, `15-50`, `50-150`, `gt150`, `unsure`) with translated labels. The server action validates ids, so validation no longer depends on English text |
 | `schema.ts` | Becomes functions of the locale (§7.4) |
 | `llms.ts` | Becomes functions of the locale (§7.3) |
@@ -106,7 +106,7 @@ Data stays in TypeScript: slugs, images, loops, hrefs, tags, stats and stack nam
 | File | Notes |
 |---|---|
 | `page.tsx` (home) | Marquee label |
-| `work/page.tsx`, `work/skedez/page.tsx` | Hero, every heading, notes, Article JSON-LD headline, image alts |
+| `work/page.tsx`, `work/calenspot/page.tsx` | Hero, every heading, notes, Article JSON-LD headline, image alts |
 | `services/page.tsx`, `services/[slug]/page.tsx` | Hero, section headings, "Service 0n" eyebrow (ICU), `generateStaticParams` per locale (and per localized slug) |
 | `process/page.tsx` | Hero, "Stage 0n", headings, figure caption |
 | `studio/page.tsx` | Hero with an inline link (`t.rich`), principle notes, company facts, figure caption, portrait alt |
@@ -176,7 +176,7 @@ Data stays in TypeScript: slugs, images, loops, hrefs, tags, stats and stack nam
 ## 8. Translation method ("native, not translated")
 
 1. **English source freeze:** `messages/en.json` is extracted first, and the English site must look identical to today. That is a regression check.
-2. **Per-language brief:** register (§2), a glossary of terms kept in English (StationByte, SkedEz, product names, "SaaS", "AI/IA/KI"), brand metaphors to *adapt* rather than translate ("the open slot", "eight tiles, one open slot", "senior hands"), and SEO phrases per market.
+2. **Per-language brief:** register (§2), a glossary of terms kept in English (StationByte, Calenspot, product names, "SaaS", "AI/IA/KI"), brand metaphors to *adapt* rather than translate ("the open slot", "eight tiles, one open slot", "senior hands"), and SEO phrases per market.
 3. **Transcreation:** one specialist pass per language, run in parallel. Headlines and CTAs are rewritten as native copy (see the canvas: "Wir bauen Software, die live geht.", "リリースまで、つくりきる。"), with numbers, dates, currency and punctuation in local conventions.
 4. **Independent review pass** per language: a second reviewer checks fluency, consistency with the glossary, terms that read as machine translation, and legal accuracy on the privacy page.
 5. **Recommended before launch:** a human native read-through of at least `de`, `fr` and `ja` (the most demanding markets). I'll export a review sheet per language.

@@ -25,7 +25,7 @@
     ],
     "nextStepBody": "Poucas linhas já bastam para começar. Respondemos em até 48 horas, com perguntas ou um horário para conversar.",
     "readCaseStudy": "Ler o case",
-    "visitSkedez": "Acessar skedez.com",
+    "visitCalenspot": "Acessar calenspot.com",
     "aboutStudio": "Sobre o estúdio",
     "tags": {
       "agents": "Agentes",
@@ -93,12 +93,12 @@
         "e operamos."
       ],
       "lede": "Ter um produto próprio no ar muda o jeito como construímos para os nossos clientes.",
-      "cardLabel": "Ler o case do SkedEz",
-      "desktopAlt": "Página inicial do SkedEz: seus clientes agendam 24/7. Você só precisa aparecer.",
-      "mobileAlt": "SkedEz no celular: seus clientes agendam 24/7. Você só precisa aparecer.",
+      "cardLabel": "Ler o case do Calenspot",
+      "desktopAlt": "Página inicial do Calenspot: seus clientes agendam 24/7. Você só precisa aparecer.",
+      "mobileAlt": "Calenspot no celular: seus clientes agendam 24/7. Você só precisa aparecer.",
       "cursor": "Case",
       "productEyebrow": "Produto próprio · No ar",
-      "productBody": "Agendamento online para negócios de serviços. O cliente reserva qualquer horário livre, os lembretes saem sozinhos e, nos planos pagos, cada agendamento cai direto no Google Calendar.",
+      "productBody": "Agendamento online para negócios de serviços. O cliente reserva qualquer horário livre na web ou no app gratuito, os lembretes saem sozinhos e uma notificação avisa o negócio assim que alguém agenda.",
       "facts": [
         {
           "k": "Plano",
@@ -109,8 +109,8 @@
           "v": "Sem comissão"
         },
         {
-          "k": "Idiomas",
-          "v": "Agendamento em 6"
+          "k": "Apps",
+          "v": "iPhone, iPad e Android"
         }
       ],
       "clientEyebrow": "Projetos para clientes",
@@ -424,8 +424,8 @@
       ],
       "proof": {
         "label": "Case",
-        "body": "SkedEz, nossa própria plataforma de agendamento: contas e times multi-tenant, assinaturas no Stripe e integrações com Google Calendar e WhatsApp, em produção.",
-        "cta": "Ler o case do SkedEz"
+        "body": "Calenspot, nossa própria plataforma de agendamento: contas e times multi-tenant, assinaturas no Stripe e integrações com Google Calendar e WhatsApp, em produção.",
+        "cta": "Ler o case do Calenspot"
       },
       "questions": [
         {
@@ -503,8 +503,8 @@
       ],
       "proof": {
         "label": "Case",
-        "body": "O app do SkedEz tem um único código multiplataforma, feito primeiro para a web e pronto para as lojas de apps, ao lado de um site institucional em Next.js.",
-        "cta": "Ler o case do SkedEz"
+        "body": "O Calenspot tem um único código multiplataforma: o app web e os apps para iPhone, iPad e Android na App Store e no Google Play, ao lado de um site institucional em Next.js.",
+        "cta": "Ler o case do Calenspot"
       },
       "questions": [
         {
@@ -601,9 +601,9 @@
       ]
     }
   },
-  "skedez": {
-    "description": "Como criamos e operamos o SkedEz, agendamento online para negócios de serviços: página de agendamento, lembretes, Google Calendar, equipes e assinaturas.",
-    "summary": "Agendamento online para negócios de serviços. Projetamos, desenvolvemos e operamos tudo, do banco de dados aos lembretes.",
+  "calenspot": {
+    "description": "Como criamos e operamos o Calenspot, agendamento online para negócios: página de agendamento, apps para celular, lembretes, Google Calendar e equipes.",
+    "summary": "Agendamento online para negócios de serviços, na web e em apps para iPhone, iPad e Android. Projetamos, desenvolvemos e operamos tudo, do banco de dados aos lembretes.",
     "facts": [
       {
         "k": "Tipo",
@@ -615,18 +615,18 @@
       },
       {
         "k": "Plataformas",
-        "v": "App web e páginas de agendamento"
+        "v": "Web e apps para iPhone, iPad e Android"
       },
       {
         "k": "Status",
-        "v": "No ar em skedez.com"
+        "v": "No ar em calenspot.com"
       }
     ],
     "problem": "Salões de beleza, fisioterapeutas, personal trainers e consultores perdem horas no vai e vem de mensagens para marcar horário e com clientes que esquecem o compromisso. Muitas ferramentas de agendamento cobram comissão por agendamento ou por cliente. Queríamos uma que não fizesse nenhuma das duas coisas e que o próprio negócio conseguisse configurar sozinho.",
     "built": [
       {
         "title": "Uma página de agendamento por negócio",
-        "body": "Compartilhada como link na bio, no perfil do Google ou no site. O cliente escolhe um serviço e qualquer horário livre."
+        "body": "Compartilhada como link na bio, no perfil do Google ou no site. O cliente escolhe um serviço e qualquer horário livre, na web ou no app gratuito do Calenspot."
       },
       {
         "title": "Lembretes que saem sozinhos",
@@ -650,7 +650,7 @@
       },
       {
         "title": "Planos e cobrança",
-        "body": "Planos Free, Pro e Teams, com 15 dias de teste nos planos pagos e sem comissão sobre os agendamentos."
+        "body": "Planos Free, Pro e Teams. Toda conta começa com 30 dias com tudo incluído e sem cartão, e não há comissão sobre os agendamentos."
       },
       {
         "title": "Privacidade de fábrica",
@@ -664,7 +664,7 @@
       },
       {
         "title": "Um só código para o app",
-        "body": "Um único código multiplataforma atende o app web e já está pronto para iOS e Android, então cada funcionalidade é construída uma vez só."
+        "body": "Um único código multiplataforma atende o app web e os apps para iPhone, iPad e Android, então cada funcionalidade é construída uma vez só."
       },
       {
         "title": "Self-service desde o primeiro minuto",
@@ -675,7 +675,7 @@
       {
         "plan": "Free",
         "price": "€ 0",
-        "note": "1 pessoa, 1 serviço, 10 agendamentos por mês"
+        "note": "1 pessoa, serviços ilimitados, 30 agendamentos por mês"
       },
       {
         "plan": "Pro",
@@ -684,10 +684,44 @@
       },
       {
         "plan": "Teams",
-        "price": "€ 14,90/mês",
+        "price": "€ 24,90/mês",
         "note": "Até 20 pessoas, cada uma com seus horários, e tudo do Pro"
       }
-    ]
+    ],
+    "app": {
+      "eyebrow": "No seu celular",
+      "title": [
+        "Apps para iPhone,",
+        "iPad e Android."
+      ],
+      "body": "O app gratuito do Calenspot coloca os agendamentos do dia no celular do negócio e manda uma notificação assim que um cliente agenda. O cliente agenda na página web sem instalar nada, ou no mesmo app, se preferir.",
+      "points": [
+        "Download gratuito, em todos os planos, inclusive no Free",
+        "Uma notificação para cada agendamento, mudança e cancelamento",
+        "Encaixes e agendamentos por telefone, lançados em segundos",
+        "A mesma conta, plano, equipe e clientes do app web"
+      ],
+      "appStore": "Calenspot na App Store",
+      "googlePlay": "Calenspot no Google Play",
+      "screens": [
+        {
+          "title": "Hoje",
+          "body": "A agenda do dia com o próximo cliente destacado, os totais e um botão para novo agendamento.",
+          "alt": "App do Calenspot no celular: a agenda de hoje com o próximo cliente destacado"
+        },
+        {
+          "title": "Agenda",
+          "body": "Os agendamentos do dia em uma linha do tempo por profissional, com visões de dia, semana, mês e lista.",
+          "alt": "Agenda do app do Calenspot: os agendamentos do dia em uma linha do tempo por profissional"
+        },
+        {
+          "title": "Agendamento",
+          "body": "Um agendamento com cliente, serviço, profissional e preço, pronto para remarcar.",
+          "alt": "App do Calenspot: um agendamento com cliente, serviço, profissional, preço e botão para remarcar"
+        }
+      ],
+      "sample": "Telas reais do app do Calenspot, com dados ilustrativos."
+    }
   },
   "contactForm": {
     "formTitle": "Formulário de projeto",
@@ -846,7 +880,7 @@
           "text": "Esperamos você daqui a uma hora no Espaço Aurora."
         }
       ],
-      "poweredBy": "Agendamento via SkedEz"
+      "poweredBy": "Agendamento via Calenspot"
     },
     "dataFlow": {
       "you": "Você",
@@ -862,9 +896,9 @@
       ]
     },
     "deviceDuo": {
-      "desktopAlt": "Página inicial do SkedEz em um navegador de desktop",
-      "phoneAlt": "SkedEz no celular",
-      "live": "No ar · skedez.com"
+      "desktopAlt": "Página inicial do Calenspot em um navegador de desktop",
+      "phoneAlt": "O app do Calenspot no celular, com os agendamentos do dia",
+      "live": "No ar · calenspot.com"
     },
     "stages": {
       "scope": "Escopo · v1",
@@ -984,8 +1018,8 @@
       "caption": "Ilustração · uma requisição atravessando a plataforma"
     },
     "apps": {
-      "desktopAlt": "SkedEz em um navegador de desktop",
-      "phoneAlt": "SkedEz no celular",
+      "desktopAlt": "Calenspot em um navegador de desktop",
+      "phoneAlt": "O app do Calenspot no celular, com os agendamentos do dia",
       "shared": "Compartilhado pelos dois",
       "items": [
         "Tipos",
@@ -993,7 +1027,7 @@
         "Validação",
         "Tokens de design"
       ],
-      "caption": "SkedEz · um só código, web e mobile"
+      "caption": "Calenspot · um só código, web e mobile"
     },
     "design": {
       "screen": "Tela de agendamento",
@@ -1014,8 +1048,8 @@
   "pages": {
     "work": {
       "title": "Projetos e cases",
-      "description": "Projetos selecionados da StationByte: o SkedEz, nossa plataforma de agendamento em produção, e projetos de clientes que apresentamos numa conversa.",
-      "ogAlt": "SkedEz em um navegador de desktop ao lado da frase Produtos que criamos e operamos",
+      "description": "Projetos selecionados da StationByte: o Calenspot, nossa plataforma de agendamento em produção, e projetos de clientes que apresentamos numa conversa.",
+      "ogAlt": "Calenspot em um navegador de desktop ao lado da frase Produtos que criamos e operamos",
       "eyebrow": "Projetos selecionados",
       "heading": [
         "Produtos que criamos",
@@ -1027,17 +1061,17 @@
         "parecidos com o seu?"
       ]
     },
-    "skedez": {
-      "title": "Case SkedEz: agendamento online",
-      "ogAlt": "A página inicial do SkedEz ao lado da frase A agenda que roda sozinha",
-      "articleHeadline": "SkedEz: a agenda que roda sozinha",
+    "calenspot": {
+      "title": "Case Calenspot: agendamento online",
+      "ogAlt": "A página inicial do Calenspot ao lado da frase A agenda que roda sozinha",
+      "articleHeadline": "Calenspot: a agenda que roda sozinha",
       "eyebrow": "Case · Produto próprio",
       "heading": [
-        "SkedEz: a agenda",
+        "Calenspot: a agenda",
         "que roda sozinha."
       ],
-      "disclaimerBold": "O SkedEz é um produto nosso, não um projeto de cliente.",
-      "disclaimer": "Mostramos o SkedEz porque é o único produto que podemos abrir por completo: as decisões e o app no ar.",
+      "disclaimerBold": "O Calenspot é um produto nosso, não um projeto de cliente.",
+      "disclaimer": "Mostramos o Calenspot porque é o único produto que podemos abrir por completo: as decisões e o app no ar.",
       "problemEyebrow": "O problema",
       "problemTitle": [
         "Tempo perdido com",
@@ -1066,12 +1100,13 @@
         "Três planos,",
         "zero comissão."
       ],
-      "liveNote": "Preços conforme publicados em skedez.com. Os planos pagos começam com 15 dias de teste (cartão obrigatório); o plano gratuito não pede cartão.",
-      "seeLive": "Ver no ar em skedez.com",
+      "liveNote": "Preços conforme publicados em calenspot.com para a Espanha, com IVA. Toda conta começa com 30 dias com tudo incluído e sem cartão; depois continua grátis ou passa para Pro ou Teams. Os apps para iPhone, iPad e Android estão incluídos em todos os planos.",
+      "seeLive": "Ver no ar em calenspot.com",
       "nextStep": [
         "Criando algo",
         "parecido?"
-      ]
+      ],
+      "formerly": "Até novembro de 2026 ele se chamava SkedEz, em skedez.com, que agora redireciona para calenspot.com."
     },
     "services": {
       "title": "Serviços: IA, SaaS, apps e design de produto",
@@ -1148,7 +1183,7 @@
         "Time enxuto.",
         "Só gente sênior."
       ],
-      "lede": "A StationByte LLC é uma software house. Projetamos, desenvolvemos e operamos recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantemos um produto próprio, o <link>SkedEz</link>.",
+      "lede": "A StationByte LLC é uma software house. Projetamos, desenvolvemos e operamos recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantemos um produto próprio, o <link>Calenspot</link>.",
       "videoAlt": "Peças de cerâmica off-white empilhadas em grade sob a luz da manhã que entra pela janela, com uma peça azul na pilha mais alta",
       "figCaption": "Fig. 02 · Luz da manhã, uma peça azul",
       "howEyebrow": "Como trabalhamos",
@@ -1170,7 +1205,7 @@
       "legalName": "Razão social",
       "whatWeDo": "O que fazemos",
       "ourProduct": "Nosso produto",
-      "ourProductValue": "<link>SkedEz</link>, agendamento online para negócios de serviços",
+      "ourProductValue": "<link>Calenspot</link>, agendamento online para negócios de serviços",
       "contact": "Contato",
       "languages": "Idiomas"
     },
@@ -1661,17 +1696,17 @@
       "Desenvolvimento de aplicativos mobile",
       "Design de produto"
     ],
-    "skedezCategory": "Software de agendamento online",
+    "calenspotCategory": "Software de agendamento online",
     "areaServed": "Mundo todo",
     "whatYouGet": "{title}: o que você recebe"
   },
   "llms": {
-    "about": "A StationByte LLC é uma software house enxuta fundada por Pablo Italo. Ela projeta, desenvolve e opera recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantém um produto próprio, o SkedEz (agendamento online para negócios de serviços). Também cria sites para negócios locais, em plano mensal, sem custos escondidos e com extras opcionais de pagamento único. Contato: contact@stationbyte.com. Responde em até 48 horas, em qualquer um dos idiomas deste site.",
+    "about": "A StationByte LLC é uma software house enxuta fundada por Pablo Italo. Ela projeta, desenvolve e opera recursos de IA, plataformas SaaS e apps web e mobile para founders e times em crescimento, e mantém um produto próprio, o Calenspot (agendamento online para negócios de serviços). Também cria sites para negócios locais, em plano mensal, sem custos escondidos e com extras opcionais de pagamento único. Contato: contact@stationbyte.com. Responde em até 48 horas, em qualquer um dos idiomas deste site.",
     "pages": "Páginas",
     "homeLink": "Início",
     "home": "o que o estúdio faz, projetos selecionados, serviços, processo, estúdio e contato.",
-    "work": "o SkedEz, produto próprio do estúdio, e como ver projetos parecidos com o seu.",
-    "skedez": "o problema, o que foi construído, como foi desenvolvido, stack e planos atuais.",
+    "work": "o Calenspot, produto próprio do estúdio, e como ver projetos parecidos com o seu.",
+    "calenspot": "o problema, o que foi construído, como foi desenvolvido, stack e planos atuais.",
     "services": "os quatro serviços e o que cada um entrega.",
     "process": "descoberta, design, desenvolvimento e operação; o ritmo semanal; formatos de trabalho; acordos de trabalho.",
     "studio": "como o estúdio trabalha e quem faz parte dele.",
@@ -1691,11 +1726,11 @@
     "fitsWhen": "Faz sentido quando:",
     "howItWorks": "Como funciona:",
     "agreements": "Acordos de trabalho:",
-    "workHeading": "Projetos: case do SkedEz",
-    "skedezIntro": "URL: {url}. No ar em {live}. O SkedEz é um produto próprio do estúdio, não um projeto de cliente.",
+    "workHeading": "Projetos: case do Calenspot",
+    "calenspotIntro": "URL: {url}. No ar em {live}. O Calenspot é um produto próprio do estúdio, não um projeto de cliente.",
     "built": "O que foi construído:",
     "notes": "Notas de engenharia:",
-    "plans": "Planos (conforme publicados em skedez.com):",
+    "plans": "Planos (conforme publicados em calenspot.com):",
     "clientWork": "Para projetos de clientes, o estúdio apresenta os trabalhos mais próximos em uma conversa com o potencial cliente.",
     "projects": "Projetos que Pablo liderou, desenvolveu ou dos quais participou (de pabloitalo.com):",
     "stack": "Ferramentas que o estúdio usa nas entregas: {list}.",

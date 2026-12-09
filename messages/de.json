@@ -25,7 +25,7 @@
     ],
     "nextStepBody": "Ein paar Zeilen reichen für den Anfang. Wir melden uns innerhalb von 48 Stunden – mit Rückfragen oder einem Terminvorschlag.",
     "readCaseStudy": "Zur Case Study",
-    "visitSkedez": "Zu skedez.com",
+    "visitCalenspot": "Zu calenspot.com",
     "aboutStudio": "Über das Studio",
     "tags": {
       "agents": "Agenten",
@@ -93,12 +93,12 @@
         "bauen und betreiben."
       ],
       "lede": "Wir betreiben ein eigenes Produkt im Live-Betrieb. Das prägt, wie wir für Kunden entwickeln.",
-      "cardLabel": "Zur Case Study über SkedEz",
-      "desktopAlt": "SkedEz-Startseite: „Kunden buchen rund um die Uhr. Sie müssen nur noch da sein.“",
-      "mobileAlt": "SkedEz auf dem Smartphone: „Kunden buchen rund um die Uhr. Sie müssen nur noch da sein.“",
+      "cardLabel": "Zur Case Study über Calenspot",
+      "desktopAlt": "Calenspot-Startseite: „Kunden buchen rund um die Uhr. Sie müssen nur noch da sein.“",
+      "mobileAlt": "Calenspot auf dem Smartphone: „Kunden buchen rund um die Uhr. Sie müssen nur noch da sein.“",
       "cursor": "Case Study",
       "productEyebrow": "Eigenes Produkt · Live",
-      "productBody": "Online-Terminbuchung für Dienstleister. Kunden buchen jeden freien Termin, Erinnerungen gehen automatisch raus, und in den kostenpflichtigen Tarifen landet jede Buchung in Google Calendar.",
+      "productBody": "Online-Terminbuchung für Dienstleister. Kunden buchen jeden freien Termin im Web oder in der kostenlosen App, Erinnerungen gehen automatisch raus, und eine Push-Nachricht meldet jede neue Buchung sofort.",
       "facts": [
         {
           "k": "Tarif",
@@ -109,8 +109,8 @@
           "v": "Keine Provision"
         },
         {
-          "k": "Sprachen",
-          "v": "Buchung in 6 Sprachen"
+          "k": "Apps",
+          "v": "iPhone, iPad, Android"
         }
       ],
       "clientEyebrow": "Kundenprojekte",
@@ -424,8 +424,8 @@
       ],
       "proof": {
         "label": "Case Study",
-        "body": "SkedEz, unsere eigene Buchungsplattform: mandantenfähige Accounts und Teams, Stripe-Abos, Integrationen mit Google Calendar und WhatsApp – in Produktion.",
-        "cta": "Zur Case Study über SkedEz"
+        "body": "Calenspot, unsere eigene Buchungsplattform: mandantenfähige Accounts und Teams, Stripe-Abos, Integrationen mit Google Calendar und WhatsApp – in Produktion.",
+        "cta": "Zur Case Study über Calenspot"
       },
       "questions": [
         {
@@ -503,8 +503,8 @@
       ],
       "proof": {
         "label": "Case Study",
-        "body": "Die App von SkedEz basiert auf einer plattformübergreifenden Codebasis – zuerst fürs Web gebaut und bereit für die App Stores, dazu eine Marketing-Website mit Next.js.",
-        "cta": "Zur Case Study über SkedEz"
+        "body": "Calenspot basiert auf einer plattformübergreifenden Codebasis: die Web-App und die Apps für iPhone, iPad und Android im App Store und bei Google Play, dazu eine Marketing-Website mit Next.js.",
+        "cta": "Zur Case Study über Calenspot"
       },
       "questions": [
         {
@@ -601,9 +601,9 @@
       ]
     }
   },
-  "skedez": {
-    "description": "Wie StationByte SkedEz entwickelt und betreibt: Online-Terminbuchung für Dienstleister mit Buchungsseiten, Erinnerungen, Google Calendar, Teams und Abos.",
-    "summary": "Online-Terminbuchung für Dienstleister. Wir haben sie konzipiert, gebaut und betreiben sie – von der Datenbank bis zu den Erinnerungen.",
+  "calenspot": {
+    "description": "Wie StationByte Calenspot entwickelt und betreibt: Online-Terminbuchung für Dienstleister mit Buchungsseiten, Apps, Erinnerungen, Google Calendar und Teams.",
+    "summary": "Online-Terminbuchung für Dienstleister – im Web und in Apps für iPhone, iPad und Android. Wir haben sie konzipiert, gebaut und betreiben sie – von der Datenbank bis zu den Erinnerungen.",
     "facts": [
       {
         "k": "Typ",
@@ -615,18 +615,18 @@
       },
       {
         "k": "Plattformen",
-        "v": "Web-App und Buchungsseiten"
+        "v": "Web, dazu Apps für iPhone, iPad und Android"
       },
       {
         "k": "Status",
-        "v": "Live auf skedez.com"
+        "v": "Live auf calenspot.com"
       }
     ],
     "problem": "Friseursalons, Physiotherapiepraxen, Personal Trainer und Beratungen verlieren Stunden mit dem Hin und Her um Termine und mit Kunden, die ihren Termin vergessen. Viele Buchungstools nehmen eine Provision pro Buchung oder rechnen pro Kunde ab. Wir wollten eines, das beides nicht tut und das ein Betrieb selbst einrichten kann.",
     "built": [
       {
         "title": "Eine Buchungsseite pro Betrieb",
-        "body": "Geteilt als Link in der Bio, im Google-Unternehmensprofil oder auf der Website. Kunden wählen eine Leistung und einen freien Termin."
+        "body": "Geteilt als Link in der Bio, im Google-Unternehmensprofil oder auf der Website. Kunden wählen eine Leistung und einen freien Termin – im Web oder in der kostenlosen Calenspot-App."
       },
       {
         "title": "Erinnerungen, die sich selbst verschicken",
@@ -650,7 +650,7 @@
       },
       {
         "title": "Tarife und Abrechnung",
-        "body": "Die Tarife Free, Pro und Teams, mit 15 Tagen Testphase für die kostenpflichtigen Tarife. Keine Provision auf Buchungen."
+        "body": "Die Tarife Free, Pro und Teams. Jedes Konto startet mit 30 Tagen Vollzugriff ohne Karte. Keine Provision auf Buchungen."
       },
       {
         "title": "Datenschutz eingebaut",
@@ -664,7 +664,7 @@
       },
       {
         "title": "Eine Codebasis für die App",
-        "body": "Eine plattformübergreifende Codebasis bedient die Web-App und ist bereit für iOS und Android. Jedes Feature wird nur einmal gebaut."
+        "body": "Eine plattformübergreifende Codebasis bedient die Web-App und die Apps für iPhone, iPad und Android. Jedes Feature wird nur einmal gebaut."
       },
       {
         "title": "Selfservice ab der ersten Minute",
@@ -675,7 +675,7 @@
       {
         "plan": "Free",
         "price": "0 €",
-        "note": "1 Person, 1 Leistung, 10 Buchungen pro Monat"
+        "note": "1 Person, unbegrenzte Leistungen, 30 Buchungen pro Monat"
       },
       {
         "plan": "Pro",
@@ -684,10 +684,44 @@
       },
       {
         "plan": "Teams",
-        "price": "14,90 €/Monat",
+        "price": "24,90 €/Monat",
         "note": "Bis zu 20 Personen mit eigenen Arbeitszeiten, alle Pro-Funktionen inklusive"
       }
-    ]
+    ],
+    "app": {
+      "eyebrow": "Auf dem Smartphone",
+      "title": [
+        "Apps für iPhone,",
+        "iPad und Android."
+      ],
+      "body": "Die kostenlose Calenspot-App bringt die Buchungen des Tages aufs Smartphone und meldet per Push, sobald ein Kunde bucht. Kunden buchen auf der Webseite, ohne etwas zu installieren, oder auf Wunsch in derselben App.",
+      "points": [
+        "Kostenlos im Store, in jedem Tarif enthalten, auch in Free",
+        "Eine Push-Nachricht bei jeder Buchung, Änderung und Absage",
+        "Laufkundschaft und Telefonbuchungen in Sekunden eingetragen",
+        "Dasselbe Konto, derselbe Tarif, dasselbe Team und dieselben Kunden wie in der Web-App"
+      ],
+      "appStore": "Calenspot im App Store",
+      "googlePlay": "Calenspot bei Google Play",
+      "screens": [
+        {
+          "title": "Heute",
+          "body": "Der Tagesplan mit dem nächsten Kunden markiert, den Tageszahlen und einem Button für einen neuen Termin.",
+          "alt": "Calenspot-App auf dem Smartphone: der heutige Tagesplan, der nächste Kunde markiert"
+        },
+        {
+          "title": "Kalender",
+          "body": "Die Buchungen des Tages auf einer Zeitleiste pro Teammitglied, mit Tag-, Wochen-, Monats- und Listenansicht.",
+          "alt": "Kalender der Calenspot-App: die Buchungen des Tages auf einer Zeitleiste pro Teammitglied"
+        },
+        {
+          "title": "Buchung",
+          "body": "Eine Buchung mit Kunde, Leistung, Teammitglied und Preis, bereit zum Verschieben.",
+          "alt": "Calenspot-App: eine Buchung mit Kunde, Leistung, Teammitglied, Preis und Button zum Verschieben"
+        }
+      ],
+      "sample": "Echte Screens aus der Calenspot-App, mit Beispieldaten."
+    }
   },
   "contactForm": {
     "formTitle": "Projektformular",
@@ -846,7 +880,7 @@
           "text": "Bis in einer Stunde im Salon Lindner."
         }
       ],
-      "poweredBy": "Buchungsseite von SkedEz"
+      "poweredBy": "Buchungsseite von Calenspot"
     },
     "dataFlow": {
       "you": "Sie",
@@ -862,9 +896,9 @@
       ]
     },
     "deviceDuo": {
-      "desktopAlt": "SkedEz-Startseite im Desktop-Browser",
-      "phoneAlt": "SkedEz auf dem Smartphone",
-      "live": "Live · skedez.com"
+      "desktopAlt": "Calenspot-Startseite im Desktop-Browser",
+      "phoneAlt": "Die Calenspot-App auf dem Smartphone mit den heutigen Buchungen",
+      "live": "Live · calenspot.com"
     },
     "stages": {
       "scope": "Umfang · v1",
@@ -984,8 +1018,8 @@
       "caption": "Illustration · eine Anfrage durch die Plattform"
     },
     "apps": {
-      "desktopAlt": "SkedEz im Desktop-Browser",
-      "phoneAlt": "SkedEz auf dem Smartphone",
+      "desktopAlt": "Calenspot im Desktop-Browser",
+      "phoneAlt": "Die Calenspot-App auf dem Smartphone mit den heutigen Buchungen",
       "shared": "Gemeinsam genutzt",
       "items": [
         "Typen",
@@ -993,7 +1027,7 @@
         "Validierung",
         "Design-Tokens"
       ],
-      "caption": "SkedEz · eine Codebasis für Web und Mobile"
+      "caption": "Calenspot · eine Codebasis für Web und Mobile"
     },
     "design": {
       "screen": "Buchungsansicht",
@@ -1014,8 +1048,8 @@
   "pages": {
     "work": {
       "title": "Projekte",
-      "description": "Ausgewählte Projekte von StationByte: SkedEz, unsere eigene Buchungsplattform in Produktion, und Kundenprojekte, die wir Ihnen im Gespräch vorstellen.",
-      "ogAlt": "SkedEz im Desktop-Browser neben den Worten „Produkte, die wir bauen und betreiben“",
+      "description": "Ausgewählte Projekte von StationByte: Calenspot, unsere eigene Buchungsplattform in Produktion, und Kundenprojekte, die wir Ihnen im Gespräch vorstellen.",
+      "ogAlt": "Calenspot im Desktop-Browser neben den Worten „Produkte, die wir bauen und betreiben“",
       "eyebrow": "Ausgewählte Projekte",
       "heading": [
         "Produkte, die wir",
@@ -1027,16 +1061,16 @@
         "kennenlernen?"
       ]
     },
-    "skedez": {
-      "title": "SkedEz: Case Study Online-Terminbuchung",
-      "ogAlt": "Die SkedEz-Startseite neben den Worten „Buchungen, die von selbst laufen“",
-      "articleHeadline": "SkedEz: Buchungen, die von selbst laufen",
+    "calenspot": {
+      "title": "Calenspot: Case Study Online-Terminbuchung",
+      "ogAlt": "Die Calenspot-Startseite neben den Worten „Buchungen, die von selbst laufen“",
+      "articleHeadline": "Calenspot: Buchungen, die von selbst laufen",
       "eyebrow": "Case Study · Eigenes Produkt",
       "heading": [
-        "SkedEz: Buchungen,",
+        "Calenspot: Buchungen,",
         "die von selbst laufen."
       ],
-      "disclaimerBold": "SkedEz ist unser eigenes Produkt, kein Kundenprojekt.",
+      "disclaimerBold": "Calenspot ist unser eigenes Produkt, kein Kundenprojekt.",
       "disclaimer": "Wir zeigen es, weil wir es als einziges Produkt komplett offenlegen können: die Entscheidungen und die Live-App.",
       "problemEyebrow": "Das Problem",
       "problemTitle": [
@@ -1066,12 +1100,13 @@
         "Drei Tarife,",
         "keine Provision."
       ],
-      "liveNote": "Preise wie auf skedez.com veröffentlicht. Kostenpflichtige Tarife starten mit einer 15-tägigen Testphase (Karte erforderlich); für den kostenlosen Tarif ist keine Karte nötig.",
-      "seeLive": "Live ansehen auf skedez.com",
+      "liveNote": "Preise wie auf calenspot.com für Spanien veröffentlicht, inkl. MwSt. Jedes Konto startet mit 30 Tagen Vollzugriff ohne Karte und bleibt danach kostenlos oder wechselt zu Pro oder Teams. Die Apps für iPhone, iPad und Android sind in jedem Tarif enthalten.",
+      "seeLive": "Live ansehen auf calenspot.com",
       "nextStep": [
         "Sie planen etwas",
         "Ähnliches?"
-      ]
+      ],
+      "formerly": "Bis November 2026 hieß es SkedEz, unter skedez.com, das jetzt auf calenspot.com weiterleitet."
     },
     "services": {
       "title": "Leistungen: KI, SaaS, Web und Apps",
@@ -1148,7 +1183,7 @@
         "Kleines Studio.",
         "Große Erfahrung."
       ],
-      "lede": "Die StationByte LLC ist ein Softwarestudio. Wir konzipieren, entwickeln und betreiben KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen – und betreiben mit <link>SkedEz</link> ein eigenes Produkt.",
+      "lede": "Die StationByte LLC ist ein Softwarestudio. Wir konzipieren, entwickeln und betreiben KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen – und betreiben mit <link>Calenspot</link> ein eigenes Produkt.",
       "videoAlt": "Gebrochen weiße Keramikkacheln, im Morgenlicht am Fenster zu einem Raster gestapelt, eine blaue Kachel auf dem höchsten Stapel",
       "figCaption": "Abb. 02 · Morgenlicht, eine blaue Kachel",
       "howEyebrow": "So arbeiten wir",
@@ -1170,7 +1205,7 @@
       "legalName": "Firmenname",
       "whatWeDo": "Was wir tun",
       "ourProduct": "Unser Produkt",
-      "ourProductValue": "<link>SkedEz</link>, Online-Terminbuchung für Dienstleister",
+      "ourProductValue": "<link>Calenspot</link>, Online-Terminbuchung für Dienstleister",
       "contact": "Kontakt",
       "languages": "Sprachen"
     },
@@ -1661,17 +1696,17 @@
       "App-Entwicklung",
       "Produktdesign"
     ],
-    "skedezCategory": "Software für Online-Terminbuchung",
+    "calenspotCategory": "Software für Online-Terminbuchung",
     "areaServed": "Weltweit",
     "whatYouGet": "{title}: Was Sie bekommen"
   },
   "llms": {
-    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, SkedEz (Online-Terminbuchung für Dienstleister). Außerdem baut das Studio Websites für lokale Betriebe als monatlichen Tarif ohne versteckte Kosten, plus optionale Zusatzleistungen gegen Einmalzahlung. Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
+    "about": "Die StationByte LLC ist ein kleines Softwarestudio, gegründet von Pablo Italo. Es konzipiert, entwickelt und betreibt KI-Funktionen, SaaS-Plattformen sowie Web- und Mobile-Apps für Gründerteams und wachsende Unternehmen und betreibt ein eigenes Produkt, Calenspot (Online-Terminbuchung für Dienstleister). Außerdem baut das Studio Websites für lokale Betriebe als monatlichen Tarif ohne versteckte Kosten, plus optionale Zusatzleistungen gegen Einmalzahlung. Kontakt: contact@stationbyte.com. Antwort innerhalb von 48 Stunden, in jeder Sprache dieser Website.",
     "pages": "Seiten",
     "homeLink": "Startseite",
     "home": "was das Studio macht, ausgewählte Projekte, Leistungen, Prozess, Studio und Kontakt.",
-    "work": "SkedEz, das eigene Produkt des Studios, und wie man Projekte sehen kann, die dem eigenen ähneln.",
-    "skedez": "Problem, was gebaut wurde, technische Umsetzung, Stack und aktuelle Tarife.",
+    "work": "Calenspot, das eigene Produkt des Studios, und wie man Projekte sehen kann, die dem eigenen ähneln.",
+    "calenspot": "Problem, was gebaut wurde, technische Umsetzung, Stack und aktuelle Tarife.",
     "services": "die vier Leistungen und was jede umfasst.",
     "process": "Analyse, Design, Entwicklung, Betrieb; der Wochenrhythmus; Modelle der Zusammenarbeit; Vereinbarungen.",
     "studio": "wie das Studio arbeitet und wer dahintersteht.",
@@ -1691,11 +1726,11 @@
     "fitsWhen": "Passt, wenn:",
     "howItWorks": "So funktioniert es:",
     "agreements": "Vereinbarungen:",
-    "workHeading": "Projekte: Case Study SkedEz",
-    "skedezIntro": "URL: {url}. Live auf {live}. SkedEz ist das eigene Produkt des Studios, kein Kundenprojekt.",
+    "workHeading": "Projekte: Case Study Calenspot",
+    "calenspotIntro": "URL: {url}. Live auf {live}. Calenspot ist das eigene Produkt des Studios, kein Kundenprojekt.",
     "built": "Was gebaut wurde:",
     "notes": "Technische Hinweise:",
-    "plans": "Tarife (wie auf skedez.com veröffentlicht):",
+    "plans": "Tarife (wie auf calenspot.com veröffentlicht):",
     "clientWork": "Kundenprojekte stellt das Studio Interessenten im Gespräch vor, ausgewählt nach Nähe zum jeweiligen Vorhaben.",
     "projects": "Projekte, die Pablo geleitet, gebaut oder mitentwickelt hat (laut pabloitalo.com):",
     "stack": "Technologien, mit denen das Studio arbeitet: {list}.",

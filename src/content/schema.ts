@@ -1,7 +1,7 @@
 import type { Messages } from "next-intl";
 import { founder, site } from "./site";
 import { services, type ServiceSlug } from "./services";
-import { skedez } from "./work";
+import { calenspot } from "./work";
 import { absoluteUrl, ogImage } from "./seo";
 import { localeInfo, locales, type Locale } from "@/i18n/locales";
 
@@ -44,7 +44,7 @@ export const siteGraph = (locale: Locale, copy: Messages) => ({
       knowsAbout: copy.schema.knowsAbout,
       knowsLanguage: allLanguages,
       makesOffer: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: copy.services[s.slug].title, url: absoluteUrl(locale, `/services/${s.slug}`) } })),
-      owns: { "@type": "Product", name: skedez.name, url: skedez.url, category: copy.schema.skedezCategory },
+      owns: { "@type": "Product", name: calenspot.name, alternateName: calenspot.formerName, url: calenspot.url, category: copy.schema.calenspotCategory },
     },
     {
       "@type": "WebSite",
@@ -119,5 +119,5 @@ export const contactPage = (locale: Locale, copy: Messages) => ({
 
 export const workPage = (locale: Locale, copy: Messages) => ({
   ...page("CollectionPage", locale, copy.pages.work.title, "/work"),
-  mainEntity: { "@type": "ItemList", itemListElement: [{ "@type": "ListItem", position: 1, name: copy.pages.skedez.title, url: absoluteUrl(locale, "/work/skedez") }] },
+  mainEntity: { "@type": "ItemList", itemListElement: [{ "@type": "ListItem", position: 1, name: copy.pages.calenspot.title, url: absoluteUrl(locale, "/work/calenspot") }] },
 });
