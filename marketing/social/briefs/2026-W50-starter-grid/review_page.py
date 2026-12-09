@@ -1,14 +1,20 @@
 """Write the owner review page for the W50 starter grid from batch.json.
 
-Run from anywhere: python3 review_page.py
+Run from anywhere: ~/.cache/calenspot-social/venv/bin/python review_page.py (imports sound.py for the narration scripts)
 Output: marketing/social/out/review-2026-W50-grid/index.html (media copied into m/ beforehand).
 """
+import importlib
 import json
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent.parent / "out" / "review-2026-W50-grid"
 batch = json.loads((HERE / "batch.json").read_text())
+sys.path.insert(0, str(HERE))
+SOUND = importlib.import_module("sound")
+VOICE_NAMES = {"af_heart": "Heart (American, female)", "af_bella": "Bella (American, female)",
+               "am_michael": "Michael (American, male)", "bf_emma": "Emma (British, female)"}
 
 MEDIA = {
     "W50-01": {"kind": "reel", "video": "m/01.mp4", "poster": "m/01.png"},
@@ -32,6 +38,8 @@ for it in batch["items"]:
         "captions": it["captions"], "byPlatform": {PLAT.get(k, k): v for k, v in it["captions_by_platform"].items()},
         "slot": it["slot"]["example"], "slotRule": it["slot"]["rule"], "notes": it.get("notes") or "",
         "yt": it.get("youtube_title"), "reshare": it.get("reshare_personal_profile"),
+        "narration": [{"at": at, "text": t} for at, t in SOUND.ITEMS.get(it["id"][-2:], {}).get("lines", [])],
+        "voice": VOICE_NAMES.get(SOUND.ITEMS.get(it["id"][-2:], {}).get("voice")), "sound": it.get("sound"),
         "media": MEDIA[it["id"]],
     })
 

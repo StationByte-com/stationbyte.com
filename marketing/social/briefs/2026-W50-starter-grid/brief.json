@@ -4,7 +4,7 @@
   "spec": "docs/specs/2026-12-09-social-launch.md (D1, D2, D7, D12, D13, D14)",
   "purpose": "6-post animated starter grid for Instagram/Facebook (Reels also used as YouTube Shorts and TikTok) plus 2 LinkedIn studio posts, before the first weekly batch (D14).",
   "rules": [
-    "Every post is motion (D13); carousels are one MP4 per slide; silent masters, music picked by the owner from Meta's licensed library at publish time.",
+    "Every post is motion (D13); carousels are one MP4 per slide. Sound (owner 2026-12-09, \"we need real audios\"): original music generated in code on every video, AI narration on Reels 1, 3, 5 and LinkedIn video 8, captions on voiced posts say AI voice; see sound.py.",
     "Local-business track: big type, high contrast, signal-blue highlight boxes on prices and promises, quick cuts, captions burned in. LinkedIn: clean and premium, slow eased motion, diagrams.",
     "Demo footage is recorded from the live demo sites with a visible cursor or touch indicator (takes.py); every demo shot carries the EXAMPLE chip; sample star ratings on the demos are blurred and labelled SAMPLE RATING in the recording.",
     "Claims only from messages/en.json (pages.websites, process), src/content/websites.ts and the live site (stationbyte.com/websites, /process, /work/calenspot). Calenspot, never the old name."
@@ -35,7 +35,12 @@
       "type": "reel",
       "title": "Your website. No hidden fees.",
       "track": "local-business",
-      "platforms": ["instagram", "facebook", "youtube_shorts", "tiktok"],
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube_shorts",
+        "tiktok"
+      ],
       "build": "reel1",
       "folder": "01-reel-no-hidden-fees",
       "youtube_title": "Your website. No hidden fees. Live in 48 hours, from $29/month #Shorts",
@@ -44,7 +49,13 @@
         "es": "Tu web profesional. Sin costes ocultos. Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Desde 25 €/mes, con hosting, mantenimiento y un cambio al mes incluidos.",
         "pt": "Seu site no ar. Sem custos escondidos. A gente monta com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. A partir de R$ 79/mês, com hospedagem, manutenção e uma alteração por mês já incluídas."
       },
-      "hashtags": ["#smallbusiness", "#localbusiness", "#websitedesign", "#contractors", "#webdesign"],
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#webdesign"
+      ],
       "demo": "reformas-b/en (Tabby & Pine, fictional) on MacBook and iPhone",
       "notes": "Brand intro. Chips from pages.websites.chips with the brief's wording (Live in 48 hours, From $29/month)."
     },
@@ -54,7 +65,10 @@
       "type": "carousel",
       "title": "What a $29/month website includes",
       "track": "local-business",
-      "platforms": ["instagram", "facebook"],
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
       "build": "car2",
       "folder": "02-carousel-what-29-includes",
       "captions": {
@@ -62,7 +76,13 @@
         "es": "Qué incluye una web de 25 €/mes: web completa con tu logo, tus colores y tus fotos, botones de WhatsApp y de llamada, formulario para pedir presupuesto, hosting, certificado de seguridad y textos legales, y un cambio pequeño al mes. ¿Dominio propio? Plan Profesional, 29 €/mes. Sin coste de alta; permanencia de 12 meses.",
         "pt": "O que um site de R$ 79/mês inclui: site completo com seu logo, suas cores e suas fotos, botões de WhatsApp e de ligação, formulário de orçamento, hospedagem, certificado de segurança, termos de uso e política de privacidade, e uma pequena alteração por mês. Domínio próprio? Plano Profissional, R$ 99/mês. Sem taxa de adesão; fidelidade de 12 meses."
       },
-      "hashtags": ["#smallbusiness", "#localbusiness", "#websitedesign", "#contractors", "#smallbusinessowner"],
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#smallbusinessowner"
+      ],
       "demo": "pintura-a/en (Bluetape Painting Co., fictional) on MacBook, cover slide",
       "notes": "Slide 3: Professional = Essential + $6 (pages.websites.recommendedWhy). Slide 4 shows the planFooter terms and the USD sales-tax note (currencyNotes.USD)."
     },
@@ -72,7 +92,12 @@
       "type": "reel",
       "title": "A plumber’s website, quick tour",
       "track": "local-business",
-      "platforms": ["instagram", "facebook", "youtube_shorts", "tiktok"],
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube_shorts",
+        "tiktok"
+      ],
       "build": "reel3",
       "folder": "03-reel-plumber-tour",
       "youtube_title": "A plumber’s website: quick tour of an example site #Shorts",
@@ -81,7 +106,13 @@
         "es": "Así es la web de un fontanero: botón de llamada, WhatsApp en cada servicio, formulario para pedir presupuesto y segundo idioma a un toque (extra de pago único). La tuya, con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 €/mes.",
         "pt": "Um tour pelo site de um encanador: botão de ligar, WhatsApp em cada serviço, formulário de orçamento e segundo idioma a um toque (extra pago uma vez). O seu, com seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês."
       },
-      "hashtags": ["#plumber", "#plumbingbusiness", "#smallbusiness", "#websitedesign", "#contractors"],
+      "hashtags": [
+        "#plumber",
+        "#plumbingbusiness",
+        "#smallbusiness",
+        "#websitedesign",
+        "#contractors"
+      ],
       "demo": "fontaneria-a/en (Sundog Plumbing, Phoenix, fictional) on iPhone, then fontaneria-a/es (Junta Seca, Málaga, fictional)",
       "notes": "Brief title said “60-second tour”; the Reel runs about 25 s (brief range 20-40 s), so the on-screen and caption wording is “quick tour”. Call/WhatsApp taps on the demo lead to stationbyte.com/websites; the take shows the tap and stays on the page. The second language is an extra (pages.websites.extras.language), labelled as such on screen."
     },
@@ -91,7 +122,10 @@
       "type": "carousel",
       "title": "How it works, in 4 steps",
       "track": "local-business",
-      "platforms": ["instagram", "facebook"],
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
       "build": "car4",
       "folder": "04-carousel-how-it-works",
       "captions": {
@@ -99,7 +133,13 @@
         "es": "Cómo funciona: 1. Ves tu ejemplo, sin compromiso. 2. Nos dices «sí» por WhatsApp y nos mandas tu logo, unas fotos, tus servicios y tus zonas. 3. Online en 48 horas. 4. Nosotros la mantenemos: hosting, seguridad y un cambio al mes.",
         "pt": "Como funciona: 1. Veja o seu exemplo, sem compromisso. 2. Feche pelo WhatsApp e mande seu logo, algumas fotos, seus serviços e as regiões que você atende. 3. No ar em 48 horas. 4. A gente cuida: hospedagem, segurança e uma alteração por mês."
       },
-      "hashtags": ["#smallbusiness", "#localbusiness", "#websitedesign", "#contractors", "#smallbusinessowner"],
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#smallbusinessowner"
+      ],
       "demo": "reformas-c/en (Salal Remodeling, fictional) as the link preview in the chat, slide 1",
       "notes": "Steps and chat lines from pages.websites.steps and stepsVisual. Slide 1 is the cover and step 1."
     },
@@ -109,7 +149,12 @@
       "type": "reel",
       "title": "Pick a look",
       "track": "local-business",
-      "platforms": ["instagram", "facebook", "youtube_shorts", "tiktok"],
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube_shorts",
+        "tiktok"
+      ],
       "build": "reel5",
       "folder": "05-reel-pick-a-look",
       "youtube_title": "Pick a look: 3 remodeling website designs #Shorts",
@@ -118,7 +163,13 @@
         "es": "Elige un estilo. Lo hacemos tuyo. Tres diseños por oficio, listos para adaptar con tu nombre, tu logo, tus colores y tus fotos. Demos en stationbyte.com/demos.",
         "pt": "Escolha o visual. Fica com a sua cara. Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Demos em stationbyte.com/demos."
       },
-      "hashtags": ["#remodeling", "#contractors", "#websitedesign", "#smallbusiness", "#homeimprovement"],
+      "hashtags": [
+        "#remodeling",
+        "#contractors",
+        "#websitedesign",
+        "#smallbusiness",
+        "#homeimprovement"
+      ],
       "demo": "reformas-a/b/c en (Ledgerline Remodeling, Tabby & Pine, Salal Remodeling; fictional) on MacBook and iPhone",
       "notes": "Copy from pages.websites.gallery."
     },
@@ -128,7 +179,10 @@
       "type": "carousel",
       "title": "Our promises",
       "track": "local-business",
-      "platforms": ["instagram", "facebook"],
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
       "build": "car6",
       "folder": "06-carousel-our-promises",
       "captions": {
@@ -136,7 +190,13 @@
         "es": "Nuestras promesas: sin costes ocultos; online en 48 horas laborables desde que nos llegan tu logo y tus fotos; tu dominio a tu nombre (en Profesional y en el Pack); y una sola persona, por WhatsApp. Nada de centralitas.",
         "pt": "Nossas promessas: sem custos escondidos; no ar em 48 horas úteis depois que a gente recebe seu logo e suas fotos; seu domínio no seu nome (no Profissional e no Pacote Completo); e uma pessoa só, no WhatsApp. Nada de call center."
       },
-      "hashtags": ["#smallbusiness", "#localbusiness", "#websitedesign", "#contractors", "#smallbusinessowner"],
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#smallbusinessowner"
+      ],
       "demo": null,
       "notes": "Promises from pages.websites.promises, word for word on the slides."
     },
@@ -146,7 +206,9 @@
       "type": "linkedin-document",
       "title": "From idea to running software in four stages",
       "track": "studio",
-      "platforms": ["linkedin"],
+      "platforms": [
+        "linkedin"
+      ],
       "build": "li7",
       "folder": "07-linkedin-document-four-stages",
       "document_title": "From idea to running software in four stages",
@@ -155,7 +217,13 @@
         "en": "From idea to running software, in four stages.\n\nHere’s how we take a product from the first conversation to production, and what you get at each step:\n\n1. Discover: a written scope and success criteria, the risks and how we’ll reduce them, a plan and an estimate.\n2. Design: a prototype you can tap through before we write production code.\n3. Build: working software every week, on a staging link you can open at any time.\n4. Operate: launch with monitoring, alerts and backups. We stay on after go-live.\n\nCode, cloud, app stores and third-party services live in accounts you own from day one, and once invoices are paid, everything we make is yours.\n\nThe full process:"
       },
       "reshare": "How we run a build at StationByte: discover, design, build, operate. A clickable prototype before production code, a release to staging every week, and we stay on after launch. Your accounts and your code are yours from day one. The four stages, page by page, in the document below.",
-      "hashtags": ["#softwaredevelopment", "#productdevelopment", "#startups", "#saas", "#productdesign"],
+      "hashtags": [
+        "#softwaredevelopment",
+        "#productdevelopment",
+        "#startups",
+        "#saas",
+        "#productdesign"
+      ],
       "notes": "English only (spec D12). Upload the PDF as a document post; the cover MP4 is a preview for the review page (LinkedIn document posts show the PDF itself)."
     },
     {
@@ -164,7 +232,9 @@
       "type": "linkedin-video",
       "title": "Calenspot: booking that runs itself",
       "track": "studio",
-      "platforms": ["linkedin"],
+      "platforms": [
+        "linkedin"
+      ],
       "build": "li8",
       "folder": "08-linkedin-calenspot-case",
       "linkedin_path": "work/calenspot",
@@ -172,7 +242,13 @@
         "en": "Booking that runs itself.\n\nCalenspot is our own product: online booking for service businesses like hair salons, physical therapists, personal trainers and consultants. We designed, built and run it, from the database to the reminders.\n\nWhat it does:\n• A booking page per business, shared from a bio, a Google profile or a website\n• Only real free slots, worked out from each person’s hours and existing bookings\n• On paid plans, bookings land in Google Calendar\n• Email reminders 24 hours and 1 hour before, and WhatsApp on paid plans\n• Teams of up to 20 people; booking pages in six languages\n\nHow it’s built: checkout, plan changes and failed payments are covered by end-to-end tests, and one cross-platform codebase serves the web app and the iPhone, iPad and Android apps.\n\nThe case study:"
       },
       "reshare": "Calenspot is our own product, and we run it day to day: booking pages, reminders that send themselves, Google Calendar, teams, and billing covered by end-to-end tests. One codebase serves web, iPhone, iPad and Android. The case study walks through the decisions behind it.",
-      "hashtags": ["#saas", "#softwaredevelopment", "#productdevelopment", "#startups", "#buildinpublic"],
+      "hashtags": [
+        "#saas",
+        "#softwaredevelopment",
+        "#productdevelopment",
+        "#startups",
+        "#buildinpublic"
+      ],
       "notes": "English only (spec D12). Facts from the live case study page. Diagram-led (no product footage of Calenspot in this batch)."
     }
   ]

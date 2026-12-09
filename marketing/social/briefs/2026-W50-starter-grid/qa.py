@@ -3,7 +3,8 @@
     python qa.py        ->  qa.json (this folder)
 
 Checks per video: 1080x1920 (Reels) or 1080x1350 (slides, LinkedIn), 30 fps, H.264 High, yuv420p, BT.709 tags,
-faststart, no audio track (silent masters), duration in range; true-black frames (blackdetect below the ink
+faststart, no audio track (the masters stay silent; sound.py writes the .audio.mp4 versions that get posted and
+checks them in sound.json: Whisper on every line alone and in the final mix, -14 LUFS), duration in range; true-black frames (blackdetect below the ink
 background), blank frames (nothing on screen), freezes (Reels: none over 2.5 s); OCR of the intended text at set
 times; the EXAMPLE chip on every frame with demo footage (OCR of the chip region every 0.5 s); the old product name
 never on screen (OCR at 1 fps, posters, PDF text); and a layout check in the scene pages (no text outside the safe

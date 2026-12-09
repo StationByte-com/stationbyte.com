@@ -304,6 +304,20 @@
         "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
       ],
       "status": "open"
+    },
+    {
+      "id": "S-0027",
+      "date": "2026-12-09",
+      "kind": "asset",
+      "platform": "all",
+      "summary": "Starter grid W50 now has sound (owner: \"we need real audios. generate voice for some videos\"). AI narration in English (Kokoro v1.0, local; Heart on Reels 1, 3, 5, Michael on LinkedIn video 8), 21 lines, each checked with Whisper large-v3-turbo alone and in the final mix (word error 0). Original music generated in code on all 19 videos (upbeat for Reels, calm for carousels and LinkedIn), so no licence or Content ID risk; soft tap clicks on the plumber tour; ducking under the voice; -14 LUFS, true peak -1.5 dB. Posted files are the .audio.mp4 versions; captions on voiced posts add 'AI voice' in EN/ES/PT. Review page republished with playable sound, narration scripts and four voice samples to choose from. Still draft; nothing published or scheduled.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/sound.py",
+        "marketing/social/briefs/2026-W50-starter-grid/sound.json",
+        "marketing/social/stationbyte_social/sound.py",
+        "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
+      ],
+      "status": "open"
     }
   ]
 }

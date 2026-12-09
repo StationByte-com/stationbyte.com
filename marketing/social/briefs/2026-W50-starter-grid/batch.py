@@ -19,6 +19,8 @@ HERE = Path(__file__).resolve().parent
 SOCIAL = HERE.parents[1]
 OUT = SOCIAL / "out/2026-W50-starter-grid"
 TZ_NOTE = "Europe/Madrid"
+# Items with AI narration (sound.py); their captions say so (owner 2026-12-09 asked for real audio and voices).
+VOICED = {"W50-01", "W50-03", "W50-05", "W50-08"}
 
 
 def utm(tpl: str, platform: str, path: str = "") -> str:
@@ -29,7 +31,8 @@ def assemble(brief: dict, item: dict, platform: str) -> str:
     c, links, disc = item["captions"], brief["links"], brief["disclosure"]
     tags = " ".join(item["hashtags"][:5])
     if platform == "linkedin":
-        return f"{c['en']}\n{utm(links['linkedin'], 'linkedin', item['linkedin_path'])}\n\n{tags}"
+        voice = "\n\nNarration: AI voice." if item["id"] in VOICED else ""
+        return f"{c['en']}\n{utm(links['linkedin'], 'linkedin', item['linkedin_path'])}{voice}\n\n{tags}"
     if platform == "instagram":
         en_link, es_link, pt_link = "Link in bio.", "Enlace en la bio.", "Link na bio."
     else:
@@ -38,7 +41,14 @@ def assemble(brief: dict, item: dict, platform: str) -> str:
         es_link = f"Tu web: {utm(links['utm_es'], src)}"
         pt_link = f"Seu site: {utm(links['utm_pt'], src)}"
     return (f"{c['en']}\n\n{en_link}\n\n—\n\nES · {c['es']}\n{es_link}\n\nPT · {c['pt']}\n{pt_link}\n\n"
-            f"{disc['en']} / {disc['es']} / {disc['pt']}\n\n{tags}")
+            f"{disclosure(disc, item['id'] in VOICED)}\n\n{tags}")
+
+
+def disclosure(disc: dict, voiced: bool) -> str:
+    if not voiced:
+        return f"{disc['en']} / {disc['es']} / {disc['pt']}"
+    return (f"{disc['en']} AI voice. / {disc['es']} Voz generada con IA. / "
+            f"{disc['pt']} Voz gerada por IA.")
 
 
 def slots(items, approved_on: dt.date | None):
@@ -92,8 +102,14 @@ def write(approved_on: dt.date | None = None):
             entry["reshare_personal_profile"] = it["reshare"]
         if it.get("demo"):
             entry["demo_footage"] = it["demo"]
-        if it["track"] == "local-business":
-            entry["music"] = "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+        audio = [f.replace(".mp4", ".audio.mp4") for f in entry["files"] if f.endswith(".mp4") and "/cover." not in f
+                 and "07-linkedin-document" not in f]
+        if audio and all((SOCIAL.parents[1] / f).exists() for f in audio):
+            entry["silent_masters"] = [f for f in entry["files"] if f.endswith(".mp4")]
+            entry["files"] = [f.replace(".mp4", ".audio.mp4") if f.replace(".mp4", ".audio.mp4") in audio else f for f in entry["files"]]
+            entry["sound"] = ("Original music generated in code (no licence or Content ID risk on any platform), "
+                              "-14 LUFS" + (", AI narration (Kokoro, Whisper-checked)" if it["id"] in VOICED else "")
+                              + ". Post the .audio.mp4 files; keep the platform's own music off.")
         items.append(entry)
     batch = {
         "batch": brief["batch"], "status": "draft", "created": brief["created"],
