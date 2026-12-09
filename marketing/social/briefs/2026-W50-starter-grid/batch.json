@@ -1,0 +1,374 @@
+{
+  "batch": "2026-W50-starter-grid",
+  "status": "draft",
+  "created": "2026-12-09",
+  "approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner.",
+  "slot_example_assumes_approval_on": "2026-12-10",
+  "posting_order_note": "Grid order is newest top-left: post W50-06 first and W50-01 last so the grid reads 1-6 from the top left.",
+  "links_note": "TikTok captions don't make links clickable; the profile link carries the same UTM.",
+  "items": [
+    {
+      "id": "W50-01",
+      "title": "Your website. No hidden fees.",
+      "type": "reel",
+      "track": "local-business",
+      "grid_position": 1,
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4",
+        "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/cover.png"
+      ],
+      "captions": {
+        "en": "Your website. No hidden fees.\n\nWe build it with your logo, photos and services, and have it live in 48 hours. One monthly fee covers hosting, maintenance and one change every month.\n\nFrom $29/month. Your first monthly payment is due only after your site is live and you’ve approved it.",
+        "es": "Tu web profesional. Sin costes ocultos. Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Desde 25 €/mes, con hosting, mantenimiento y un cambio al mes incluidos.",
+        "pt": "Seu site no ar. Sem custos escondidos. A gente monta com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. A partir de R$ 79/mês, com hospedagem, manutenção e uma alteração por mês já incluídas."
+      },
+      "captions_by_platform": {
+        "instagram": "Your website. No hidden fees.\n\nWe build it with your logo, photos and services, and have it live in 48 hours. One monthly fee covers hosting, maintenance and one change every month.\n\nFrom $29/month. Your first monthly payment is due only after your site is live and you’ve approved it.\n\nLink in bio.\n\n—\n\nES · Tu web profesional. Sin costes ocultos. Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Desde 25 €/mes, con hosting, mantenimiento y un cambio al mes incluidos.\nEnlace en la bio.\n\nPT · Seu site no ar. Sem custos escondidos. A gente monta com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. A partir de R$ 79/mês, com hospedagem, manutenção e uma alteração por mês já incluídas.\nLink na bio.\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #webdesign",
+        "facebook": "Your website. No hidden fees.\n\nWe build it with your logo, photos and services, and have it live in 48 hours. One monthly fee covers hosting, maintenance and one change every month.\n\nFrom $29/month. Your first monthly payment is due only after your site is live and you’ve approved it.\n\nGet your website: https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Tu web profesional. Sin costes ocultos. Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Desde 25 €/mes, con hosting, mantenimiento y un cambio al mes incluidos.\nTu web: https://stationbyte.com/es/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Seu site no ar. Sem custos escondidos. A gente monta com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. A partir de R$ 79/mês, com hospedagem, manutenção e uma alteração por mês já incluídas.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #webdesign",
+        "youtube_shorts": "Your website. No hidden fees.\n\nWe build it with your logo, photos and services, and have it live in 48 hours. One monthly fee covers hosting, maintenance and one change every month.\n\nFrom $29/month. Your first monthly payment is due only after your site is live and you’ve approved it.\n\nGet your website: https://stationbyte.com/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Tu web profesional. Sin costes ocultos. Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Desde 25 €/mes, con hosting, mantenimiento y un cambio al mes incluidos.\nTu web: https://stationbyte.com/es/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Seu site no ar. Sem custos escondidos. A gente monta com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. A partir de R$ 79/mês, com hospedagem, manutenção e uma alteração por mês já incluídas.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #webdesign",
+        "tiktok": "Your website. No hidden fees.\n\nWe build it with your logo, photos and services, and have it live in 48 hours. One monthly fee covers hosting, maintenance and one change every month.\n\nFrom $29/month. Your first monthly payment is due only after your site is live and you’ve approved it.\n\nGet your website: https://stationbyte.com/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Tu web profesional. Sin costes ocultos. Te la hacemos con tu logo, tus fotos y tus servicios, y en 48 horas está online. Desde 25 €/mes, con hosting, mantenimiento y un cambio al mes incluidos.\nTu web: https://stationbyte.com/es/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Seu site no ar. Sem custos escondidos. A gente monta com seu logo, suas fotos e seus serviços e coloca no ar em 48 horas. A partir de R$ 79/mês, com hospedagem, manutenção e uma alteração por mês já incluídas.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #webdesign"
+      },
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#webdesign"
+      ],
+      "slot": {
+        "rule": "approval day + 6, 13:00 Europe/Madrid",
+        "day_offset": 6,
+        "time": "13:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-16T13:00:00+01:00"
+      },
+      "notes": "Brand intro. Chips from pages.websites.chips with the brief's wording (Live in 48 hours, From $29/month).",
+      "qa": true,
+      "youtube_title": "Your website. No hidden fees. Live in 48 hours, from $29/month #Shorts",
+      "demo_footage": "reformas-b/en (Tabby & Pine, fictional) on MacBook and iPhone",
+      "music": "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+    },
+    {
+      "id": "W50-02",
+      "title": "What a $29/month website includes",
+      "type": "carousel",
+      "track": "local-business",
+      "grid_position": 2,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-1.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-1.png",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-2.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-2.png",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-3.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-3.png",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-4.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-4.png",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-5.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-5.png"
+      ],
+      "captions": {
+        "en": "What a $29/month website includes, and what it doesn’t.\n\nEssential ($29/month): a full website with your logo, colors and photos, call and WhatsApp buttons, an estimate request form, hosting, SSL certificate and legal pages, and one small change every month.\n\nWant your own domain? Professional is $35/month, registered in your name, renewal included.\n\nThe terms, plainly: no setup fee for the website itself. 12-month minimum, then month to month. Your first monthly payment is due only after you approve your live site.",
+        "es": "Qué incluye una web de 25 €/mes: web completa con tu logo, tus colores y tus fotos, botones de WhatsApp y de llamada, formulario para pedir presupuesto, hosting, certificado de seguridad y textos legales, y un cambio pequeño al mes. ¿Dominio propio? Plan Profesional, 29 €/mes. Sin coste de alta; permanencia de 12 meses.",
+        "pt": "O que um site de R$ 79/mês inclui: site completo com seu logo, suas cores e suas fotos, botões de WhatsApp e de ligação, formulário de orçamento, hospedagem, certificado de segurança, termos de uso e política de privacidade, e uma pequena alteração por mês. Domínio próprio? Plano Profissional, R$ 99/mês. Sem taxa de adesão; fidelidade de 12 meses."
+      },
+      "captions_by_platform": {
+        "instagram": "What a $29/month website includes, and what it doesn’t.\n\nEssential ($29/month): a full website with your logo, colors and photos, call and WhatsApp buttons, an estimate request form, hosting, SSL certificate and legal pages, and one small change every month.\n\nWant your own domain? Professional is $35/month, registered in your name, renewal included.\n\nThe terms, plainly: no setup fee for the website itself. 12-month minimum, then month to month. Your first monthly payment is due only after you approve your live site.\n\nLink in bio.\n\n—\n\nES · Qué incluye una web de 25 €/mes: web completa con tu logo, tus colores y tus fotos, botones de WhatsApp y de llamada, formulario para pedir presupuesto, hosting, certificado de seguridad y textos legales, y un cambio pequeño al mes. ¿Dominio propio? Plan Profesional, 29 €/mes. Sin coste de alta; permanencia de 12 meses.\nEnlace en la bio.\n\nPT · O que um site de R$ 79/mês inclui: site completo com seu logo, suas cores e suas fotos, botões de WhatsApp e de ligação, formulário de orçamento, hospedagem, certificado de segurança, termos de uso e política de privacidade, e uma pequena alteração por mês. Domínio próprio? Plano Profissional, R$ 99/mês. Sem taxa de adesão; fidelidade de 12 meses.\nLink na bio.\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #smallbusinessowner",
+        "facebook": "What a $29/month website includes, and what it doesn’t.\n\nEssential ($29/month): a full website with your logo, colors and photos, call and WhatsApp buttons, an estimate request form, hosting, SSL certificate and legal pages, and one small change every month.\n\nWant your own domain? Professional is $35/month, registered in your name, renewal included.\n\nThe terms, plainly: no setup fee for the website itself. 12-month minimum, then month to month. Your first monthly payment is due only after you approve your live site.\n\nGet your website: https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Qué incluye una web de 25 €/mes: web completa con tu logo, tus colores y tus fotos, botones de WhatsApp y de llamada, formulario para pedir presupuesto, hosting, certificado de seguridad y textos legales, y un cambio pequeño al mes. ¿Dominio propio? Plan Profesional, 29 €/mes. Sin coste de alta; permanencia de 12 meses.\nTu web: https://stationbyte.com/es/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · O que um site de R$ 79/mês inclui: site completo com seu logo, suas cores e suas fotos, botões de WhatsApp e de ligação, formulário de orçamento, hospedagem, certificado de segurança, termos de uso e política de privacidade, e uma pequena alteração por mês. Domínio próprio? Plano Profissional, R$ 99/mês. Sem taxa de adesão; fidelidade de 12 meses.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #smallbusinessowner"
+      },
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#smallbusinessowner"
+      ],
+      "slot": {
+        "rule": "approval day + 5, 10:00 Europe/Madrid",
+        "day_offset": 5,
+        "time": "10:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-15T10:00:00+01:00"
+      },
+      "notes": "Slide 3: Professional = Essential + $6 (pages.websites.recommendedWhy). Slide 4 shows the planFooter terms and the USD sales-tax note (currencyNotes.USD).",
+      "qa": true,
+      "demo_footage": "pintura-a/en (Bluetape Painting Co., fictional) on MacBook, cover slide",
+      "music": "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+    },
+    {
+      "id": "W50-03",
+      "title": "A plumber’s website, quick tour",
+      "type": "reel",
+      "track": "local-business",
+      "grid_position": 3,
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
+        "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/cover.png"
+      ],
+      "captions": {
+        "en": "A plumber’s website, quick tour: a call button, WhatsApp on every service, an estimate request form, and a second language one tap away (a one-time extra).\n\nThis is one of our example sites. Yours gets your logo, colors and photos, live in 48 hours. From $29/month, no hidden fees.",
+        "es": "Así es la web de un fontanero: botón de llamada, WhatsApp en cada servicio, formulario para pedir presupuesto y segundo idioma a un toque (extra de pago único). La tuya, con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 €/mes.",
+        "pt": "Um tour pelo site de um encanador: botão de ligar, WhatsApp em cada serviço, formulário de orçamento e segundo idioma a um toque (extra pago uma vez). O seu, com seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês."
+      },
+      "captions_by_platform": {
+        "instagram": "A plumber’s website, quick tour: a call button, WhatsApp on every service, an estimate request form, and a second language one tap away (a one-time extra).\n\nThis is one of our example sites. Yours gets your logo, colors and photos, live in 48 hours. From $29/month, no hidden fees.\n\nLink in bio.\n\n—\n\nES · Así es la web de un fontanero: botón de llamada, WhatsApp en cada servicio, formulario para pedir presupuesto y segundo idioma a un toque (extra de pago único). La tuya, con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 €/mes.\nEnlace en la bio.\n\nPT · Um tour pelo site de um encanador: botão de ligar, WhatsApp em cada serviço, formulário de orçamento e segundo idioma a um toque (extra pago uma vez). O seu, com seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês.\nLink na bio.\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#plumber #plumbingbusiness #smallbusiness #websitedesign #contractors",
+        "facebook": "A plumber’s website, quick tour: a call button, WhatsApp on every service, an estimate request form, and a second language one tap away (a one-time extra).\n\nThis is one of our example sites. Yours gets your logo, colors and photos, live in 48 hours. From $29/month, no hidden fees.\n\nGet your website: https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Así es la web de un fontanero: botón de llamada, WhatsApp en cada servicio, formulario para pedir presupuesto y segundo idioma a un toque (extra de pago único). La tuya, con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 €/mes.\nTu web: https://stationbyte.com/es/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Um tour pelo site de um encanador: botão de ligar, WhatsApp em cada serviço, formulário de orçamento e segundo idioma a um toque (extra pago uma vez). O seu, com seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#plumber #plumbingbusiness #smallbusiness #websitedesign #contractors",
+        "youtube_shorts": "A plumber’s website, quick tour: a call button, WhatsApp on every service, an estimate request form, and a second language one tap away (a one-time extra).\n\nThis is one of our example sites. Yours gets your logo, colors and photos, live in 48 hours. From $29/month, no hidden fees.\n\nGet your website: https://stationbyte.com/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Así es la web de un fontanero: botón de llamada, WhatsApp en cada servicio, formulario para pedir presupuesto y segundo idioma a un toque (extra de pago único). La tuya, con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 €/mes.\nTu web: https://stationbyte.com/es/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Um tour pelo site de um encanador: botão de ligar, WhatsApp em cada serviço, formulário de orçamento e segundo idioma a um toque (extra pago uma vez). O seu, com seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#plumber #plumbingbusiness #smallbusiness #websitedesign #contractors",
+        "tiktok": "A plumber’s website, quick tour: a call button, WhatsApp on every service, an estimate request form, and a second language one tap away (a one-time extra).\n\nThis is one of our example sites. Yours gets your logo, colors and photos, live in 48 hours. From $29/month, no hidden fees.\n\nGet your website: https://stationbyte.com/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Así es la web de un fontanero: botón de llamada, WhatsApp en cada servicio, formulario para pedir presupuesto y segundo idioma a un toque (extra de pago único). La tuya, con tu logo, tus colores y tus fotos, online en 48 horas. Desde 25 €/mes.\nTu web: https://stationbyte.com/es/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Um tour pelo site de um encanador: botão de ligar, WhatsApp em cada serviço, formulário de orçamento e segundo idioma a um toque (extra pago uma vez). O seu, com seu logo, suas cores e suas fotos, no ar em 48 horas. A partir de R$ 79/mês.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#plumber #plumbingbusiness #smallbusiness #websitedesign #contractors"
+      },
+      "hashtags": [
+        "#plumber",
+        "#plumbingbusiness",
+        "#smallbusiness",
+        "#websitedesign",
+        "#contractors"
+      ],
+      "slot": {
+        "rule": "approval day + 4, 13:00 Europe/Madrid",
+        "day_offset": 4,
+        "time": "13:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-14T13:00:00+01:00"
+      },
+      "notes": "Brief title said “60-second tour”; the Reel runs about 25 s (brief range 20-40 s), so the on-screen and caption wording is “quick tour”. Call/WhatsApp taps on the demo lead to stationbyte.com/websites; the take shows the tap and stays on the page. The second language is an extra (pages.websites.extras.language), labelled as such on screen.",
+      "qa": true,
+      "youtube_title": "A plumber’s website: quick tour of an example site #Shorts",
+      "demo_footage": "fontaneria-a/en (Sundog Plumbing, Phoenix, fictional) on iPhone, then fontaneria-a/es (Junta Seca, Málaga, fictional)",
+      "music": "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+    },
+    {
+      "id": "W50-04",
+      "title": "How it works, in 4 steps",
+      "type": "carousel",
+      "track": "local-business",
+      "grid_position": 4,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-1.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-1.png",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-2.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-2.png",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-3.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-3.png",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-4.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-4.png",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-5.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-5.png"
+      ],
+      "captions": {
+        "en": "How it works, in 4 steps:\n\n1. See your example. We send you an example website made for your business. No commitment.\n2. Say yes on WhatsApp. Send your logo, a few photos of your work, your services and the areas you serve.\n3. Live in 48 hours. We tailor it to your brand and launch it. You get a link to share.\n4. We take care of it. Hosting, security and one change a month. Add extras anytime.",
+        "es": "Cómo funciona: 1. Ves tu ejemplo, sin compromiso. 2. Nos dices «sí» por WhatsApp y nos mandas tu logo, unas fotos, tus servicios y tus zonas. 3. Online en 48 horas. 4. Nosotros la mantenemos: hosting, seguridad y un cambio al mes.",
+        "pt": "Como funciona: 1. Veja o seu exemplo, sem compromisso. 2. Feche pelo WhatsApp e mande seu logo, algumas fotos, seus serviços e as regiões que você atende. 3. No ar em 48 horas. 4. A gente cuida: hospedagem, segurança e uma alteração por mês."
+      },
+      "captions_by_platform": {
+        "instagram": "How it works, in 4 steps:\n\n1. See your example. We send you an example website made for your business. No commitment.\n2. Say yes on WhatsApp. Send your logo, a few photos of your work, your services and the areas you serve.\n3. Live in 48 hours. We tailor it to your brand and launch it. You get a link to share.\n4. We take care of it. Hosting, security and one change a month. Add extras anytime.\n\nLink in bio.\n\n—\n\nES · Cómo funciona: 1. Ves tu ejemplo, sin compromiso. 2. Nos dices «sí» por WhatsApp y nos mandas tu logo, unas fotos, tus servicios y tus zonas. 3. Online en 48 horas. 4. Nosotros la mantenemos: hosting, seguridad y un cambio al mes.\nEnlace en la bio.\n\nPT · Como funciona: 1. Veja o seu exemplo, sem compromisso. 2. Feche pelo WhatsApp e mande seu logo, algumas fotos, seus serviços e as regiões que você atende. 3. No ar em 48 horas. 4. A gente cuida: hospedagem, segurança e uma alteração por mês.\nLink na bio.\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #smallbusinessowner",
+        "facebook": "How it works, in 4 steps:\n\n1. See your example. We send you an example website made for your business. No commitment.\n2. Say yes on WhatsApp. Send your logo, a few photos of your work, your services and the areas you serve.\n3. Live in 48 hours. We tailor it to your brand and launch it. You get a link to share.\n4. We take care of it. Hosting, security and one change a month. Add extras anytime.\n\nGet your website: https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Cómo funciona: 1. Ves tu ejemplo, sin compromiso. 2. Nos dices «sí» por WhatsApp y nos mandas tu logo, unas fotos, tus servicios y tus zonas. 3. Online en 48 horas. 4. Nosotros la mantenemos: hosting, seguridad y un cambio al mes.\nTu web: https://stationbyte.com/es/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Como funciona: 1. Veja o seu exemplo, sem compromisso. 2. Feche pelo WhatsApp e mande seu logo, algumas fotos, seus serviços e as regiões que você atende. 3. No ar em 48 horas. 4. A gente cuida: hospedagem, segurança e uma alteração por mês.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #smallbusinessowner"
+      },
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#smallbusinessowner"
+      ],
+      "slot": {
+        "rule": "approval day + 3, 10:00 Europe/Madrid",
+        "day_offset": 3,
+        "time": "10:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-13T10:00:00+01:00"
+      },
+      "notes": "Steps and chat lines from pages.websites.steps and stepsVisual. Slide 1 is the cover and step 1.",
+      "qa": true,
+      "demo_footage": "reformas-c/en (Salal Remodeling, fictional) as the link preview in the chat, slide 1",
+      "music": "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+    },
+    {
+      "id": "W50-05",
+      "title": "Pick a look",
+      "type": "reel",
+      "track": "local-business",
+      "grid_position": 5,
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4",
+        "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/cover.png"
+      ],
+      "captions": {
+        "en": "Pick a look. We make it yours.\n\nThree designs per trade, ready to customize with your name, logo, colors and photos. Here: the three remodeling designs, on a MacBook and an iPhone. Live demos at stationbyte.com/demos.",
+        "es": "Elige un estilo. Lo hacemos tuyo. Tres diseños por oficio, listos para adaptar con tu nombre, tu logo, tus colores y tus fotos. Demos en stationbyte.com/demos.",
+        "pt": "Escolha o visual. Fica com a sua cara. Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Demos em stationbyte.com/demos."
+      },
+      "captions_by_platform": {
+        "instagram": "Pick a look. We make it yours.\n\nThree designs per trade, ready to customize with your name, logo, colors and photos. Here: the three remodeling designs, on a MacBook and an iPhone. Live demos at stationbyte.com/demos.\n\nLink in bio.\n\n—\n\nES · Elige un estilo. Lo hacemos tuyo. Tres diseños por oficio, listos para adaptar con tu nombre, tu logo, tus colores y tus fotos. Demos en stationbyte.com/demos.\nEnlace en la bio.\n\nPT · Escolha o visual. Fica com a sua cara. Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Demos em stationbyte.com/demos.\nLink na bio.\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#remodeling #contractors #websitedesign #smallbusiness #homeimprovement",
+        "facebook": "Pick a look. We make it yours.\n\nThree designs per trade, ready to customize with your name, logo, colors and photos. Here: the three remodeling designs, on a MacBook and an iPhone. Live demos at stationbyte.com/demos.\n\nGet your website: https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Elige un estilo. Lo hacemos tuyo. Tres diseños por oficio, listos para adaptar con tu nombre, tu logo, tus colores y tus fotos. Demos en stationbyte.com/demos.\nTu web: https://stationbyte.com/es/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Escolha o visual. Fica com a sua cara. Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Demos em stationbyte.com/demos.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#remodeling #contractors #websitedesign #smallbusiness #homeimprovement",
+        "youtube_shorts": "Pick a look. We make it yours.\n\nThree designs per trade, ready to customize with your name, logo, colors and photos. Here: the three remodeling designs, on a MacBook and an iPhone. Live demos at stationbyte.com/demos.\n\nGet your website: https://stationbyte.com/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Elige un estilo. Lo hacemos tuyo. Tres diseños por oficio, listos para adaptar con tu nombre, tu logo, tus colores y tus fotos. Demos en stationbyte.com/demos.\nTu web: https://stationbyte.com/es/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Escolha o visual. Fica com a sua cara. Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Demos em stationbyte.com/demos.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#remodeling #contractors #websitedesign #smallbusiness #homeimprovement",
+        "tiktok": "Pick a look. We make it yours.\n\nThree designs per trade, ready to customize with your name, logo, colors and photos. Here: the three remodeling designs, on a MacBook and an iPhone. Live demos at stationbyte.com/demos.\n\nGet your website: https://stationbyte.com/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Elige un estilo. Lo hacemos tuyo. Tres diseños por oficio, listos para adaptar con tu nombre, tu logo, tus colores y tus fotos. Demos en stationbyte.com/demos.\nTu web: https://stationbyte.com/es/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Escolha o visual. Fica com a sua cara. Três modelos por segmento, prontos para receber seu nome, seu logo, suas cores e suas fotos. Demos em stationbyte.com/demos.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#remodeling #contractors #websitedesign #smallbusiness #homeimprovement"
+      },
+      "hashtags": [
+        "#remodeling",
+        "#contractors",
+        "#websitedesign",
+        "#smallbusiness",
+        "#homeimprovement"
+      ],
+      "slot": {
+        "rule": "approval day + 2, 13:00 Europe/Madrid",
+        "day_offset": 2,
+        "time": "13:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-12T13:00:00+01:00"
+      },
+      "notes": "Copy from pages.websites.gallery.",
+      "qa": true,
+      "youtube_title": "Pick a look: 3 remodeling website designs #Shorts",
+      "demo_footage": "reformas-a/b/c en (Ledgerline Remodeling, Tabby & Pine, Salal Remodeling; fictional) on MacBook and iPhone",
+      "music": "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+    },
+    {
+      "id": "W50-06",
+      "title": "Our promises",
+      "type": "carousel",
+      "track": "local-business",
+      "grid_position": 6,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-1.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-1.png",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-2.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-2.png",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-3.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-3.png",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-4.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-4.png",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-5.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-5.png"
+      ],
+      "captions": {
+        "en": "Our promises:\n\nNo hidden fees. Every price is shown before you choose, and your first monthly payment isn’t due until your site is live and you’ve approved it.\nLive in 48 hours. 48 business hours from when we get your logo and photos.\nYour own domain. Included with Professional and the pack, registered in your name. If you ever leave, you keep it.\nOne person, on WhatsApp. You always deal with the same person. No call centers.",
+        "es": "Nuestras promesas: sin costes ocultos; online en 48 horas laborables desde que nos llegan tu logo y tus fotos; tu dominio a tu nombre (en Profesional y en el Pack); y una sola persona, por WhatsApp. Nada de centralitas.",
+        "pt": "Nossas promessas: sem custos escondidos; no ar em 48 horas úteis depois que a gente recebe seu logo e suas fotos; seu domínio no seu nome (no Profissional e no Pacote Completo); e uma pessoa só, no WhatsApp. Nada de call center."
+      },
+      "captions_by_platform": {
+        "instagram": "Our promises:\n\nNo hidden fees. Every price is shown before you choose, and your first monthly payment isn’t due until your site is live and you’ve approved it.\nLive in 48 hours. 48 business hours from when we get your logo and photos.\nYour own domain. Included with Professional and the pack, registered in your name. If you ever leave, you keep it.\nOne person, on WhatsApp. You always deal with the same person. No call centers.\n\nLink in bio.\n\n—\n\nES · Nuestras promesas: sin costes ocultos; online en 48 horas laborables desde que nos llegan tu logo y tus fotos; tu dominio a tu nombre (en Profesional y en el Pack); y una sola persona, por WhatsApp. Nada de centralitas.\nEnlace en la bio.\n\nPT · Nossas promessas: sem custos escondidos; no ar em 48 horas úteis depois que a gente recebe seu logo e suas fotos; seu domínio no seu nome (no Profissional e no Pacote Completo); e uma pessoa só, no WhatsApp. Nada de call center.\nLink na bio.\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #smallbusinessowner",
+        "facebook": "Our promises:\n\nNo hidden fees. Every price is shown before you choose, and your first monthly payment isn’t due until your site is live and you’ve approved it.\nLive in 48 hours. 48 business hours from when we get your logo and photos.\nYour own domain. Included with Professional and the pack, registered in your name. If you ever leave, you keep it.\nOne person, on WhatsApp. You always deal with the same person. No call centers.\n\nGet your website: https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\n—\n\nES · Nuestras promesas: sin costes ocultos; online en 48 horas laborables desde que nos llegan tu logo y tus fotos; tu dominio a tu nombre (en Profesional y en el Pack); y una sola persona, por WhatsApp. Nada de centralitas.\nTu web: https://stationbyte.com/es/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nPT · Nossas promessas: sem custos escondidos; no ar em 48 horas úteis depois que a gente recebe seu logo e suas fotos; seu domínio no seu nome (no Profissional e no Pacote Completo); e uma pessoa só, no WhatsApp. Nada de call center.\nSeu site: https://stationbyte.com/pt-br/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on\n\nExample businesses and data. / Negocios y datos de ejemplo. / Negócios e dados de exemplo.\n\n#smallbusiness #localbusiness #websitedesign #contractors #smallbusinessowner"
+      },
+      "hashtags": [
+        "#smallbusiness",
+        "#localbusiness",
+        "#websitedesign",
+        "#contractors",
+        "#smallbusinessowner"
+      ],
+      "slot": {
+        "rule": "approval day + 1, 10:00 Europe/Madrid",
+        "day_offset": 1,
+        "time": "10:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-11T10:00:00+01:00"
+      },
+      "notes": "Promises from pages.websites.promises, word for word on the slides.",
+      "qa": true,
+      "music": "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+    },
+    {
+      "id": "W50-07",
+      "title": "From idea to running software in four stages",
+      "type": "linkedin-document",
+      "track": "studio",
+      "grid_position": null,
+      "platforms": [
+        "linkedin"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/07-linkedin-document-four-stages/from-idea-to-running-software.1080x1350.pdf",
+        "marketing/social/out/2026-W50-starter-grid/07-linkedin-document-four-stages/cover.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/07-linkedin-document-four-stages/cover.png"
+      ],
+      "captions": {
+        "en": "From idea to running software, in four stages.\n\nHere’s how we take a product from the first conversation to production, and what you get at each step:\n\n1. Discover: a written scope and success criteria, the risks and how we’ll reduce them, a plan and an estimate.\n2. Design: a prototype you can tap through before we write production code.\n3. Build: working software every week, on a staging link you can open at any time.\n4. Operate: launch with monitoring, alerts and backups. We stay on after go-live.\n\nCode, cloud, app stores and third-party services live in accounts you own from day one, and once invoices are paid, everything we make is yours.\n\nThe full process:"
+      },
+      "captions_by_platform": {
+        "linkedin": "From idea to running software, in four stages.\n\nHere’s how we take a product from the first conversation to production, and what you get at each step:\n\n1. Discover: a written scope and success criteria, the risks and how we’ll reduce them, a plan and an estimate.\n2. Design: a prototype you can tap through before we write production code.\n3. Build: working software every week, on a staging link you can open at any time.\n4. Operate: launch with monitoring, alerts and backups. We stay on after go-live.\n\nCode, cloud, app stores and third-party services live in accounts you own from day one, and once invoices are paid, everything we make is yours.\n\nThe full process:\nhttps://stationbyte.com/process?utm_source=linkedin&utm_medium=organic-social&utm_campaign=brand-always-on\n\n#softwaredevelopment #productdevelopment #startups #saas #productdesign"
+      },
+      "hashtags": [
+        "#softwaredevelopment",
+        "#productdevelopment",
+        "#startups",
+        "#saas",
+        "#productdesign"
+      ],
+      "slot": {
+        "rule": "first Tuesday after approval, 09:00 Europe/Madrid",
+        "time": "09:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-15T09:00:00+01:00"
+      },
+      "notes": "English only (spec D12). Upload the PDF as a document post; the cover MP4 is a preview for the review page (LinkedIn document posts show the PDF itself).",
+      "qa": true,
+      "reshare_personal_profile": "How we run a build at StationByte: discover, design, build, operate. A clickable prototype before production code, a release to staging every week, and we stay on after launch. Your accounts and your code are yours from day one. The four stages, page by page, in the document below."
+    },
+    {
+      "id": "W50-08",
+      "title": "Calenspot: booking that runs itself",
+      "type": "linkedin-video",
+      "track": "studio",
+      "grid_position": null,
+      "platforms": [
+        "linkedin"
+      ],
+      "files": [
+        "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4",
+        "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/poster.png"
+      ],
+      "captions": {
+        "en": "Booking that runs itself.\n\nCalenspot is our own product: online booking for service businesses like hair salons, physical therapists, personal trainers and consultants. We designed, built and run it, from the database to the reminders.\n\nWhat it does:\n• A booking page per business, shared from a bio, a Google profile or a website\n• Only real free slots, worked out from each person’s hours and existing bookings\n• On paid plans, bookings land in Google Calendar\n• Email reminders 24 hours and 1 hour before, and WhatsApp on paid plans\n• Teams of up to 20 people; booking pages in six languages\n\nHow it’s built: checkout, plan changes and failed payments are covered by end-to-end tests, and one cross-platform codebase serves the web app and the iPhone, iPad and Android apps.\n\nThe case study:"
+      },
+      "captions_by_platform": {
+        "linkedin": "Booking that runs itself.\n\nCalenspot is our own product: online booking for service businesses like hair salons, physical therapists, personal trainers and consultants. We designed, built and run it, from the database to the reminders.\n\nWhat it does:\n• A booking page per business, shared from a bio, a Google profile or a website\n• Only real free slots, worked out from each person’s hours and existing bookings\n• On paid plans, bookings land in Google Calendar\n• Email reminders 24 hours and 1 hour before, and WhatsApp on paid plans\n• Teams of up to 20 people; booking pages in six languages\n\nHow it’s built: checkout, plan changes and failed payments are covered by end-to-end tests, and one cross-platform codebase serves the web app and the iPhone, iPad and Android apps.\n\nThe case study:\nhttps://stationbyte.com/work/calenspot?utm_source=linkedin&utm_medium=organic-social&utm_campaign=brand-always-on\n\n#saas #softwaredevelopment #productdevelopment #startups #buildinpublic"
+      },
+      "hashtags": [
+        "#saas",
+        "#softwaredevelopment",
+        "#productdevelopment",
+        "#startups",
+        "#buildinpublic"
+      ],
+      "slot": {
+        "rule": "the Thursday after it, 09:00 Europe/Madrid",
+        "time": "09:00",
+        "tz": "Europe/Madrid",
+        "example": "2026-12-17T09:00:00+01:00"
+      },
+      "notes": "English only (spec D12). Facts from the live case study page. Diagram-led (no product footage of Calenspot in this batch).",
+      "qa": true,
+      "reshare_personal_profile": "Calenspot is our own product, and we run it day to day: booking pages, reminders that send themselves, Google Calendar, teams, and billing covered by end-to-end tests. One codebase serves web, iPhone, iPad and Android. The case study walks through the decisions behind it."
+    }
+  ]
+}

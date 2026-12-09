@@ -291,6 +291,19 @@
         "https://www.linkedin.com/company/147100976/admin/edit/?editPageActiveTab=locations"
       ],
       "status": "done"
+    },
+    {
+      "id": "S-0026",
+      "date": "2026-12-09",
+      "kind": "asset",
+      "platform": "all",
+      "summary": "Starter grid W50 rendered as a draft: 6 local-business posts (Reels 1, 3, 5; carousels 2, 4, 6; EN with ES/PT caption blocks, captions assembled per platform) and 2 LinkedIn studio posts (7: 7-page document on the four stages; 8: Calenspot case video linking /work/calenspot). Demo footage from fresh headless recordings of the live demo sites with the EXAMPLE chip; sample ratings and reviews blurred; silent masters. Automated QA passes (format, frames, OCR of 126 phrases, no 'SkedEz', EXAMPLE chip on 104 demo frames). Claims checked against messages/en.json and src/content/websites.ts on main. Review page published for owner approval; nothing published or scheduled. batch.json status: draft.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json",
+        "marketing/social/briefs/2026-W50-starter-grid/qa.json",
+        "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
+      ],
+      "status": "open"
     }
   ]
 }

@@ -1,0 +1,115 @@
+"""Write batch.json (status "draft") from brief.json and the rendered files listed in out/.../manifest.json.
+
+    python batch.py                         # slots shown relative to the approval day, with an example
+    python batch.py --approved-on 2026-12-12 # example dates from that approval day
+
+Captions are assembled per platform: English, the link line (Instagram: "Link in bio"; Facebook, TikTok and YouTube:
+the UTM link), a Spanish and a Portuguese block with their own link line, the disclosure, then the hashtags.
+Grid order: item 1 is the newest (top-left), so it is posted last; local posts go out one per day from the day after
+approval (Reels 13:00, carousels 10:00, Madrid), LinkedIn on the next Tuesday and Thursday at 09:00.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SOCIAL = HERE.parents[1]
+OUT = SOCIAL / "out/2026-W50-starter-grid"
+TZ_NOTE = "Europe/Madrid"
+
+
+def utm(tpl: str, platform: str, path: str = "") -> str:
+    return tpl.replace("{platform}", platform).replace("{path}", path)
+
+
+def assemble(brief: dict, item: dict, platform: str) -> str:
+    c, links, disc = item["captions"], brief["links"], brief["disclosure"]
+    tags = " ".join(item["hashtags"][:5])
+    if platform == "linkedin":
+        return f"{c['en']}\n{utm(links['linkedin'], 'linkedin', item['linkedin_path'])}\n\n{tags}"
+    if platform == "instagram":
+        en_link, es_link, pt_link = "Link in bio.", "Enlace en la bio.", "Link na bio."
+    else:
+        src = "youtube" if platform == "youtube_shorts" else platform
+        en_link = f"Get your website: {utm(links['utm'], src)}"
+        es_link = f"Tu web: {utm(links['utm_es'], src)}"
+        pt_link = f"Seu site: {utm(links['utm_pt'], src)}"
+    return (f"{c['en']}\n\n{en_link}\n\n—\n\nES · {c['es']}\n{es_link}\n\nPT · {c['pt']}\n{pt_link}\n\n"
+            f"{disc['en']} / {disc['es']} / {disc['pt']}\n\n{tags}")
+
+
+def slots(items, approved_on: dt.date | None):
+    """Local grid: item 6 first ... item 1 last (newest top-left). LinkedIn: next Tuesday, then the Thursday after it."""
+    out = {}
+    local = [i for i in items if i["track"] == "local-business"]
+    order = sorted(local, key=lambda i: -i["grid_position"])
+    for day, it in enumerate(order, 1):
+        time = "13:00" if it["type"] == "reel" else "10:00"
+        s = {"rule": f"approval day + {day}, {time} {TZ_NOTE}", "day_offset": day, "time": time, "tz": TZ_NOTE}
+        if approved_on:
+            s["example"] = f"{(approved_on + dt.timedelta(days=day)).isoformat()}T{time}:00+01:00"
+        out[it["id"]] = s
+    li = [i for i in items if i["track"] == "studio"]
+    if approved_on:
+        d = approved_on + dt.timedelta(days=1)
+        while d.weekday() != 1:
+            d += dt.timedelta(days=1)
+        tue, thu = d, d + dt.timedelta(days=2)
+    for it, (rule, day) in zip(li, (("first Tuesday after approval", "tue"), ("the Thursday after it", "thu"))):
+        s = {"rule": f"{rule}, 09:00 {TZ_NOTE}", "time": "09:00", "tz": TZ_NOTE}
+        if approved_on:
+            s["example"] = f"{(tue if day == 'tue' else thu).isoformat()}T09:00:00+01:00"
+        out[it["id"]] = s
+    return out
+
+
+def write(approved_on: dt.date | None = None):
+    brief = json.loads((HERE / "brief.json").read_text())
+    manifest = json.loads((OUT / "manifest.json").read_text()) if (OUT / "manifest.json").exists() else {}
+    qa = json.loads((HERE / "qa.json").read_text()) if (HERE / "qa.json").exists() else {}
+    example_day = approved_on or dt.date(2026, 12, 10)
+    sl = slots(brief["items"], example_day)
+    items = []
+    for it in brief["items"]:
+        plats = it["platforms"]
+        entry = {
+            "id": it["id"], "title": it["title"], "type": it["type"], "track": it["track"], "grid_position": it["grid_position"],
+            "platforms": plats,
+            "files": manifest.get(it["id"], {}).get("files", []),
+            "captions": {"en": it["captions"]["en"], **({"es": it["captions"]["es"], "pt": it["captions"]["pt"]} if "es" in it["captions"] else {})},
+            "captions_by_platform": {p: assemble(brief, it, p) for p in plats},
+            "hashtags": it["hashtags"][:5],
+            "slot": sl[it["id"]],
+            "notes": it.get("notes", ""),
+            "qa": qa.get("items", {}).get(it["id"], {}).get("ok"),
+        }
+        if "youtube_title" in it:
+            entry["youtube_title"] = it["youtube_title"]
+        if "reshare" in it:
+            entry["reshare_personal_profile"] = it["reshare"]
+        if it.get("demo"):
+            entry["demo_footage"] = it["demo"]
+        if it["track"] == "local-business":
+            entry["music"] = "Silent master: pick a track from Meta's licensed library at publish time (Instagram/Facebook); TikTok/YouTube use their own libraries."
+        items.append(entry)
+    batch = {
+        "batch": brief["batch"], "status": "draft", "created": brief["created"],
+        "approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner.",
+        "slot_example_assumes_approval_on": example_day.isoformat(),
+        "posting_order_note": "Grid order is newest top-left: post W50-06 first and W50-01 last so the grid reads 1-6 from the top left.",
+        "links_note": "TikTok captions don't make links clickable; the profile link carries the same UTM.",
+        "items": items,
+    }
+    (HERE / "batch.json").write_text(json.dumps(batch, indent=2, ensure_ascii=False) + "\n")
+    print("wrote", HERE / "batch.json")
+    return batch
+
+
+if __name__ == "__main__":
+    day = None
+    if "--approved-on" in sys.argv:
+        day = dt.date.fromisoformat(sys.argv[sys.argv.index("--approved-on") + 1])
+    write(day)

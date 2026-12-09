@@ -1,0 +1,1473 @@
+{
+  "batch": "2026-W50-starter-grid",
+  "items": {
+    "W50-01": {
+      "kind": "reel",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1920,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 16.5,
+            "frames": 495,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 4.03
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 1.8,
+              "scores": {
+                "StationByte": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 7.6,
+              "scores": {
+                "Websites for local businesses": 1.0,
+                "Your website.": 1.0,
+                "No hidden fees.": 1.0,
+                "Live in 48 hours": 1.0,
+                "From $29/month": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 12.0,
+              "scores": {
+                "Example site · Remodeling": 1.0,
+                "Built with your logo,": 1.0,
+                "photos and services.": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 16.3,
+              "scores": {
+                "Your website.": 1.0,
+                "No hidden fees.": 1.0,
+                "stationbyte.com/websites": 1.0,
+                "Live in 48 hours · From $29/month": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [
+            {
+              "window": [
+                8.4,
+                13.2
+              ],
+              "frames_checked": 9,
+              "missing_at": [],
+              "ok": true
+            }
+          ],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/cover.png": {
+          "size": [
+            1080,
+            1920
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-02": {
+      "kind": "carousel",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-1.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 7.0,
+            "frames": 210,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 2.47
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 6.8,
+              "scores": {
+                "Websites for local businesses": 1.0,
+                "What a $29/month": 1.0,
+                "website includes": 1.0,
+                "(and what it doesn’t).": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [
+            {
+              "window": [
+                0.0,
+                6.8
+              ],
+              "frames_checked": 13,
+              "missing_at": [],
+              "ok": true
+            }
+          ],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-1.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-2.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.5
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Essential plan": 1.0,
+                "$29/month includes": 1.0,
+                "Full website with your logo, colors, and photos": 1.0,
+                "Call and WhatsApp buttons": 1.0,
+                "Estimate request form": 1.0,
+                "Hosting, SSL certificate, and legal pages": 1.0,
+                "One small change every month": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-2.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-3.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.5,
+            "frames": 195,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.57
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 6.3,
+              "scores": {
+                "Professional plan · $35/month": 1.0,
+                "For $6 more,": 1.0,
+                "your own domain.": 1.0,
+                "yourbusiness.com": 1.0,
+                "Your own domain, in your name": 1.0,
+                "Domain renewal included": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-3.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-4.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 7.0,
+            "frames": 210,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.62
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 6.8,
+              "scores": {
+                "No setup fee.": 1.0,
+                "12-month minimum.": 1.0,
+                "No setup fee for the website itself": 1.0,
+                "12-month minimum, then month to month": 1.0,
+                "US sales tax may apply depending on your state": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-4.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-5.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.43
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Want yours": 1.0,
+                "live this week?": 1.0,
+                "stationbyte.com/websites": 1.0,
+                "From $29/month · Live in 48 hours": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-5.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-03": {
+      "kind": "reel",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1920,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 24.633,
+            "frames": 739,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 7.11
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 2.0,
+              "scores": {
+                "Quick tour · Example site": 1.0,
+                "A plumber’s website,": 1.0,
+                "live in 48 hours.": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 3.59,
+              "scores": {
+                "01 · Your brand": 0.923,
+                "Your logo, colors and photos.": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 7.31,
+              "scores": {
+                "02 · Call button": 1.0,
+                "One tap to call you.": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 10.12,
+              "scores": {
+                "03 · WhatsApp": 1.0,
+                "WhatsApp on every service.": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 15.35,
+              "scores": {
+                "04 · Estimate form": 1.0,
+                "Requests come straight to you.": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 20.88,
+              "scores": {
+                "Extra · Second language": 1.0,
+                "English ⇄ Español, one tap.": 0.88
+              },
+              "ok": true
+            },
+            {
+              "t": 24.34,
+              "scores": {
+                "Want yours": 1.0,
+                "live this week?": 1.0,
+                "stationbyte.com/websites": 1.0,
+                "From $29/month · No hidden fees": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [
+            {
+              "window": [
+                1.0,
+                21.04
+              ],
+              "frames_checked": 40,
+              "missing_at": [],
+              "ok": true
+            }
+          ],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/cover.png": {
+          "size": [
+            1080,
+            1920
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-04": {
+      "kind": "carousel",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-1.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 7.0,
+            "frames": 210,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 1.01
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 6.8,
+              "scores": {
+                "How it works · 4 steps": 1.0,
+                "From example": 1.0,
+                "to live site.": 1.0,
+                "See your example": 1.0,
+                "Here’s the example we made for your business:": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [
+            {
+              "window": [
+                0.0,
+                6.8
+              ],
+              "frames_checked": 13,
+              "missing_at": [],
+              "ok": true
+            }
+          ],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-1.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-2.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.48
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Say yes on WhatsApp": 1.0,
+                "Looks great. Let’s do it.": 1.0,
+                "Logo": 1.0,
+                "Photos": 1.0,
+                "Services": 1.0,
+                "Areas": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-2.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-3.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.34
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Live in 48 hours": 1.0,
+                "We tailor it to your brand and launch it.": 1.0,
+                "Live": 1.0,
+                "48 business hours from when we get your logo and photos.": 0.893
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-3.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-4.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.39
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "We take care of it": 1.0,
+                "Hosting and security": 1.0,
+                "One change every month": 1.0,
+                "Backups": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-4.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-5.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.43
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Want yours": 1.0,
+                "live this week?": 1.0,
+                "stationbyte.com/websites": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-5.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-05": {
+      "kind": "reel",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1920,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 20.2,
+            "frames": 606,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 8.26
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 4.6,
+              "scores": {
+                "Pick a look.": 1.0,
+                "We make it yours.": 1.0,
+                "Design 1": 1.0,
+                "Ledgerline Remodeling · Austin": 0.929
+              },
+              "ok": true
+            },
+            {
+              "t": 9.6,
+              "scores": {
+                "Design 2": 1.0,
+                "Tabby & Pine · Charleston": 0.913
+              },
+              "ok": true
+            },
+            {
+              "t": 14.5,
+              "scores": {
+                "Design 3": 1.0,
+                "Salal Remodeling · Portland": 0.92
+              },
+              "ok": true
+            },
+            {
+              "t": 19.9,
+              "scores": {
+                "Three designs per trade": 1.0,
+                "Your name, logo,": 1.0,
+                "colors and photos.": 1.0,
+                "Live in 48 hours.": 1.0,
+                "stationbyte.com/websites": 1.0,
+                "Live demos: stationbyte.com/demos": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [
+            {
+              "window": [
+                2.0,
+                16.5
+              ],
+              "frames_checked": 29,
+              "missing_at": [],
+              "ok": true
+            }
+          ],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/cover.png": {
+          "size": [
+            1080,
+            1920
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-06": {
+      "kind": "carousel",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-1.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.5,
+            "frames": 195,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.48
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 6.3,
+              "scores": {
+                "Our promises.": 1.0,
+                "No hidden fees": 1.0,
+                "Every price is shown before you choose.": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-1.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-2.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.38
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Live in 48 hours": 1.0,
+                "48 business hours from when we get your logo and photos.": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-2.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-3.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.37
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Your own domain": 1.0,
+                "registered in your name. If you ever leave, you keep it.": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-3.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-4.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.32
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "One person, on": 1.0,
+                "WhatsApp": 1.0,
+                "You always deal with the same person. No call centers.": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-4.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-5.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 6.0,
+            "frames": 180,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.43
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 5.8,
+              "scores": {
+                "Want yours": 1.0,
+                "live this week?": 1.0,
+                "stationbyte.com/websites": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-5.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-07": {
+      "kind": "linkedin-document",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/07-linkedin-document-four-stages/from-idea-to-running-software.1080x1350.pdf": {
+          "pages": 7,
+          "page_size_pt": "810 x 1012.5 pts",
+          "page_size_px": "1080x1350",
+          "text_found": {
+            "From idea to running": true,
+            "Discover.": true,
+            "Design.": true,
+            "Build.": true,
+            "Operate.": true,
+            "A rhythm you": true,
+            "Your accounts,": true,
+            "stationbyte.com/process": true
+          },
+          "old_name": false,
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/07-linkedin-document-four-stages/cover.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 8.0,
+            "frames": 240,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 0.64
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 7.8,
+              "scores": {
+                "How we build · StationByte": 1.0,
+                "From idea to running": 1.0,
+                "software in four stages.": 1.0,
+                "Discover": 1.0,
+                "Design": 1.0,
+                "Build": 1.0,
+                "Operate": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/07-linkedin-document-four-stages/cover.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    },
+    "W50-08": {
+      "kind": "linkedin-video",
+      "ok": true,
+      "files": {
+        "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4": {
+          "probe": {
+            "width": 1080,
+            "height": 1350,
+            "fps": 30.0,
+            "codec": "h264",
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "color": {
+              "space": "bt709",
+              "primaries": "bt709",
+              "transfer": "bt709",
+              "range": "tv"
+            },
+            "duration": 20.0,
+            "frames": 600,
+            "audio_tracks": [],
+            "faststart": true,
+            "size_mb": 1.95
+          },
+          "spec": {
+            "size": true,
+            "fps_30": true,
+            "h264_high": true,
+            "yuv420p": true,
+            "bt709": true,
+            "faststart": true,
+            "silent": true,
+            "duration": true
+          },
+          "black_spans": [],
+          "blank_frames_s": [],
+          "freezes": [],
+          "ocr": [
+            {
+              "t": 10.2,
+              "scores": {
+                "Case study · Calenspot": 1.0,
+                "Booking that": 1.0,
+                "runs itself.": 1.0,
+                "Choose a service": 1.0,
+                "Pick a free time": 1.0,
+                "Booked": 1.0,
+                "Reminded": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 16.0,
+              "scores": {
+                "How it’s built": 1.0,
+                "Billing tested like it’s money, because it is": 1.0,
+                "One codebase for the app": 1.0,
+                "Self-serve from the first minute": 1.0
+              },
+              "ok": true
+            },
+            {
+              "t": 19.8,
+              "scores": {
+                "Live at": 1.0,
+                "calenspot.com": 1.0,
+                "Designed, built, and run by StationByte.": 1.0
+              },
+              "ok": true
+            }
+          ],
+          "example_chip": [],
+          "old_name_frames_s": [],
+          "ok": true
+        },
+        "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/poster.png": {
+          "size": [
+            1080,
+            1350
+          ],
+          "ok": true,
+          "old_name": false
+        }
+      }
+    }
+  },
+  "layout": {
+    "reel1": {
+      "ok": true,
+      "issues": {}
+    },
+    "reel3": {
+      "ok": true,
+      "issues": {}
+    },
+    "reel5": {
+      "ok": true,
+      "issues": {}
+    },
+    "car2-1": {
+      "ok": true,
+      "issues": {}
+    },
+    "car2-2": {
+      "ok": true,
+      "issues": {}
+    },
+    "car2-3": {
+      "ok": true,
+      "issues": {}
+    },
+    "car2-4": {
+      "ok": true,
+      "issues": {}
+    },
+    "car2-5": {
+      "ok": true,
+      "issues": {}
+    },
+    "car4-1": {
+      "ok": true,
+      "issues": {}
+    },
+    "car4-2": {
+      "ok": true,
+      "issues": {}
+    },
+    "car4-3": {
+      "ok": true,
+      "issues": {}
+    },
+    "car4-4": {
+      "ok": true,
+      "issues": {}
+    },
+    "car4-5": {
+      "ok": true,
+      "issues": {}
+    },
+    "car6-1": {
+      "ok": true,
+      "issues": {}
+    },
+    "car6-2": {
+      "ok": true,
+      "issues": {}
+    },
+    "car6-3": {
+      "ok": true,
+      "issues": {}
+    },
+    "car6-4": {
+      "ok": true,
+      "issues": {}
+    },
+    "car6-5": {
+      "ok": true,
+      "issues": {}
+    },
+    "li7-cover": {
+      "ok": true,
+      "issues": {}
+    },
+    "li8-calenspot": {
+      "ok": true,
+      "issues": {}
+    }
+  },
+  "all_ok": true
+}
