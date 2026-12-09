@@ -11,6 +11,19 @@ export const calenspot = {
   googlePlay: "https://play.google.com/store/apps/details?id=com.calenspot.app",
 };
 
+/**
+ * The published plans (Free, Pro, Teams) as one schema.org offer. Google rejects a Product with no offers,
+ * review or rating ("product snippets"). Keep in step with the `calenspot.pricing` copy in messages.
+ */
+export const calenspotOffers = {
+  "@type": "AggregateOffer",
+  priceCurrency: "EUR",
+  lowPrice: "0",
+  highPrice: "24.90",
+  offerCount: 3,
+  url: calenspot.url,
+} as const;
+
 /** The app screens shown on the site, in this order (real screenshots from the app, with a sample business). */
 export const appScreens = ["today", "calendar", "booking"] as const;
 export type AppScreen = (typeof appScreens)[number];
