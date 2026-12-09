@@ -47,3 +47,6 @@ messages/*.d.json.ts
 
 # Playwright MCP screenshots and snapshots
 /.playwright-mcp
+
+# social media renders (rebuild with the scripts in marketing/social)
+/marketing/social/out/

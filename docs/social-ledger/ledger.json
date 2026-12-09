@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "S-0001",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "instagram",
+      "summary": "Instagram @stationbyte audit: professional account, category Product/service, public email contact@stationbyte.com; no photo, bio or website; 0 posts, 0 followers; no WhatsApp or phone; Accounts Center shows 1 profile (not linked to a Facebook Page or business portfolio).",
+      "evidence": [
+        "https://www.instagram.com/stationbyte/"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0002",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "facebook",
+      "summary": "Meta business portfolio 675558588299908 is named 'SkedEz' (legal name StationByte, LLC; website stationbyte.com; verification Unverified) and holds only the Calenspot Page and @calenspot. No StationByte Facebook Page exists.",
+      "evidence": [
+        "https://business.facebook.com/latest/settings/business_info?business_id=675558588299908"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0003",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "all",
+      "summary": "Handle check: stationbyte free on YouTube (@stationbyte 404), TikTok (@stationbyte not found) and LinkedIn (company/stationbyte not found). The YouTube account contact@stationbyte.com has only the Calenspot channel.",
+      "evidence": [
+        "https://www.youtube.com/@stationbyte",
+        "https://www.tiktok.com/@stationbyte",
+        "https://www.linkedin.com/company/stationbyte/"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0004",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "site",
+      "summary": "stationbyte.com: no links to social profiles; Organization JSON-LD has no sameAs (only the founder's links); no analytics loaded (WhatsAppCta calls plausible/umami only if present); production Coolify app l4osggs4o00okk44c8kkk00c has no NEXT_PUBLIC_WEBSITES_WHATSAPP, so all WhatsApp buttons on /websites fall back to /contact.",
+      "evidence": [
+        "src/content/schema.ts",
+        "src/components/websites/WhatsAppCta.tsx",
+        "https://stationbyte.com/websites"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0005",
+      "date": "2026-12-09",
+      "kind": "decision",
+      "platform": "all",
+      "summary": "Owner decisions D1-D11 (chat, 2026-12-09): lead with /websites, studio second; English first with Spanish and Portuguese; all platforms (Instagram, Facebook, LinkedIn, YouTube, TikTok, Threads); existing Meta portfolio renamed StationByte; AI voice, no face; 3 posts a week (Reel, carousel, Story); per-batch owner approval on a review page; GA4 analytics; bio link /websites with UTM and the site's WhatsApp number; organic only; weekly run Tuesday 10:00 Madrid.",
+      "evidence": [
+        "docs/specs/2026-12-09-social-launch.md"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0006",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "facebook",
+      "summary": "Business portfolio 675558588299908 renamed 'SkedEz' -> 'StationByte' (owner decision D4). Calenspot Page and @calenspot stay in it unchanged.",
+      "before": "SkedEz",
+      "after": "StationByte",
+      "evidence": [
+        "https://business.facebook.com/latest/settings/business_info?business_id=675558588299908"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "S-0007",
+      "date": "2026-12-09",
+      "kind": "finding",
+      "platform": "instagram",
+      "summary": "Correction to S-0001: @stationbyte is already in the StationByte business portfolio (ID 17841480784613334, owned by StationByte; Pablo Carvalho has partial access: Content, Community activity, Ads, Insights, Creator content and management). Accounts Center listing 1 profile only means it is not linked to a Facebook account, not that it is outside Business Suite. Still to do: StationByte Facebook Page to link.",
+      "evidence": [
+        "https://business.facebook.com/latest/settings/instagram_account?business_id=675558588299908&selected_asset_id=1551794621341648"
+      ],
+      "status": "open",
+      "supersedes": "S-0001"
+    },
+    {
+      "id": "S-0008",
+      "date": "2026-12-09",
+      "kind": "asset",
+      "platform": "all",
+      "summary": "Brand kit v1 built from the site's brand (ink #0A0A0B, paper #F6F6F4, signal #3046FF, Geist, 8-square mark): avatar 1080, LinkedIn logo 400, YouTube watermark 150, Facebook cover 1640x624, YouTube banner 2560x1440, LinkedIn cover 1128x191, 5 highlight covers, templates (carousel cover and slide 1080x1350, Reel cover and Story 1080x1920, YouTube thumbnail 1280x720). Demo screenshots from public/images/websites/examples carry an EXAMPLE label. Own work, no third-party assets. Profile copy for all platforms in marketing/social/profiles/profiles.json (awaiting approval). Review page published for the owner.",
+      "evidence": [
+        "https://claude.ai/artifact/DyngdtZRWdjbJEtcobBXJp",
+        "marketing/social/brand-kit/build.mjs",
+        "marketing/social/profiles/profiles.json"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "S-0009",
+      "date": "2026-12-09",
+      "kind": "change",
+      "platform": "all",
+      "summary": "Scheduled task stationbyte-social-weekly created: Tuesdays 10:00 Madrid (D11), modelled on calenspot-social-weekly; schedules only owner-approved batches, applies profiles only after profiles.json is approved.",
+      "evidence": [
+        "/Users/pabloitaloac/.claude/scheduled-tasks/stationbyte-social-weekly/SKILL.md"
+      ],
+      "status": "done"
+    }
+  ]
+}

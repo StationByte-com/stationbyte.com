@@ -16,3 +16,18 @@ The site is published in every language listed in `src/i18n/locales.ts` with nex
 - New pages: put them under `src/app/[locale]/`, call `loadLocale(params)` first, and build metadata with `pageMetadata({ locale, ... })` so canonical and hreflang are set. Add the path to `src/app/sitemap.ts`.
 - After changing a page headline, run `npm run og:build` to refresh social images in every language.
 
+
+## Social media (owner rule, 2026-12-09)
+
+StationByte's profiles (`stationbyte` on Instagram, Facebook, LinkedIn, YouTube, TikTok and Threads) follow
+`docs/specs/2026-12-09-social-launch.md`; every change, post and reading goes in `docs/social-ledger/ledger.json`
+(`npm run social:ledger`; never delete entries, mark them superseded).
+- Every batch of generated content (images, videos, captions, links) goes to the owner on a review page first.
+  Nothing is published or scheduled until the owner approves that batch, recorded in its `batch.json`. Profile
+  settings, the toolkit, renders and the ledger need no approval.
+- English first, with Spanish (Spain) and Portuguese (Brazil). AI voice, no face. Organic only, no spend.
+- Claims only from `src/content/` and the live site; no invented clients, reviews or numbers.
+- The Chrome profile signed in as contact@stationbyte.com also runs Calenspot's accounts: confirm the acting profile
+  is `@stationbyte`/StationByte before any change, and never touch `@calenspot` from StationByte work.
+- Owner-only actions (creating accounts, passwords, phone or ID verification, app-only settings): open the exact
+  page and name the single action.

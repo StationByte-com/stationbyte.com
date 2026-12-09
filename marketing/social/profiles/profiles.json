@@ -1,0 +1,77 @@
+{
+  "status": "awaiting-approval",
+  "note": "Profile copy for every StationByte profile (spec docs/specs/2026-12-09-social-launch.md, D2 English first, D9 links). Profiles show English; es and pt-br are the reference versions used where a platform allows a second language (YouTube) and in caption blocks. Claims from messages/*.json pages.websites and src/content/websites.ts.",
+  "handle": "stationbyte",
+  "instagram": {
+    "name": "StationByte · Websites for local businesses",
+    "category": "Web Designer",
+    "bio": "Websites for contractors and local businesses.\nLive in 48 hours · No hidden fees · From $29/mo\nOne person, on WhatsApp ↓",
+    "link": "https://stationbyte.com/websites?utm_source=instagram&utm_medium=organic-social&utm_campaign=brand-always-on",
+    "link_title": "Get your website",
+    "contact_buttons": [
+      "Email: contact@stationbyte.com",
+      "WhatsApp: the site's number (pending owner)"
+    ],
+    "highlights": [
+      "Websites",
+      "Prices",
+      "How it works",
+      "Demos",
+      "Contact"
+    ],
+    "bio_es": "Webs para reformas, fontaneros y negocios locales.\nOnline en 48 h · Sin costes ocultos · Desde 25 €/mes\nUna sola persona, por WhatsApp ↓",
+    "bio_pt": "Sites para autônomos e pequenos negócios.\nNo ar em 48 h · Sem custos escondidos · A partir de R$ 79/mês\nUma pessoa só, no WhatsApp ↓"
+  },
+  "facebook": {
+    "name": "StationByte",
+    "categories": [
+      "Website Designer",
+      "Software Company"
+    ],
+    "intro": "Websites for contractors and local businesses. Live in 48 hours. No hidden fees. From $29/month.",
+    "website": "https://stationbyte.com/websites?utm_source=facebook&utm_medium=organic-social&utm_campaign=brand-always-on",
+    "button": "Send WhatsApp message",
+    "instagram_link": "@stationbyte"
+  },
+  "linkedin": {
+    "name": "StationByte",
+    "url": "linkedin.com/company/stationbyte",
+    "industry": "Software Development",
+    "size": "2-10 employees",
+    "type": "Privately held",
+    "tagline": "Software studio for AI, SaaS, web and mobile. Websites for local businesses, live in 48 hours.",
+    "about": "StationByte is a software studio. We design, build, and run AI features, SaaS platforms, and web and mobile apps, from first prototype to production.\n\nFor contractors and local businesses we build professional websites with your logo, colors, and photos, live in 48 hours, with no hidden fees, from $29 a month.\n\nStationByte LLC, Newark, Delaware. Founded by Pablo Italo.",
+    "website": "https://stationbyte.com/?utm_source=linkedin&utm_medium=organic-social&utm_campaign=brand-always-on"
+  },
+  "youtube": {
+    "name": "StationByte",
+    "handle": "@stationbyte",
+    "description": "Websites for contractors and local businesses: tours of real example sites, what each plan includes, and tips to get found on Google. Live in 48 hours, no hidden fees, from $29 a month.\n\nAI voice. Example businesses and data.",
+    "description_es": "Webs para reformas, fontaneros y negocios locales: recorridos por webs de ejemplo, qué incluye cada plan y consejos para salir en Google. Online en 48 horas, sin costes ocultos, desde 25 € al mes.\n\nVoz generada con IA. Negocios y datos de ejemplo.",
+    "description_pt": "Sites para autônomos e pequenos negócios: tours por sites de exemplo, o que cada plano inclui e dicas para aparecer no Google. No ar em 48 horas, sem custos escondidos, a partir de R$ 79/mês.\n\nVoz gerada por IA. Negócios e dados de exemplo.",
+    "links": [
+      {
+        "title": "Get your website",
+        "url": "https://stationbyte.com/websites?utm_source=youtube&utm_medium=organic-social&utm_campaign=brand-always-on"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/stationbyte/"
+      }
+    ],
+    "playlists": [
+      "Website tours",
+      "Prices and plans",
+      "Tips for local businesses"
+    ]
+  },
+  "tiktok": {
+    "name": "StationByte",
+    "bio": "Websites for local businesses. Live in 48h. No hidden fees.",
+    "link": "https://stationbyte.com/websites?utm_source=tiktok&utm_medium=organic-social&utm_campaign=brand-always-on"
+  },
+  "threads": {
+    "bio": "Imported from Instagram",
+    "link": "https://stationbyte.com/websites?utm_source=threads&utm_medium=organic-social&utm_campaign=brand-always-on"
+  }
+}
