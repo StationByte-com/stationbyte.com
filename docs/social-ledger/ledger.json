@@ -241,11 +241,11 @@
       "date": "2026-12-09",
       "kind": "change",
       "platform": "all",
-      "summary": "WhatsApp Business on +34 697 37 56 03 rebranded on WhatsApp Web: picture (avatar-1080), cover (16:9, youtube-banner), description, websites (stationbyte.com/websites, instagram.com/stationbyte) and email contact@stationbyte.com. The previous personal-brand profile is saved in marketing/social/profiles/whatsapp-business-before-2026-12-09.json. The business name is read-only on the web and must be changed in the phone app (still 'Pablo Italo, Fractional CTO ...').",
+      "summary": "WhatsApp Business on +34 697 37 56 03 rebranded on WhatsApp Web: picture (avatar-1080), cover (16:9, youtube-banner), description, websites (stationbyte.com/websites, instagram.com/stationbyte) and email contact@stationbyte.com. The previous personal-brand profile is saved in marketing/social/profiles/whatsapp-business-before-2026-12-09.json. The business name is read-only on the web and must be changed in the phone app (still 'Pablo Italo, Fractional CTO ...'). Update: owner renamed it in the phone app; WhatsApp Web shows the name StationByte.",
       "evidence": [
         "marketing/social/profiles/whatsapp-business-before-2026-12-09.json"
       ],
-      "status": "open"
+      "status": "done"
     },
     {
       "id": "S-0022",
@@ -263,22 +263,22 @@
       "date": "2026-12-09",
       "kind": "change",
       "platform": "linkedin",
-      "summary": "LinkedIn company form filled in the Work profile (studio track): name StationByte, linkedin.com/company/stationbyte, website / with utm_source=linkedin, industry Software Development, 0-1 employees, privately held, logo linkedin-logo-400, studio tagline. The authorized-representative checkbox and Create page are left to the owner; about text, cover and specialties follow after creation. Update: owner created the page (company id 147100976, linkedin.com/company/stationbyte). Overview (about text), six specialties and the studio cover were added; the share-as-post prompt was declined. Company size reads 2-10 employees (the owner chose 0-1 on the review page), left unchanged pending the owner.",
+      "summary": "LinkedIn company form filled in the Work profile (studio track): name StationByte, linkedin.com/company/stationbyte, website / with utm_source=linkedin, industry Software Development, 0-1 employees, privately held, logo linkedin-logo-400, studio tagline. The authorized-representative checkbox and Create page are left to the owner; about text, cover and specialties follow after creation. Update: owner created the page (company id 147100976, linkedin.com/company/stationbyte). Overview (about text), six specialties and the studio cover were added; the share-as-post prompt was declined. Company size reads 2-10 employees (the owner chose 0-1 on the review page), kept: owner, 2026-12-09, \"let 2-10\".",
       "evidence": [
         "https://www.linkedin.com/company/stationbyte/"
       ],
-      "status": "open"
+      "status": "done"
     },
     {
       "id": "S-0024",
       "date": "2026-12-09",
       "kind": "finding",
       "platform": "linkedin",
-      "summary": "LinkedIn shows 'Add a valid email domain' (verifies stationbyte.com through a code sent to an @stationbyte.com address) and 'Add location'. Both need owner input; not done.",
+      "summary": "LinkedIn shows 'Add a valid email domain' (verifies stationbyte.com through a code sent to an @stationbyte.com address) and 'Add location'. Both need owner input; not done. Update: owner asked to confirm with the StationByte email; stationbyte.com was added as the page email domain (Settings > Job posting, approved by the page admin, no code needed) and the dashboard reminder cleared. Location is still empty.",
       "evidence": [
         "https://www.linkedin.com/company/147100976/admin/dashboard/"
       ],
-      "status": "open"
+      "status": "done"
     }
   ]
 }
