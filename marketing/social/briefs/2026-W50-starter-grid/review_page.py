@@ -38,12 +38,29 @@ for it in batch["items"]:
         "captions": it["captions"], "byPlatform": {PLAT.get(k, k): v for k, v in it["captions_by_platform"].items()},
         "slot": it["slot"]["example"], "slotRule": it["slot"]["rule"], "notes": it.get("notes") or "",
         "yt": it.get("youtube_title"), "reshare": it.get("reshare_personal_profile"),
-        "narration": [{"at": at, "text": t} for at, t in SOUND.ITEMS.get(it["id"][-2:], {}).get("lines", [])],
+        "narration": [{"at": at, "text": t} for at, t, *_ in SOUND.ITEMS.get(it["id"][-2:], {}).get("lines", [])],
         "voice": VOICE_NAMES.get(SOUND.ITEMS.get(it["id"][-2:], {}).get("voice")), "sound": it.get("sound"),
         "media": MEDIA[it["id"]],
     })
 
 data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
-html = (HERE / "review_page.html").read_text().replace("/*DATA*/[]", data)
+AUDIT = {}
+apath = HERE / "audit.json"
+if apath.exists():
+    for k, a in json.loads(apath.read_text()).items():
+        if not a["lines"]:
+            continue
+        m = a["mix"]
+        rows = []
+        for ln, ml in zip(a["lines"], m["lines"]):
+            notes = [{"level": f["level"], "text": f"{f['check']}: {f.get('word', '')} {f['detail']}".strip()}
+                     for f in ln["findings"] + ml["findings"]]
+            rows.append({"text": ln["text"], "heard": ml["heard"], "whisper": ml.get("whisper", ""), "vmr": ml["vmr_db"],
+                         "notes": notes})
+        mono = "clean" if m["mono"]["comb_db"] < 0.5 and m["mono"]["level_db"] > -1 else f"ripple {m['mono']['comb_db']} dB"
+        AUDIT[k] = {"fails": a["fails"], "warns": a["warns"], "lufs": m["loudness"]["lufs"],
+                    "tp": m["loudness"]["true_peak"], "mono": mono, "lines": rows}
+html = ((HERE / "review_page.html").read_text().replace("/*DATA*/[]", data)
+        .replace("/*AUDIT*/{}", json.dumps(AUDIT, ensure_ascii=False).replace("</", "<\\/")))
 (OUT / "index.html").write_text(html)
 print("wrote", OUT / "index.html", len(html), "bytes")

@@ -55,7 +55,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, Whisper-checked). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-02",
@@ -162,7 +162,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, Whisper-checked). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-04",
@@ -269,7 +269,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, Whisper-checked). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-06",
@@ -402,7 +402,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, Whisper-checked). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     }
   ]
 }

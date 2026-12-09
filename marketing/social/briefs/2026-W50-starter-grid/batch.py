@@ -108,7 +108,7 @@ def write(approved_on: dt.date | None = None):
             entry["silent_masters"] = [f for f in entry["files"] if f.endswith(".mp4")]
             entry["files"] = [f.replace(".mp4", ".audio.mp4") if f.replace(".mp4", ".audio.mp4") in audio else f for f in entry["files"]]
             entry["sound"] = ("Original music generated in code (no licence or Content ID risk on any platform), "
-                              "-14 LUFS" + (", AI narration (Kokoro, Whisper-checked)" if it["id"] in VOICED else "")
+                              "-14 LUFS" + (", AI narration (Kokoro, phoneme-checked from the audio, see audit.md)" if it["id"] in VOICED else "")
                               + ". Post the .audio.mp4 files; keep the platform's own music off.")
         items.append(entry)
     batch = {

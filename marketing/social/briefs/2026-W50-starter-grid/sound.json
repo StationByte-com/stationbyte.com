@@ -7,68 +7,93 @@
     "lines": [
       {
         "at": 0.9,
-        "end": 1.91,
+        "end": 1.88,
+        "window": [
+          0.0,
+          3.0
+        ],
         "text": "StationByte.",
+        "phonemes": "stˈAʃənbˌIt.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
-        "heard": "Station Byte",
+        "heard": "Station Byte.",
         "wer": 0.0,
-        "seconds": 1.01,
+        "seconds": 0.98,
         "ok": true
       },
       {
         "at": 3.2,
-        "end": 5.11,
+        "end": 5.16,
+        "window": [
+          2.9,
+          8.0
+        ],
         "text": "Your website. No hidden fees.",
+        "phonemes": "jɔɹ wˈɛbsˌIt. nˈO hˈɪdᵊn fˈiz.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "Your website, no hidden fees.",
         "wer": 0.0,
-        "seconds": 1.91,
+        "seconds": 1.96,
         "ok": true
       },
       {
         "at": 5.3,
-        "end": 8.46,
+        "end": 8.62,
+        "window": [
+          2.9,
+          8.0
+        ],
         "text": "Live in 48 hours, from $29 a month.",
+        "phonemes": "lˈIv ɪn fˈɔɹTi ˈAt ˈWəɹz, fɹʌm twˈɛnti nˈIn dˈɑləɹz ɐ mˈʌnθ.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "Live in 48 hours from $29 a month.",
         "wer": 0.0,
-        "seconds": 3.16,
+        "seconds": 3.32,
         "ok": true
       },
       {
         "at": 8.6,
-        "end": 11.45,
+        "end": 11.62,
+        "window": [
+          7.9,
+          13.45
+        ],
         "text": "Built with your logo, your photos and your services.",
+        "phonemes": "bˈɪlt wɪð jɔɹ lˈOɡO, jɔɹ fˈOTOz ænd jɔɹ sˈɜɹvəsᵻz.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "Built with your logo, your photos, and your services.",
         "wer": 0.0,
-        "seconds": 2.85,
+        "seconds": 3.02,
         "ok": true
       },
       {
         "at": 13.6,
-        "end": 15.6,
+        "end": 15.55,
+        "window": [
+          13.05,
+          16.5
+        ],
         "text": "Get yours at stationbyte.com.",
+        "phonemes": "ɡˌɛt jˈɔɹz æt stˈAʃənbˌIt dˈɑt kˈɑm.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
-        "heard": "Get yours at stationbyte.com.",
+        "heard": "Get yours at StationByte.com.",
         "wer": 0.0,
-        "seconds": 2.0,
+        "seconds": 1.95,
         "ok": true
       }
     ],
     "out": "01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.audio.mp4",
     "loudness": {
-      "lufs": -14.6,
+      "lufs": -14.0,
       "true_peak": -1.5
     },
     "ok": true
@@ -81,80 +106,110 @@
     "lines": [
       {
         "at": 0.25,
-        "end": 3.09,
-        "text": "Here's a plumber's website, live in 48 hours.",
+        "end": 3.18,
+        "window": [
+          0.0,
+          2.2
+        ],
+        "text": "A plumber's website, live in 48 hours.",
+        "phonemes": "ɐ plˈʌməɹz wˈɛbsˌIt, lˈIv ɪn fˈɔɹTi ˈAt ˈWəɹz.",
         "voice": "af_heart",
-        "speed": 1.0,
-        "take": 1,
-        "heard": "Here's a plumber's website, live in 48 hours.",
+        "speed": 0.96,
+        "take": 2,
+        "heard": "A plumber's website, live in 48 hours.",
         "wer": 0.0,
-        "seconds": 2.84,
+        "seconds": 2.93,
         "ok": true
       },
       {
         "at": 4.05,
-        "end": 5.72,
+        "end": 5.77,
+        "window": [
+          3.94,
+          7.66
+        ],
         "text": "One tap, and they're calling you.",
+        "phonemes": "wˈʌn tˈæp, ænd ðɛɹ kˈɔlɪŋ ju.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "One tap and they're calling you.",
         "wer": 0.0,
-        "seconds": 1.67,
+        "seconds": 1.72,
         "ok": true
       },
       {
         "at": 7.8,
-        "end": 9.23,
+        "end": 9.44,
+        "window": [
+          7.66,
+          10.47
+        ],
         "text": "WhatsApp on every service.",
+        "phonemes": "wˈʌtsˌæp ˌɔn ˈɛvɹi sˈɜɹvəs.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "WhatsApp on every service.",
         "wer": 0.0,
-        "seconds": 1.43,
+        "seconds": 1.64,
         "ok": true
       },
       {
         "at": 10.7,
-        "end": 12.53,
+        "end": 12.6,
+        "window": [
+          10.47,
+          15.7
+        ],
         "text": "Estimate requests come straight to you.",
+        "phonemes": "ˈɛstəmət ɹəkwˈɛsts kˈʌm stɹˈAt tə ju.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "Estimate requests come straight to you.",
         "wer": 0.0,
-        "seconds": 1.83,
+        "seconds": 1.9,
         "ok": true
       },
       {
         "at": 15.9,
-        "end": 18.03,
+        "end": 18.28,
+        "window": [
+          15.7,
+          21.24
+        ],
         "text": "And a second language is one tap away.",
+        "phonemes": "ˌænd ɐ sˈɛkənd lˈæŋɡwɪʤ ɪz wˈʌn tˈæp əwˈA.",
         "voice": "af_heart",
-        "speed": 1.0,
-        "take": 1,
-        "heard": "and a second language is one tap away.",
+        "speed": 0.92,
+        "take": 4,
+        "heard": "And a second language is one tap away.",
         "wer": 0.0,
-        "seconds": 2.13,
+        "seconds": 2.38,
         "ok": true
       },
       {
         "at": 21.15,
-        "end": 24.43,
+        "end": 24.41,
+        "window": [
+          20.94,
+          24.64
+        ],
         "text": "Want yours live this week? Go to stationbyte.com.",
+        "phonemes": "wˈɑnt jˈɔɹz lˈIv ðɪs wˈik? ɡˌO tə stˈAʃənbˌIt dˈɑt kˈɑm.",
         "voice": "af_heart",
-        "speed": 1.0,
-        "take": 1,
+        "speed": 0.96,
+        "take": 2,
         "heard": "Want yours live this week? Go to stationbyte.com.",
         "wer": 0.0,
-        "seconds": 3.28,
+        "seconds": 3.26,
         "ok": true
       }
     ],
     "out": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.audio.mp4",
     "loudness": {
-      "lufs": -15.0,
+      "lufs": -14.2,
       "true_peak": -1.5
     },
     "ok": true
@@ -167,69 +222,94 @@
     "lines": [
       {
         "at": 0.3,
-        "end": 1.88,
+        "end": 2.13,
+        "window": [
+          0.0,
+          2.0
+        ],
         "text": "Pick a look. We make it yours.",
+        "phonemes": "pˈɪk ɐ lˈʊk. wˌi mˌAk ɪt jˈɔɹz.",
         "voice": "af_heart",
-        "speed": 1.0,
-        "take": 1,
+        "speed": 0.88,
+        "take": 5,
         "heard": "Pick a look, we make it yours.",
         "wer": 0.0,
-        "seconds": 1.58,
+        "seconds": 1.83,
         "ok": true
       },
       {
         "at": 2.6,
-        "end": 4.27,
+        "end": 4.37,
+        "window": [
+          2.0,
+          6.9
+        ],
         "text": "Three designs for every trade.",
+        "phonemes": "θɹˈi dəzˈInz fɔɹ ˈɛvɹi tɹˈAd.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "Three designs for every trade.",
         "wer": 0.0,
-        "seconds": 1.67,
+        "seconds": 1.77,
         "ok": true
       },
       {
         "at": 7.1,
-        "end": 10.4,
+        "end": 10.56,
+        "window": [
+          6.9,
+          11.8
+        ],
         "text": "Each one ready for your name, logo, colors and photos.",
+        "phonemes": "ˈiʧ wˈʌn ɹˈɛdi fɔɹ jɔɹ nˈAm, lˈOɡO, kˈʌləɹz ænd fˈOTOz.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
         "heard": "each one ready for your name, logo, colors, and photos.",
         "wer": 0.0,
-        "seconds": 3.3,
+        "seconds": 3.46,
         "ok": true
       },
       {
         "at": 12.0,
-        "end": 15.18,
-        "text": "Try them live at stationbyte.com/demos.",
+        "end": 14.71,
+        "window": [
+          11.8,
+          16.7
+        ],
+        "text": "And every design has a live demo you can try.",
+        "phonemes": "ˌænd ˈɛvɹi dəzˈIn hæz ɐ lˈIv dˈɛmO ju kæn tɹˈI.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
-        "heard": "Try them live at station, byte.com slash demos.",
+        "heard": "And every design has a live demo you can try.",
         "wer": 0.0,
-        "seconds": 3.18,
+        "seconds": 2.71,
         "ok": true
       },
       {
         "at": 17.0,
-        "end": 19.0,
+        "end": 18.95,
+        "window": [
+          16.6,
+          20.2
+        ],
         "text": "Get yours at stationbyte.com.",
+        "phonemes": "ɡˌɛt jˈɔɹz æt stˈAʃənbˌIt dˈɑt kˈɑm.",
         "voice": "af_heart",
         "speed": 1.0,
         "take": 1,
-        "heard": "Get yours at stationbyte.com.",
+        "heard": "Get yours at StationByte.com.",
         "wer": 0.0,
-        "seconds": 2.0,
+        "seconds": 1.95,
         "ok": true
       }
     ],
     "out": "05-reel-pick-a-look/reel-pick-a-look.1080x1920.audio.mp4",
     "loudness": {
-      "lufs": -14.9,
-      "true_peak": -1.4
+      "lufs": -14.3,
+      "true_peak": -1.5
     },
     "ok": true
   },
@@ -241,68 +321,93 @@
     "lines": [
       {
         "at": 0.5,
-        "end": 3.16,
+        "end": 3.13,
+        "window": [
+          0.0,
+          11.4
+        ],
         "text": "Calenspot. Booking that runs itself.",
+        "phonemes": "kˈælənspˌɑt. bˈʊkɪŋ ðæt ɹˈʌnz ɪtsˈɛlf.",
         "voice": "am_michael",
-        "speed": 1.0,
-        "take": 1,
-        "heard": "Callan Spot, Booking That Runs Itself.",
+        "speed": 0.92,
+        "take": 4,
+        "heard": "Callenspot, booking that runs itself.",
         "wer": 0.0,
-        "seconds": 2.66,
+        "seconds": 2.63,
         "ok": true
       },
       {
         "at": 3.4,
-        "end": 6.5,
+        "end": 6.52,
+        "window": [
+          2.6,
+          11.4
+        ],
         "text": "A client picks a service, then a real free time.",
+        "phonemes": "ɐ klˈIənt pˈɪks ɐ sˈɜɹvəs, ðˈɛn ɐ ɹˈiᵊl fɹˈi tˈIm.",
         "voice": "am_michael",
         "speed": 1.0,
         "take": 1,
-        "heard": "a client picks a service, then a real free time.",
+        "heard": "A client picks a service, then a real free time.",
         "wer": 0.0,
-        "seconds": 3.1,
+        "seconds": 3.12,
         "ok": true
       },
       {
         "at": 6.7,
-        "end": 10.3,
+        "end": 10.25,
+        "window": [
+          2.6,
+          11.4
+        ],
         "text": "It's booked right away, and the reminders go out on their own.",
+        "phonemes": "ˌɪts bˈʊkt ɹˈIt əwˈA, ænd ðə ɹəmˈIndəɹz ɡˌO ˈWt ˌɔn ðɛɹ ˈOn.",
         "voice": "am_michael",
         "speed": 1.0,
         "take": 1,
         "heard": "It's booked right away, and the reminders go out on their own.",
         "wer": 0.0,
-        "seconds": 3.6,
+        "seconds": 3.55,
         "ok": true
       },
       {
         "at": 11.6,
-        "end": 16.52,
-        "text": "Checkout, plan changes and failed payments are covered by end-to-end tests.",
+        "end": 14.62,
+        "window": [
+          11.3,
+          16.6
+        ],
+        "text": "Billing is tested like it's money, because it is.",
+        "phonemes": "bˈɪlɪŋ ɪz tˈɛstᵻd lˈIk ɪts mˈʌni, bəkˈʌz ɪt ɪz.",
         "voice": "am_michael",
         "speed": 1.0,
         "take": 1,
-        "heard": "Checkout plan changes and failed payments are covered by end-to-end tests.",
+        "heard": "Billing is tested like it's money because it is.",
         "wer": 0.0,
-        "seconds": 4.92,
+        "seconds": 3.02,
         "ok": true
       },
       {
         "at": 16.8,
-        "end": 19.25,
-        "text": "Designed, built and run by StationByte.",
+        "end": 19.72,
+        "window": [
+          16.5,
+          20.0
+        ],
+        "text": "StationByte designed it, built it and runs it.",
+        "phonemes": "stˈAʃənbˌIt dəzˈInd ɪt, bˈɪlt ɪt ænd ɹˈʌnz ɪt.",
         "voice": "am_michael",
         "speed": 1.0,
         "take": 1,
-        "heard": "Designed, built, and run by StationByte.",
+        "heard": "StationByte designed it, built it, and runs it.",
         "wer": 0.0,
-        "seconds": 2.45,
+        "seconds": 2.92,
         "ok": true
       }
     ],
     "out": "08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -15.2,
+      "lufs": -14.4,
       "true_peak": -1.4
     },
     "ok": true
@@ -315,8 +420,8 @@
     "lines": [],
     "out": "02-carousel-what-29-includes/slide-1.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.4,
-      "true_peak": -4.9
+      "lufs": -13.6,
+      "true_peak": -4.2
     },
     "ok": true
   },
@@ -328,8 +433,8 @@
     "lines": [],
     "out": "02-carousel-what-29-includes/slide-2.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -341,8 +446,8 @@
     "lines": [],
     "out": "02-carousel-what-29-includes/slide-3.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.5
     },
     "ok": true
   },
@@ -354,8 +459,8 @@
     "lines": [],
     "out": "02-carousel-what-29-includes/slide-4.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.4,
-      "true_peak": -4.9
+      "lufs": -13.6,
+      "true_peak": -4.2
     },
     "ok": true
   },
@@ -367,8 +472,8 @@
     "lines": [],
     "out": "02-carousel-what-29-includes/slide-5.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -380,8 +485,8 @@
     "lines": [],
     "out": "04-carousel-how-it-works/slide-1.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.4,
-      "true_peak": -4.9
+      "lufs": -13.6,
+      "true_peak": -4.2
     },
     "ok": true
   },
@@ -393,8 +498,8 @@
     "lines": [],
     "out": "04-carousel-how-it-works/slide-2.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -406,8 +511,8 @@
     "lines": [],
     "out": "04-carousel-how-it-works/slide-3.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -419,8 +524,8 @@
     "lines": [],
     "out": "04-carousel-how-it-works/slide-4.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -432,8 +537,8 @@
     "lines": [],
     "out": "04-carousel-how-it-works/slide-5.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -445,8 +550,8 @@
     "lines": [],
     "out": "06-carousel-our-promises/slide-1.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.5
     },
     "ok": true
   },
@@ -458,8 +563,8 @@
     "lines": [],
     "out": "06-carousel-our-promises/slide-2.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -471,8 +576,8 @@
     "lines": [],
     "out": "06-carousel-our-promises/slide-3.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -484,8 +589,8 @@
     "lines": [],
     "out": "06-carousel-our-promises/slide-4.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   },
@@ -497,8 +602,8 @@
     "lines": [],
     "out": "06-carousel-our-promises/slide-5.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.1,
-      "true_peak": -4.9
+      "lufs": -13.8,
+      "true_peak": -4.6
     },
     "ok": true
   }

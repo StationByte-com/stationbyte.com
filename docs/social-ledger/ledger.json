@@ -317,7 +317,22 @@
         "marketing/social/stationbyte_social/sound.py",
         "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
       ],
-      "status": "open"
+      "status": "superseded"
+    },
+    {
+      "id": "S-0028",
+      "date": "2026-12-09",
+      "kind": "test",
+      "platform": "all",
+      "summary": "Owner heard 'leave' for 'live' and a wrong StationByte and asked for a meticulous check of the sound itself. New listening audit (stationbyte_social/audit.py): a phoneme recognizer (wav2vec2-lv-60-espeak-cv-ft) hears every line; each vowel and consonant is scored against its confusions, plus pauses inside words, brand stress, a clearly heard final sound on brand words, clicks, clipping, hiss above 12.5 kHz, pace, pitch; then on the final mix: voice over music, loudness (two-pass), mono fold-down, AAC, length, Whisper per line, scene sync. Run on the first audio it caught: 'live' said 'liv' (2 lines), 'end-to-end' as 'in-to-end', 'StationByte' split and its final t lost ('Station Bye'), WhatsApp stressed on 'app', 'yours' without its r, and resampling hiss in every line. Fixes: narration voiced from hand-checked phonemes (misaki + LEXICON; every misaki/espeak disagreement decided), steep resampling filter, 50 Hz high-pass and -1 dBFS peaks, 8 ms fades, mono-safe music width, music ducking held through each line, up to 5 takes per line keeping the best; three lines reworded where the voice could not say a word cleanly (end-to-end, a line-final StationByte, the Spanish /demos link). Voices confirmed by the owner: Heart (local Reels), Michael (LinkedIn). Result: 19 videos, 0 failures, 7 notes (stress-estimate notes and a narrow but passing 'yours' in Reel 5). Review page republished with a Sound check section. Still draft; nothing published or scheduled.",
+      "evidence": [
+        "marketing/social/stationbyte_social/audit.py",
+        "marketing/social/briefs/2026-W50-starter-grid/audit.md",
+        "marketing/social/briefs/2026-W50-starter-grid/audit.json",
+        "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
+      ],
+      "status": "open",
+      "supersedes": "S-0027"
     }
   ]
 }

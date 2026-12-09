@@ -125,8 +125,14 @@ task, review pages, native schedulers) with a lighter content format.
   the acting profile on each platform (`@stationbyte`, not `@calenspot`) before any change.
 - Claims only from `src/content/` and the live site. No invented clients, reviews or numbers. Demo businesses are
   labelled as examples.
-- Music: muted posts (carousels, static posts) use Meta's licensed library only, 3 to 5 options with playable
-  previews on the review page. Voiced Reels get none.
+- Sound (owner, 2026-12-09, superseding the music line above it): every video ships with sound. Original music
+  generated in code (`stationbyte_social/sound.py`, no licence or Content ID risk); AI narration where it helps,
+  Heart for local-business Reels and Michael for LinkedIn (owner's choice), captions on voiced posts say "AI voice".
+- Narration is voiced from hand-checked phonemes (`sound.LEXICON`: StationByte = STAY-shun-byte, live = rhymes with
+  five, Calenspot = KAL-en-spot, WhatsApp = WHATS-app) and must pass the listening audit
+  (`stationbyte_social/audit.py`): sounds heard by a phoneme recognizer, every vowel and consonant against its
+  confusions, pauses inside words, brand stress, clicks, clipping, hiss, voice over music, loudness, mono, AAC,
+  Whisper, and sync, alone and in the final mix. A word the voice can't say cleanly is reworded, not shipped.
 - Uploads are the agent's job (Claude in Chrome `file_upload` up to 10 MB; Browser Control `setInputFiles` above).
 - Owner-only actions (creating accounts, passwords, phone or ID verification, app-only settings): open the exact page
   and name the single action.

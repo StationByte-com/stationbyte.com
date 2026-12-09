@@ -41,4 +41,6 @@ Renders go to `marketing/social/out/2026-W50-starter-grid/` (gitignored): one fo
   indicator (iPhone); the camera zooms on taps. The demos' sample star ratings are blurred in the page and labelled
   "Sample rating"; every demo shot carries the EXAMPLE chip. Demo Call/WhatsApp buttons lead to `/websites`, so in a
   take the tap shows and the page stays put.
-- Masters are silent (no audio track): music is picked from Meta's licensed library when publishing.
+- Masters are silent; `sound.py` writes the `.audio.mp4` versions that get posted (original music on every video,
+  AI narration on Reels 1, 3, 5 and the LinkedIn video) and audits every line from the audio itself
+  (`audit.json`, `audit.md`). Run it with `~/.cache/calenspot-social/venv/bin/python sound.py`.

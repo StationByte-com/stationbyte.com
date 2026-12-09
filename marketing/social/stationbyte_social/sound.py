@@ -1,6 +1,6 @@
 """Voiceover, music and UI sounds for StationByte videos (owner, 2026-12-09: "we need real audios").
 
-- Voice: Kokoro v1.0 (Apache 2.0) run locally with onnxruntime, the same model files as the Calenspot toolkit
+- Voice: Kokoro v1.0 (Apache 2.0) run locally with onnxruntime, fed hand-checked phonemes (misaki + LEXICON),, the same model files as the Calenspot toolkit
   (~/.cache/calenspot-social/models). Every line goes through a Whisper round trip (faster-whisper large-v3-turbo):
   a take whose words don't match the script is redone with another seed-like speed nudge, up to `takes` times.
 - Music: original, generated in code (numpy), so there is no licence or Content ID risk on any platform. Two moods:
@@ -33,6 +33,59 @@ SAY = [
 ]
 
 
+# Pronunciations decided by hand (owner, 2026-12-09: "leave" was heard for "live"; StationByte must sound right).
+# misaki notation (Kokoro v1.0 was trained on it): A=eɪ I=aɪ O=oʊ W=aʊ T=flap ᵊ=ə; ˈ primary, ˌ secondary stress.
+# Keys are the token as misaki splits it, lower case. Every word misaki and espeak disagree on must be here or in
+# REVIEWED, so no word reaches the voice without a decision (audit.py enforces this).
+LEXICON = {
+    "live": "lˈIv",                       # adjective, "live in 48 hours" / "see them live": rhymes with five, never "liv"
+    "stationbyte": "stˈAʃənbˌIt",          # one word, STAY-shun-byte, no break between station and byte
+    "stationbyte.com": "stˈAʃənbˌIt dˈɑt kˈɑm",
+    "calenspot": "kˈælənspˌɑt",            # KAL-en-spot, as the Calenspot toolkit's lexicon (/ˈkælənspɒt/), US vowel
+    "whatsapp": "wˈʌtsˌæp",                # WHATS-app, stress on the first syllable (espeak and misaki stress "app")
+    "end-to-end": "ˌɛnd tə ˈɛnd",
+    "demos": "dˈɛmOz",                     # misaki says "dee-moss"
+    "every": "ˈɛvɹi",                      # EV-ree, the natural American two syllables (misaki: ev-uh-ree)
+    "your": "jɔɹ",                         # "yor": misaki's jʊɹ drifted towards "yar" in Heart's voice (A/B 2026-12-09)
+}
+# Words where misaki and espeak differ and misaki's form was checked and kept. word -> note.
+REVIEWED: dict[str, str] = {
+    "they're": "misaki ðɛɹ (= there) is right; espeak's ðeɪɚ reads 'they-er'",
+    "service": "same word: misaki ɜɹ/ə, espeak ɜː/ɪ are two spellings of the same American vowels",
+    "services": "as service",
+    "estimate": "noun ˈɛstəmət (ESS-tuh-mut), both agree; the vowel spelling ə/ᵻ differs only",
+    "requests": "reduced first vowel, ə vs ᵻ is notation only",
+    "designs": "reduced first vowel, ə vs ɪ is notation only", "design": "as designs", "designed": "as designs",
+    "reminders": "reduced first vowel and -ers, notation only",
+    "to": "unstressed tə in a phrase; espeak gives the citation form tuː for the word alone",
+    "29": "token is '$29': misaki adds 'dollars', espeak saw only the number",
+    "a": "unstressed ɐ in a phrase; espeak gives the letter name for the word alone",
+    "because": "bəkˈʌz (buh-KUZ): weak first vowel, ə vs ɪ is notation only",
+}
+
+
+@lru_cache(maxsize=1)
+def _g2p():
+    from misaki import en
+    return en.G2P(trf=False, british=False, fallback=None)
+
+
+def phonemize(text: str) -> tuple[str, list[dict]]:
+    """misaki US phonemes for `text`, with LEXICON applied. Returns (phoneme string, per-token list).
+    Raises if any word has no pronunciation."""
+    _, toks = _g2p()(text)
+    out, words = [], []
+    for t in toks:
+        key = t.text.lower()
+        ph, src = (LEXICON[key], "lexicon") if key in LEXICON else (t.phonemes, "misaki")
+        if ph is None or "❓" in ph:
+            raise ValueError(f"no pronunciation for {t.text!r} in {text!r}: add it to LEXICON")
+        out.append(ph + (" " if t.whitespace else ""))
+        if any(c.isalnum() for c in t.text):
+            words.append({"text": t.text, "phonemes": ph, "source": src, "tag": t.tag})
+    return "".join(out).strip(), words
+
+
 def spoken(text: str) -> str:
     for a, b in SAY:
         text = re.sub(a, b, text)
@@ -61,7 +114,10 @@ def _norm(s: str) -> list[str]:
     joined = " ".join(words)
     # Whisper spells a correct KAL-en-spot several ways (same list as the Calenspot toolkit's voice gate);
     # "calendar spot" / "calendspot" are wrong reads and stay unmatched.
+    # "cal and spot": casual "and" is /ən/, so a correct KAL-en-spot is the same sound; Whisper doesn't know the
+    # brand and splits it that way. The phoneme recognizer in audit.py confirms /kælənspɑt/ (2026-12-09 A/B test).
     for a, b in (("station byte", "stationbyte"), ("calen spot", "calenspot"), ("callan spot", "calenspot"),
+                 ("cal and spot", "calenspot"), ("cal n spot", "calenspot"), ("cal 'n spot", "calenspot"),
                  ("callen spot", "calenspot"), ("kalen spot", "calenspot"), ("calenspots", "calenspot"),
                  ("kalenspot", "calenspot"), ("callenspot", "calenspot"), ("calenspot's", "calenspot"),
                  ("dot com", "com"), ("forty eight", "48"), ("twenty nine dollars", "29"), ("29 dollars", "29"),
@@ -100,21 +156,42 @@ def _trim(x: np.ndarray, sr: int, db: float = -55.0, pad: float = 0.04) -> np.nd
     return x[a:b]
 
 
+def upsample(audio: np.ndarray, sr: int) -> np.ndarray:
+    """Polyphase resampling with a steep anti-imaging filter. Linear interpolation (first version) and scipy's
+    default kaiser(5) filter both left a mirror image of the 8-11.5 kHz band above 12 kHz (-20 to -45 dB): a hiss
+    the voice model never made. This filter puts it below -120 dB and keeps the voice band flat."""
+    from math import gcd
+    from scipy.signal import firwin, resample_poly
+    g = gcd(SR, sr)
+    up, down = SR // g, sr // g
+    h = firwin(255 * max(up, down) + 1, 0.483 * min(sr, SR), fs=sr * up, window=("kaiser", 12.0)) * up
+    return resample_poly(audio, up, down, window=h).astype("float32")
+
+
 def say(text: str, out, voice: str = "af_heart", speed: float = 1.0, takes: int = 4, max_wer: float = 0.0) -> dict:
     """Synthesize one line to a 48 kHz mono WAV and check it with Whisper. Returns the take report."""
     k = _kokoro()
     report = {}
     for take in range(1, takes + 1):
         sp = speed * (1.0, 0.97, 1.03, 0.94)[(take - 1) % 4]
-        audio, sr = k.create(spoken(text), voice=voice, speed=sp, lang="en-us")
-        audio = _trim(np.asarray(audio, dtype="float32"), sr)
+        ps, _ = phonemize(text)
+        # trim=False: Kokoro's own trim cut the release of a final "t" ("StationByte" -> "Station Bye")
+        audio, sr = k.create(ps, voice=voice, speed=sp, lang="en-us", is_phonemes=True, trim=False)
+        audio = _trim(np.asarray(audio, dtype="float32"), sr, db=-60.0, pad=0.10)
         if sr != SR:
-            idx = np.arange(0, len(audio), sr / SR)
-            audio = np.interp(idx, np.arange(len(audio)), audio).astype("float32")
+            audio = upsample(audio, sr)
+        # 50 Hz high-pass (Kokoro leaves a small DC offset), then peak at -1 dBFS: the steep resampling filter
+        # overshoots Kokoro's near-full-scale peaks, which clipped when written to 16-bit WAV.
+        from scipy.signal import butter, sosfiltfilt
+        audio = sosfiltfilt(butter(2, 50.0, "highpass", fs=SR, output="sos"), audio).astype("float32")
+        audio *= np.float32(10 ** (-1.0 / 20) / (np.abs(audio).max() or 1.0))
+        f = int(0.008 * SR)  # 8 ms fades: the trim cuts mid-waveform, which clicks
+        audio[:f] *= np.linspace(0, 1, f, dtype="float32")
+        audio[-f:] *= np.linspace(1, 0, f, dtype="float32")
         sf.write(str(out), audio, SR)
         heard = hear(out)
         w = _wer(_norm(text), _norm(heard))
-        report = {"text": text, "voice": voice, "speed": round(sp, 3), "take": take, "heard": heard,
+        report = {"text": text, "phonemes": ps, "voice": voice, "speed": round(sp, 3), "take": take, "heard": heard,
                   "wer": round(w, 3), "seconds": round(len(audio) / SR, 3), "ok": w <= max_wer}
         if report["ok"]:
             break
@@ -234,7 +311,12 @@ def music(total: float, out, mood: str = "calm", seed: int = 7, level: float = 0
     mix *= _env(n, 0.4, 1.2)
     mix = np.tanh(mix * 1.3) / np.tanh(1.3)
     mix = (mix / (np.abs(mix).max() or 1.0) * level).astype("float32")
-    sf.write(str(out), np.stack([mix, np.roll(mix, int(0.011 * SR))], axis=1), SR)
+    # Width without a delay: a delayed copy (Haas) comb-filters when phones play the sum in mono. Mid = the mix,
+    # side = a quiet, decorrelated, high-passed copy of the pluck echo, which cancels exactly in the mono sum.
+    side = _onepole(np.roll(echo, int(0.37 * beat * SR)), 300.0)
+    side = side - _onepole(side, 300.0)
+    side = (side / (np.abs(side).max() or 1.0) * level * 0.18).astype("float32")
+    sf.write(str(out), np.stack([mix + side, mix - side], axis=1), SR)
     return Path(out)
 
 
@@ -256,33 +338,77 @@ def taps(times: list[float], total: float, out, seed: int = 3) -> Path:
     return Path(out)
 
 
-def mix(total: float, out, voice=None, bed=None, fx=None, bed_db: float = -17.0, fx_db: float = -12.0,
-        lufs: float = -14.0) -> Path:
-    """Voice on top; the music ducks under the voice and comes back between lines; taps stay subtle."""
-    ins, f, parts = [], [], ""
-    idx = 0
-    if voice:
-        ins += ["-i", str(voice)]
-        f.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo,asplit=2[vo][sc]")
+def duck_key(voice, total: float, out, hold: float = 0.25) -> Path:
+    """The signal the music ducks under: the voice's envelope held for `hold` s on each side, so the music stays
+    down through a whole line, including the near-silence before a final "t" (the music swelling back there
+    masked "StationByte."'s last consonant in the 2026-12-09 audit)."""
+    from scipy.ndimage import maximum_filter1d
+    v, sr = sf.read(str(voice), dtype="float32", always_2d=True)
+    env = maximum_filter1d(np.abs(v.mean(axis=1)), size=max(1, int(2 * hold * sr)))
+    from scipy.signal import butter, sosfiltfilt
+    env = np.clip(sosfiltfilt(butter(2, 20.0, fs=sr, output="sos"), env), 0, None).astype("float32")
+    n = int(round(total * sr))
+    env = np.pad(env, (0, max(0, n - len(env))))[:n]
+    sf.write(str(out), env, sr)
+    return Path(out)
+
+
+def _chain(ins_voice: bool, bed: bool, fx: bool, bed_db: float, fx_db: float) -> tuple[list[str], str, int]:
+    f, parts, idx = [], "", 0
+    if ins_voice:
+        f.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo[vo]")
         parts += "[vo]"
         idx += 1
+        f.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo[sc]")
+        idx += 1
     if bed:
-        ins += ["-i", str(bed)]
         f.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo,volume={bed_db}dB[mu0]")
-        if voice:
-            f.append("[mu0][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400:makeup=1[mu]")
-        else:
-            f.append("[mu0]anull[mu]")
+        f.append("[mu0][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400:makeup=1[mu]" if ins_voice
+                 else "[mu0]anull[mu]")
         parts += "[mu]"
         idx += 1
     if fx:
-        ins += ["-i", str(fx)]
         f.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo,volume={fx_db}dB[fx]")
         parts += "[fx]"
         idx += 1
-    f.append(f"{parts}amix=inputs={idx}:normalize=0,apad,atrim=0:{total:.3f},loudnorm=I={lufs}:TP=-1.5:LRA=11[out]")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", ";".join(f), "-map", "[out]",
-                    "-ar", str(SR), str(out)], check=True)
+    return f, parts, idx - (1 if ins_voice else 0)
+
+
+def mix(total: float, out, voice=None, bed=None, fx=None, bed_db: float = -17.0, fx_db: float = -12.0,
+        lufs: float = -14.0) -> Path:
+    """Voice on top; the music ducks under the voice (held through each line) and comes back between lines; taps
+    stay subtle. Loudness in two passes (measure, then a linear gain), so every video lands on `lufs`."""
+    ins = []
+    key = None
+    if voice:
+        key = duck_key(voice, total, Path(out).with_name(Path(out).stem + "-key.wav"))
+        ins += ["-i", str(voice), "-i", str(key)]
+    if bed:
+        ins += ["-i", str(bed)]
+    if fx:
+        ins += ["-i", str(fx)]
+    f, parts, count = _chain(bool(voice), bool(bed), bool(fx), bed_db, fx_db)
+    pre = f"{parts}amix=inputs={count}:normalize=0,apad,atrim=0:{total:.3f}"
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *ins, "-filter_complex",
+                        ";".join(f + [pre + f",loudnorm=I={lufs}:TP=-1.5:LRA=11:print_format=json[out]"]),
+                        "-map", "[out]", "-f", "null", "-"], capture_output=True, text=True, check=True)
+    m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+    ln = (f",loudnorm=I={lufs}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", ";".join(f + [pre + ln + "[out]"]),
+                    "-map", "[out]", "-ar", str(SR), str(out)], check=True)
+    return Path(out)
+
+
+def ducked_music(total: float, out, voice, bed, bed_db: float = -17.0) -> Path:
+    """The music exactly as it sits in the mix (same gain and ducking), before loudness normalisation."""
+    key = Path(out).with_name(Path(out).stem + "-key.wav")
+    duck_key(voice, total, key)
+    f = [f"[0:a]aresample={SR},aformat=channel_layouts=stereo[sc]",
+         f"[1:a]aresample={SR},aformat=channel_layouts=stereo,volume={bed_db}dB[mu0]",
+         f"[mu0][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400:makeup=1,apad,atrim=0:{total:.3f}[out]"]
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(key), "-i", str(bed), "-filter_complex", ";".join(f),
+                    "-map", "[out]", "-ar", str(SR), str(out)], check=True)
     return Path(out)
 
 
