@@ -133,6 +133,12 @@ task, review pages, native schedulers) with a lighter content format.
   (`stationbyte_social/audit.py`): sounds heard by a phoneme recognizer, every vowel and consonant against its
   confusions, pauses inside words, brand stress, clicks, clipping, hiss, voice over music, loudness, mono, AAC,
   Whisper, and sync, alone and in the final mix. A word the voice can't say cleanly is reworded, not shipped.
+- Music (owner, 2026-12-10: "all musics should be more energetic", "including the bg sounds need to be happier"):
+  one original instrumental track per post, made locally with ACE-Step 1.5 (MIT, `stationbyte_social/acemusic.py`),
+  happy and upbeat pop in a major key. A take is used only if it passes `stationbyte_social/music_audit.py` from the
+  audio (CLAP mood, Demucs voice part under -35 dB, tempo, major key, drive, no drop-outs, no clipping). Under
+  narration the music sits a measured 14 dB under each line (18 dB on LinkedIn) and comes back up between lines;
+  the audit fails a line where it is over 20 dB down. Phone recordings get no camera zoom.
 - Uploads are the agent's job (Claude in Chrome `file_upload` up to 10 MB; Browser Control `setInputFiles` above).
 - Owner-only actions (creating accounts, passwords, phone or ID verification, app-only settings): open the exact page
   and name the single action.

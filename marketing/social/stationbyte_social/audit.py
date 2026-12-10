@@ -52,6 +52,7 @@ GAP_IN_WORD = 0.10      # s of silence inside one word
 GAP_IN_PHRASE = 0.35    # s of silence between two words with no punctuation between them
 PACE = (2.6, 6.2)       # syllables per second
 VMR_FAIL, VMR_WARN = 9.0, 12.0  # dB voice over the ducked music while a line plays
+VMR_HIGH = 20.0                 # dB: above this the music under the voice is too quiet to hear (owner, 2026-12-10)
 LUFS, LUFS_TOL, TRUE_PEAK = -14.0, 1.0, -1.0
 MONO_COMB_DB = 1.0      # std of the mono-vs-stereo spectrum difference, 100 Hz to 8 kHz
 HF_DB = -50.0           # energy above 12.5 kHz relative to the whole line
@@ -628,6 +629,9 @@ def audit_mix(mp4, mix_wav, voice_wav, ducked_wav, lines: list[dict], total: flo
             if vmr < VMR_FAIL:
                 f.append({"level": "fail", "stage": "mix", "check": "voice over music", "word": ln["text"],
                           "detail": f"voice only {vmr:.1f} dB above the music"})
+            elif vmr > VMR_HIGH:
+                f.append({"level": "fail", "stage": "mix", "check": "music under the voice", "word": ln["text"],
+                          "detail": f"music {vmr:.1f} dB under the voice: too quiet to hear"})
             elif vmr < VMR_WARN:
                 f.append({"level": "warn", "stage": "mix", "check": "voice over music", "word": ln["text"],
                           "detail": f"voice {vmr:.1f} dB above the music"})

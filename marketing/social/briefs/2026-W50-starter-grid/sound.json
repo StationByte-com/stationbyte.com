@@ -91,16 +91,25 @@
         "ok": true
       }
     ],
+    "music": {
+      "track": "reel-1",
+      "take": "music/reel-1.seed-103.wav",
+      "start": 7.904,
+      "seconds": 16.5,
+      "last": true,
+      "first": true,
+      "ok": true
+    },
     "out": "01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.audio.mp4",
     "loudness": {
-      "lufs": -14.0,
-      "true_peak": -1.5
+      "lufs": -13.9,
+      "true_peak": -1.4
     },
     "ok": true
   },
   "03": {
     "video": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
-    "total": 24.633,
+    "total": 23.233,
     "mood": "upbeat",
     "voice": "af_heart",
     "lines": [
@@ -177,7 +186,7 @@
         "end": 18.28,
         "window": [
           15.7,
-          21.24
+          19.84
         ],
         "text": "And a second language is one tap away.",
         "phonemes": "ˌænd ɐ sˈɛkənd lˈæŋɡwɪʤ ɪz wˈʌn tˈæp əwˈA.",
@@ -190,11 +199,11 @@
         "ok": true
       },
       {
-        "at": 21.15,
-        "end": 24.41,
+        "at": 19.7,
+        "end": 22.96,
         "window": [
-          20.94,
-          24.64
+          19.54,
+          23.23
         ],
         "text": "Want yours live this week? Go to stationbyte.com.",
         "phonemes": "wˈɑnt jˈɔɹz lˈIv ðɪs wˈik? ɡˌO tə stˈAʃənbˌIt dˈɑt kˈɑm.",
@@ -207,9 +216,18 @@
         "ok": true
       }
     ],
+    "music": {
+      "track": "reel-3",
+      "take": "music/reel-3.seed-303.wav",
+      "start": 6.048,
+      "seconds": 24.633,
+      "last": true,
+      "first": true,
+      "ok": true
+    },
     "out": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.audio.mp4",
     "loudness": {
-      "lufs": -14.2,
+      "lufs": -14.0,
       "true_peak": -1.5
     },
     "ok": true
@@ -306,10 +324,19 @@
         "ok": true
       }
     ],
+    "music": {
+      "track": "reel-5",
+      "take": "music/reel-5.seed-503.wav",
+      "start": 4.757,
+      "seconds": 20.2,
+      "last": true,
+      "first": true,
+      "ok": true
+    },
     "out": "05-reel-pick-a-look/reel-pick-a-look.1080x1920.audio.mp4",
     "loudness": {
-      "lufs": -14.3,
-      "true_peak": -1.5
+      "lufs": -14.2,
+      "true_peak": -1.4
     },
     "ok": true
   },
@@ -405,10 +432,19 @@
         "ok": true
       }
     ],
+    "music": {
+      "track": "linkedin-8",
+      "take": "music/linkedin-8.seed-814.wav",
+      "start": 4.395,
+      "seconds": 20.0,
+      "last": true,
+      "first": true,
+      "ok": true
+    },
     "out": "08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -14.4,
-      "true_peak": -1.4
+      "lufs": -14.5,
+      "true_peak": -1.3
     },
     "ok": true
   },
@@ -418,10 +454,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-2",
+      "take": "music/carousel-2.seed-204.wav",
+      "start": 4.651,
+      "seconds": 7.0,
+      "last": false,
+      "first": true,
+      "ok": true
+    },
     "out": "02-carousel-what-29-includes/slide-1.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.6,
-      "true_peak": -4.2
+      "lufs": -14.5,
+      "true_peak": -1.3
     },
     "ok": true
   },
@@ -431,10 +476,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-2",
+      "take": "music/carousel-2.seed-204.wav",
+      "start": 11.651,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "02-carousel-what-29-includes/slide-2.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.1,
+      "true_peak": -1.4
     },
     "ok": true
   },
@@ -444,10 +498,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-2",
+      "take": "music/carousel-2.seed-204.wav",
+      "start": 17.651,
+      "seconds": 6.5,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "02-carousel-what-29-includes/slide-3.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.5
+      "lufs": -14.2,
+      "true_peak": -2.1
     },
     "ok": true
   },
@@ -457,10 +520,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-2",
+      "take": "music/carousel-2.seed-204.wav",
+      "start": 24.151,
+      "seconds": 7.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "02-carousel-what-29-includes/slide-4.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.6,
-      "true_peak": -4.2
+      "lufs": -14.0,
+      "true_peak": -1.5
     },
     "ok": true
   },
@@ -470,10 +542,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-2",
+      "take": "music/carousel-2.seed-204.wav",
+      "start": 31.151,
+      "seconds": 6.0,
+      "last": true,
+      "first": false,
+      "ok": true
+    },
     "out": "02-carousel-what-29-includes/slide-5.1080x1350.audio.mp4",
     "loudness": {
       "lufs": -13.8,
-      "true_peak": -4.6
+      "true_peak": -1.9
     },
     "ok": true
   },
@@ -483,10 +564,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-4",
+      "take": "music/carousel-4.seed-401.wav",
+      "start": 1.867,
+      "seconds": 7.0,
+      "last": false,
+      "first": true,
+      "ok": true
+    },
     "out": "04-carousel-how-it-works/slide-1.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.6,
-      "true_peak": -4.2
+      "lufs": -14.1,
+      "true_peak": -1.9
     },
     "ok": true
   },
@@ -496,10 +586,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-4",
+      "take": "music/carousel-4.seed-401.wav",
+      "start": 8.867,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "04-carousel-how-it-works/slide-2.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.0,
+      "true_peak": -1.7
     },
     "ok": true
   },
@@ -509,10 +608,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-4",
+      "take": "music/carousel-4.seed-401.wav",
+      "start": 14.867,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "04-carousel-how-it-works/slide-3.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.0,
+      "true_peak": -2.7
     },
     "ok": true
   },
@@ -522,10 +630,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-4",
+      "take": "music/carousel-4.seed-401.wav",
+      "start": 20.867,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "04-carousel-how-it-works/slide-4.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.0,
+      "true_peak": -1.5
     },
     "ok": true
   },
@@ -535,10 +652,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-4",
+      "take": "music/carousel-4.seed-401.wav",
+      "start": 26.867,
+      "seconds": 6.0,
+      "last": true,
+      "first": false,
+      "ok": true
+    },
     "out": "04-carousel-how-it-works/slide-5.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.0,
+      "true_peak": -1.6
     },
     "ok": true
   },
@@ -548,10 +674,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-6",
+      "take": "music/carousel-6.seed-612.wav",
+      "start": 2.891,
+      "seconds": 6.5,
+      "last": false,
+      "first": true,
+      "ok": true
+    },
     "out": "06-carousel-our-promises/slide-1.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.5
+      "lufs": -14.1,
+      "true_peak": -1.4
     },
     "ok": true
   },
@@ -561,10 +696,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-6",
+      "take": "music/carousel-6.seed-612.wav",
+      "start": 9.391,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "06-carousel-our-promises/slide-2.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.0,
+      "true_peak": -1.4
     },
     "ok": true
   },
@@ -574,10 +718,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-6",
+      "take": "music/carousel-6.seed-612.wav",
+      "start": 15.391,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "06-carousel-our-promises/slide-3.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.2,
+      "true_peak": -2.8
     },
     "ok": true
   },
@@ -587,10 +740,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-6",
+      "take": "music/carousel-6.seed-612.wav",
+      "start": 21.391,
+      "seconds": 6.0,
+      "last": false,
+      "first": false,
+      "ok": true
+    },
     "out": "06-carousel-our-promises/slide-4.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -14.1,
+      "true_peak": -2.7
     },
     "ok": true
   },
@@ -600,10 +762,19 @@
     "mood": "calm",
     "voice": null,
     "lines": [],
+    "music": {
+      "track": "carousel-6",
+      "take": "music/carousel-6.seed-612.wav",
+      "start": 27.391,
+      "seconds": 6.0,
+      "last": true,
+      "first": false,
+      "ok": true
+    },
     "out": "06-carousel-our-promises/slide-5.1080x1350.audio.mp4",
     "loudness": {
-      "lufs": -13.8,
-      "true_peak": -4.6
+      "lufs": -13.9,
+      "true_peak": -1.5
     },
     "ok": true
   }

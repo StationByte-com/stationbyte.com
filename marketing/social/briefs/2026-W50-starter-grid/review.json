@@ -1,0 +1,24 @@
+{
+  "received": "2026-12-10",
+  "outcome": "changes_requested",
+  "note": "Owner's review summary from the review page, quoted verbatim. Items 1, 2, 4, 5, 6, 7 and 8 approved; item 3 needs a change; all music to be happier and more energetic. The batch stays a draft until the owner approves the revised page (spec D7).",
+  "owner_words": [
+    "1. Your website. No hidden fees.: Approve · sound: Keep this sound",
+    "2. What a $29/month website includes: Approve · sound: Different music (say what) · something more energetic.",
+    "3. A plumber’s website, quick tour: Change (say what) · sound: Keep this sound · dont use this zoom effects for phones. its weird.",
+    "4. How it works, in 4 steps: Approve · sound: Different music (say what) · all musics should be more energetic.",
+    "5. Pick a look: Approve · sound: Keep this sound · all musics, including the bg sounds need to be happier.",
+    "6. Our promises: Approve · sound: Different music (say what)",
+    "7. From idea to running software in four stages: Approve",
+    "8. Calenspot: booking that runs itself: Approve · sound: Keep this sound",
+    "Posting dates: Start the day after I approve, as planned",
+    "Voices: Heart (local Reels), Michael (LinkedIn), as chosen",
+    "Reel cover template: Blur the sample rating, like the posts",
+    "Notes: all musics and bg musics should be improved."
+  ],
+  "actions": {
+    "W50-03": "No zoom on phone recordings: the iPhone stays still at one size (owner: the zoom on phones is weird).",
+    "music": "Every video, carousels and the music under the narration: happier and more energetic.",
+    "brand-kit": "Reel cover template: blur the sample rating and label it, like the posts."
+  }
+}

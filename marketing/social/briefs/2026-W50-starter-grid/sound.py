@@ -46,8 +46,8 @@ ITEMS = {
                      (4.05, "One tap, and they're calling you.", (3.94, 7.66)),
                      (7.8, "WhatsApp on every service.", (7.66, 10.47)),
                      (10.7, "Estimate requests come straight to you.", (10.47, 15.7)),
-                     (15.9, "And a second language is one tap away.", (15.7, 21.24)),
-                     (21.15, "Want yours live this week? Go to stationbyte.com.", (20.94, 24.64))],
+                     (15.9, "And a second language is one tap away.", (15.7, 19.84)),
+                     (19.7, "Want yours live this week? Go to stationbyte.com.", (19.54, 23.23))],
            "taps": "timeline"},
     "05": {"video": "05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4", "mood": "upbeat", "voice": LOCAL_VOICE,
            "lines": [(0.3, "Pick a look. We make it yours.", (0.0, 2.0)),
@@ -55,7 +55,8 @@ ITEMS = {
                      (7.1, "Each one ready for your name, logo, colors and photos.", (6.9, 11.8)),
                      (12.0, "And every design has a live demo you can try.", (11.8, 16.7)),
                      (17.0, "Get yours at stationbyte.com.", (16.6, 20.2))]},
-    "08": {"video": "08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4", "mood": "calm",
+    # 08: 18 dB under the voice, not 14: Michael's short "it" was masked by the brighter LinkedIn track (audit, 2026-12-10)
+    "08": {"video": "08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4", "mood": "calm", "vmr": 18.0,
            "voice": STUDIO_VOICE,
            "lines": [(0.5, "Calenspot. Booking that runs itself.", (0.0, 11.4)),
                      (3.4, "A client picks a service, then a real free time.", (2.6, 11.4)),
@@ -69,7 +70,23 @@ for car in ("02-carousel-what-29-includes", "04-carousel-how-it-works", "06-caro
         ITEMS[f"{car[:2]}-{i}"] = {"video": f"{car}/slide-{i}.1080x1350.mp4", "mood": "calm", "lines": []}
 
 GAP = 0.15  # seconds a line may run into the next one's start before we call it an overlap
-BED_DB_VOICE, BED_DB_MUSIC_ONLY = -17.0, -6.0
+VMR, SWELL = 14.0, 8.0  # music 14 dB under each line of narration, back up 8 dB between lines (owner, 2026-12-10)
+
+# Music: ACE-Step takes picked by music.py (music.json). video -> {take, start, seconds, offset, last, track}
+MUSIC_USE = {}
+if (HERE / "music.json").exists():
+    for tid, m in json.loads((HERE / "music.json").read_text()).items():
+        for k, u in enumerate(m["uses"]):
+            MUSIC_USE[u["video"]] = {"track": tid, "take": m["take"], "start": m["start"] + u["offset"],
+                                     "seconds": u["seconds"], "last": k == len(m["uses"]) - 1,
+                                     "first": k == 0, "ok": m["ok"]}
+
+
+def music_for(video: str, total: float, out: Path) -> Path:
+    """This video's stretch of its track; carousel slides continue the same track, with a fade only at the end."""
+    u = MUSIC_USE[video]
+    return sound.cut(OUT / u["take"], out, u["start"], total, fade_in=0.03 if u["first"] else 0.012,
+                     fade_out=1.2 if u["last"] else 0.012)
 
 
 def duration(p: Path) -> float:
@@ -137,11 +154,14 @@ def build(key: str, spec: dict) -> tuple[dict, dict]:
     if rep["lines"] and rep["lines"][-1]["end"] > total - 0.1:
         rep["lines"][-1]["past_end"] = round(rep["lines"][-1]["end"] - total, 3)
     vo = sound.voice_track(placed, total, d / "voice.wav") if placed else None
-    bed = sound.music(total, d / "music.wav", mood=spec["mood"], seed=7)
+    bed = music_for(spec["video"], total, d / "music.wav")
+    rep["music"] = {k: v for k, v in MUSIC_USE[spec["video"]].items() if k != "audit"}
     fx = sound.taps(tap_times(), total, d / "taps.wav") if spec.get("taps") else None
-    bed_db = BED_DB_VOICE if vo else BED_DB_MUSIC_ONLY
-    mixed = sound.mix(total, d / "mix.wav", voice=vo, bed=bed, fx=fx, bed_db=bed_db)
-    ducked = sound.ducked_music(total, d / "music-ducked.wav", vo, bed, bed_db) if vo else None
+    ducked = d / "music-ducked.wav"
+    mixed = sound.mix_measured(total, d / "mix.wav", voice=vo, music=bed, fx=fx,
+                               lines=[(l["at"], l["end"]) for l in rep["lines"]], vmr=spec.get("vmr", VMR), swell=SWELL,
+                               stem_out=ducked)
+    ducked = ducked if vo else None
     out = video.with_name(video.name.replace(".mp4", ".audio.mp4"))
     sound.mux(video, mixed, out)
     rep["out"] = str(out.relative_to(OUT))

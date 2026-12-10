@@ -426,11 +426,11 @@
               "transfer": "bt709",
               "range": "tv"
             },
-            "duration": 24.633,
-            "frames": 739,
+            "duration": 23.233,
+            "frames": 697,
             "audio_tracks": [],
             "faststart": true,
-            "size_mb": 7.11
+            "size_mb": 5.16
           },
           "spec": {
             "size": true,
@@ -488,7 +488,7 @@
               "ok": true
             },
             {
-              "t": 20.88,
+              "t": 19.48,
               "scores": {
                 "Extra · Second language": 1.0,
                 "English ⇄ Español, one tap.": 0.88
@@ -496,7 +496,7 @@
               "ok": true
             },
             {
-              "t": 24.34,
+              "t": 22.94,
               "scores": {
                 "Want yours": 1.0,
                 "live this week?": 1.0,
@@ -510,9 +510,9 @@
             {
               "window": [
                 1.0,
-                21.04
+                19.64
               ],
-              "frames_checked": 40,
+              "frames_checked": 37,
               "missing_at": [],
               "ok": true
             }

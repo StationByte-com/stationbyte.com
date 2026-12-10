@@ -2,6 +2,30 @@
   "batch": "2026-W50-starter-grid",
   "status": "draft",
   "created": "2026-12-09",
+  "review": {
+    "received": "2026-12-10",
+    "outcome": "changes_requested",
+    "note": "Owner's review summary from the review page, quoted verbatim. Items 1, 2, 4, 5, 6, 7 and 8 approved; item 3 needs a change; all music to be happier and more energetic. The batch stays a draft until the owner approves the revised page (spec D7).",
+    "owner_words": [
+      "1. Your website. No hidden fees.: Approve · sound: Keep this sound",
+      "2. What a $29/month website includes: Approve · sound: Different music (say what) · something more energetic.",
+      "3. A plumber’s website, quick tour: Change (say what) · sound: Keep this sound · dont use this zoom effects for phones. its weird.",
+      "4. How it works, in 4 steps: Approve · sound: Different music (say what) · all musics should be more energetic.",
+      "5. Pick a look: Approve · sound: Keep this sound · all musics, including the bg sounds need to be happier.",
+      "6. Our promises: Approve · sound: Different music (say what)",
+      "7. From idea to running software in four stages: Approve",
+      "8. Calenspot: booking that runs itself: Approve · sound: Keep this sound",
+      "Posting dates: Start the day after I approve, as planned",
+      "Voices: Heart (local Reels), Michael (LinkedIn), as chosen",
+      "Reel cover template: Blur the sample rating, like the posts",
+      "Notes: all musics and bg musics should be improved."
+    ],
+    "actions": {
+      "W50-03": "No zoom on phone recordings: the iPhone stays still at one size (owner: the zoom on phones is weird).",
+      "music": "Every video, carousels and the music under the narration: happier and more energetic.",
+      "brand-kit": "Reel cover template: blur the sample rating and label it, like the posts."
+    }
+  },
   "approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner.",
   "slot_example_assumes_approval_on": "2026-12-10",
   "posting_order_note": "Grid order is newest top-left: post W50-06 first and W50-01 last so the grid reads 1-6 from the top left.",
@@ -55,7 +79,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-02",
@@ -112,7 +136,7 @@
         "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-4.1080x1350.mp4",
         "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-5.1080x1350.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-03",
@@ -162,7 +186,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-04",
@@ -219,7 +243,7 @@
         "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-4.1080x1350.mp4",
         "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-5.1080x1350.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-05",
@@ -269,7 +293,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-06",
@@ -325,7 +349,7 @@
         "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-4.1080x1350.mp4",
         "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-5.1080x1350.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
     },
     {
       "id": "W50-07",
@@ -402,7 +426,7 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4"
       ],
-      "sound": "Original music generated in code (no licence or Content ID risk on any platform), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
     }
   ]
 }

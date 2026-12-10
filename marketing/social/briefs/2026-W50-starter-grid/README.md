@@ -44,3 +44,9 @@ Renders go to `marketing/social/out/2026-W50-starter-grid/` (gitignored): one fo
 - Masters are silent; `sound.py` writes the `.audio.mp4` versions that get posted (original music on every video,
   AI narration on Reels 1, 3, 5 and the LinkedIn video) and audits every line from the audio itself
   (`audit.json`, `audit.md`). Run it with `~/.cache/calenspot-social/venv/bin/python sound.py`.
+- Music: ACE-Step 1.5 takes (installed at `~/.cache/stationbyte-social/ACE-Step-1.5`, brief in
+  `out/2026-W50-starter-grid/music/spec.json`) made with
+  `cd ~/.cache/stationbyte-social/ACE-Step-1.5 && uv run python <repo>/marketing/social/stationbyte_social/acemusic.py <spec.json> <out dir>`.
+  `music.py` checks every take from the audio and picks one stretch per post (`music.json`); `sound.py` mixes it.
+  Demucs (for the voice-part check) lives in `~/.cache/stationbyte-social/demucs-venv`.
+- Owner review round 1 (2026-12-10) is in `review.json` and merged into `batch.json`; the batch stays draft.

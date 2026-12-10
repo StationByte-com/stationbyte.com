@@ -209,18 +209,17 @@ def reel3():
     c = {e.get("label"): e["t"] for e in raw["events"] if e.get("label")}
     end = clips.duration(tdir / "raw.mp4")
     spans = [(0.0, c["long-scroll"], 1.0), (c["long-scroll"], c["form"], 2.2), (c["form"], c["form-tap"] + 0.5, 1.0),
-             (c["form-tap"] + 0.5, c["to-top"], 1.5), (c["to-top"], c["lang-es"] - 0.5, 2.0), (c["lang-es"] - 0.5, min(end, c["es"] + 2.6), 1.0)]
-    clip, ev, cd = clips.ramp(tdir, CLIPS / "plumber-tour.mp4", spans, hold=1.0)
+             (c["form-tap"] + 0.5, c["to-top"], 1.5), (c["to-top"], c["lang-es"] - 0.5, 2.0), (c["lang-es"] - 0.5, min(end, c["es"] + 1.2), 1.0)]
+    # Short dwell on the Spanish page (was 2.6 s + 1.0 s hold): without the camera move the phone screen stood still
+    # 3.2 s there, over the 2.5 s freeze limit for Reels.
+    clip, ev, cd = clips.ramp(tdir, CLIPS / "plumber-tour.mp4", spans, hold=0.4)
     ct = {e.get("label"): e["t"] for e in ev["events"] if e.get("label")}
     S = 1.0                       # clip starts under the hook
     clip_end = S + cd
     T = round(clip_end + 3.6, 2)
-    # camera: zoom on each tap; hold on the form while typing (synthetic focus keys)
-    fe = next(e for e in ev["events"] if e.get("label") == "form-tap")
-    extra = [dict(fe, kind="focus", t=round(fe["t"] + k * 0.6, 3)) for k in range(1, 5)]
-    evc = dict(ev, events=sorted(ev["events"] + extra, key=lambda e: e["t"]))
-    keys = camera.keyframes(evc, cd, zoom=1.3, lead=0.5, hold=0.9, far=0.35)
-    pcss, phtml, g = phone_rec("ph", clip, ev, 560, 260, 610, S, cam=(keys, cd), extra_cls="phin")
+    # No camera moves on phone recordings (owner, 2026-12-10: "dont use this zoom effects for phones. its weird"):
+    # the iPhone stays still at one size; the touch indicator shows each tap.
+    pcss, phtml, g = phone_rec("ph", clip, ev, 560, 260, 610, S, extra_cls="phin")
     caps = [  # (start, end, eyebrow, text)
         (2.2, S + ct["call"] - 0.25, "01 · Your brand", "Your logo, colors [and photos]."),
         (S + ct["call"] - 0.25, S + ct["services"], "02 · Call button", "One tap [to call you]."),

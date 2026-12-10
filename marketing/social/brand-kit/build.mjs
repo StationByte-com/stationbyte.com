@@ -249,12 +249,16 @@ const add = async (...a) => files.push(path.relative(root, await save(...a)));
 {
   const W = 1080;
   const H = 1920;
-  const phone = await shot("fontaneria-a-en-iphone.webp", 520, 46);
+  const raw = await shot("fontaneria-a-en-iphone.webp", 520, 46);
+  // The demo's star rating is sample data: blur it and label it, as in the posts (owner, 2026-12-10).
+  const rating = { left: 14, top: 792, width: 350, height: 52 };
+  const blurred = await sharp(raw.buf).extract(rating).blur(9).png().toBuffer();
+  const phone = { ...raw, buf: await sharp(raw.buf).composite([{ input: blurred, left: rating.left, top: rating.top }]).png().toBuffer() };
   const reel =
     text(MONO, "60-SECOND TOUR", 90, 330, 28, SIGNAL_INK, { tracking: 0.12 }) +
     lines(SEMI, ["A plumber’s website,", ["built in 48 hours.", FOG]], 90, 430, 76, PAPER, 1.08, { tracking: -0.03 }) +
     mark(90, 1720, 16);
-  await add("template-reel-cover-1080x1920", W, H, reel, { composites: [{ input: phone.buf, left: 280, top: 600 }], overlay: chip(310, 630, "EXAMPLE", 22) });
+  await add("template-reel-cover-1080x1920", W, H, reel, { composites: [{ input: phone.buf, left: 280, top: 600 }], overlay: chip(310, 630, "EXAMPLE", 22) + chip(300, 1400, "SAMPLE RATING", 16) });
 
   const story =
     `<rect x="70" y="250" width="940" height="1420" rx="48" fill="${GRAPHITE}" stroke="${EDGE}" stroke-width="3"/>` +

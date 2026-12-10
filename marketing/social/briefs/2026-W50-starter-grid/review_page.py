@@ -60,7 +60,21 @@ if apath.exists():
         mono = "clean" if m["mono"]["comb_db"] < 0.5 and m["mono"]["level_db"] > -1 else f"ripple {m['mono']['comb_db']} dB"
         AUDIT[k] = {"fails": a["fails"], "warns": a["warns"], "lufs": m["loudness"]["lufs"],
                     "tp": m["loudness"]["true_peak"], "mono": mono, "lines": rows}
+MUSIC = []
+mpath = HERE / "music.json"
+if mpath.exists():
+    USED = {"reel-1": "Reel 1 · No hidden fees", "reel-3": "Reel 3 · Plumber tour", "reel-5": "Reel 5 · Pick a look",
+            "carousel-2": "Carousel 2 · What $29 includes (5 slides)", "carousel-4": "Carousel 4 · How it works (5 slides)",
+            "carousel-6": "Carousel 6 · Our promises (5 slides)", "linkedin-8": "LinkedIn · Calenspot case"}
+    for tid, m in json.loads(mpath.read_text()).items():
+        a = m["audit"]
+        t = a["tempo"]
+        t = t * 2 if abs(t * 2 - m["bpm"]) < abs(t - m["bpm"]) else t  # the beat tracker sometimes counts half time
+        MUSIC.append({"name": Path(m["take"]).stem, "used": USED.get(tid, tid), "happy": round(a["mood"]["happy"], 2),
+                      "tempo": round(t), "key": a["key"], "onsets": a["onsets_per_s"], "vocal": a["vocal_db"],
+                      "brief": m["brief"]})
 html = ((HERE / "review_page.html").read_text().replace("/*DATA*/[]", data)
+        .replace("/*MUSIC*/[]", json.dumps(MUSIC, ensure_ascii=False).replace("</", "<\\/"))
         .replace("/*AUDIT*/{}", json.dumps(AUDIT, ensure_ascii=False).replace("</", "<\\/")))
 (OUT / "index.html").write_text(html)
 print("wrote", OUT / "index.html", len(html), "bytes")

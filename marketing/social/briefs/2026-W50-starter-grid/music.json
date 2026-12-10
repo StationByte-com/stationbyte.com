@@ -1,0 +1,939 @@
+{
+  "reel-1": {
+    "take": "music/reel-1.seed-103.wav",
+    "start": 7.904,
+    "seconds": 16.5,
+    "ok": true,
+    "audit": {
+      "file": "reel-1.seed-103.wav",
+      "start": 7.904,
+      "seconds": 16.5,
+      "mood": {
+        "happy": 0.959,
+        "calm": 0.004,
+        "sad": 0.031,
+        "dark": 0.003,
+        "aggressive": 0.004
+      },
+      "clap_singing": 0.652,
+      "vocal_db": -46.2,
+      "key": "D major",
+      "major_margin": 0.132,
+      "tempo": 122.3,
+      "onsets_per_s": 6.24,
+      "onset_strength": 1.365,
+      "centroid_hz": 2719.0,
+      "dropout_db": 6.5,
+      "peak": 0.794,
+      "score": 3.285,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Happy, upbeat feel-good pop instrumental for a bright brand video: punchy four-on-the-floor kick, hand claps on the backbeat, bouncy bass, sparkling plucked synths and a catchy synth lead, optimistic and energetic, major key, no vocals",
+    "bpm": 124,
+    "key": "D major",
+    "uses": [
+      {
+        "video": "01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4",
+        "offset": 0.0,
+        "seconds": 16.5
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/reel-1.seed-103.wav",
+        "start": 7.904,
+        "ok": true,
+        "score": 3.285
+      },
+      {
+        "take": "music/reel-1.seed-104.wav",
+        "start": 7.722666666666667,
+        "ok": true,
+        "score": 3.224
+      },
+      {
+        "take": "music/reel-1.seed-104.wav",
+        "start": 3.8826666666666667,
+        "ok": true,
+        "score": 3.159
+      },
+      {
+        "take": "music/reel-1.seed-104.wav",
+        "start": 5.802666666666667,
+        "ok": true,
+        "score": 3.141
+      },
+      {
+        "take": "music/reel-1.seed-102.wav",
+        "start": 0.23466666666666666,
+        "ok": true,
+        "score": 3.064
+      },
+      {
+        "take": "music/reel-1.seed-103.wav",
+        "start": 5.973333333333334,
+        "ok": false,
+        "score": 3.157
+      },
+      {
+        "take": "music/reel-1.seed-102.wav",
+        "start": 6.101333333333334,
+        "ok": false,
+        "score": 3.156
+      },
+      {
+        "take": "music/reel-1.seed-102.wav",
+        "start": 2.1973333333333334,
+        "ok": false,
+        "score": 3.102
+      },
+      {
+        "take": "music/reel-1.seed-103.wav",
+        "start": 0.042666666666666665,
+        "ok": false,
+        "score": 2.925
+      },
+      {
+        "take": "music/reel-1.seed-101.wav",
+        "start": 6.026666666666666,
+        "ok": false,
+        "score": 2.885
+      },
+      {
+        "take": "music/reel-1.seed-101.wav",
+        "start": 2.4106666666666667,
+        "ok": false,
+        "score": 2.857
+      },
+      {
+        "take": "music/reel-1.seed-101.wav",
+        "start": 4.330666666666667,
+        "ok": false,
+        "score": 2.855
+      }
+    ]
+  },
+  "reel-3": {
+    "take": "music/reel-3.seed-303.wav",
+    "start": 6.048,
+    "seconds": 24.633,
+    "ok": true,
+    "audit": {
+      "file": "reel-3.seed-303.wav",
+      "start": 6.048,
+      "seconds": 24.63,
+      "mood": {
+        "happy": 0.88,
+        "calm": 0.019,
+        "sad": 0.075,
+        "dark": 0.008,
+        "aggressive": 0.018
+      },
+      "clap_singing": 0.58,
+      "vocal_db": -39.5,
+      "key": "C major",
+      "major_margin": 0.091,
+      "tempo": 119.7,
+      "onsets_per_s": 5.48,
+      "onset_strength": 1.7,
+      "centroid_hz": 1628.0,
+      "dropout_db": 10.2,
+      "peak": 0.654,
+      "score": 3.103,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Playful, sunny indie-pop instrumental: strummed acoustic guitar, bright ukulele plucks, glockenspiel accents, hand claps, tight drums with tambourine, bouncy and joyful, energetic, major key, no vocals",
+    "bpm": 120,
+    "key": "G major",
+    "uses": [
+      {
+        "video": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
+        "offset": 0.0,
+        "seconds": 24.633
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/reel-3.seed-303.wav",
+        "start": 6.048,
+        "ok": true,
+        "score": 3.103
+      },
+      {
+        "take": "music/reel-3.seed-303.wav",
+        "start": 4.042666666666666,
+        "ok": true,
+        "score": 3.024
+      },
+      {
+        "take": "music/reel-3.seed-303.wav",
+        "start": 2.048,
+        "ok": false,
+        "score": 3.084
+      },
+      {
+        "take": "music/reel-3.seed-302.wav",
+        "start": 4.224,
+        "ok": false,
+        "score": 3.052
+      },
+      {
+        "take": "music/reel-3.seed-302.wav",
+        "start": 0.224,
+        "ok": false,
+        "score": 3.042
+      },
+      {
+        "take": "music/reel-3.seed-304.wav",
+        "start": 2.784,
+        "ok": false,
+        "score": 3.037
+      },
+      {
+        "take": "music/reel-3.seed-301.wav",
+        "start": 2.2933333333333334,
+        "ok": false,
+        "score": 3.03
+      },
+      {
+        "take": "music/reel-3.seed-304.wav",
+        "start": 4.8,
+        "ok": false,
+        "score": 3.029
+      },
+      {
+        "take": "music/reel-3.seed-302.wav",
+        "start": 2.2293333333333334,
+        "ok": false,
+        "score": 3.024
+      },
+      {
+        "take": "music/reel-3.seed-301.wav",
+        "start": 4.298666666666667,
+        "ok": false,
+        "score": 3.016
+      },
+      {
+        "take": "music/reel-3.seed-304.wav",
+        "start": 0.7786666666666666,
+        "ok": false,
+        "score": 2.998
+      },
+      {
+        "take": "music/reel-3.seed-301.wav",
+        "start": 0.24533333333333332,
+        "ok": false,
+        "score": 2.983
+      }
+    ]
+  },
+  "reel-5": {
+    "take": "music/reel-5.seed-503.wav",
+    "start": 4.757,
+    "seconds": 20.2,
+    "ok": true,
+    "audit": {
+      "file": "reel-5.seed-503.wav",
+      "start": 4.757333333333333,
+      "seconds": 20.2,
+      "mood": {
+        "happy": 0.911,
+        "calm": 0.006,
+        "sad": 0.046,
+        "dark": 0.006,
+        "aggressive": 0.032
+      },
+      "clap_singing": 0.524,
+      "vocal_db": -47.3,
+      "key": "A major",
+      "major_margin": 0.146,
+      "tempo": 59.8,
+      "onsets_per_s": 6.68,
+      "onset_strength": 1.61,
+      "centroid_hz": 3915.0,
+      "dropout_db": 6.6,
+      "peak": 0.69,
+      "score": 3.34,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Bright funky pop instrumental: groovy slap bass, crisp drums with claps, funky rhythm guitar, shiny brass stabs, cheerful and energetic, feel-good, major key, no vocals",
+    "bpm": 120,
+    "key": "A major",
+    "uses": [
+      {
+        "video": "05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4",
+        "offset": 0.0,
+        "seconds": 20.2
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/reel-5.seed-503.wav",
+        "start": 4.757333333333333,
+        "ok": true,
+        "score": 3.34
+      },
+      {
+        "take": "music/reel-5.seed-501.wav",
+        "start": 0.5333333333333333,
+        "ok": true,
+        "score": 3.299
+      },
+      {
+        "take": "music/reel-5.seed-504.wav",
+        "start": 2.0693333333333332,
+        "ok": true,
+        "score": 2.938
+      },
+      {
+        "take": "music/reel-5.seed-504.wav",
+        "start": 0.05333333333333334,
+        "ok": true,
+        "score": 2.869
+      },
+      {
+        "take": "music/reel-5.seed-504.wav",
+        "start": 4.1066666666666665,
+        "ok": true,
+        "score": 2.799
+      },
+      {
+        "take": "music/reel-5.seed-501.wav",
+        "start": 4.597333333333333,
+        "ok": false,
+        "score": 3.385
+      },
+      {
+        "take": "music/reel-5.seed-501.wav",
+        "start": 2.56,
+        "ok": false,
+        "score": 3.353
+      },
+      {
+        "take": "music/reel-5.seed-502.wav",
+        "start": 5.269333333333333,
+        "ok": false,
+        "score": 3.3
+      },
+      {
+        "take": "music/reel-5.seed-502.wav",
+        "start": 1.2693333333333334,
+        "ok": false,
+        "score": 3.236
+      },
+      {
+        "take": "music/reel-5.seed-502.wav",
+        "start": 3.2746666666666666,
+        "ok": false,
+        "score": 3.207
+      },
+      {
+        "take": "music/reel-5.seed-503.wav",
+        "start": 0.49066666666666664,
+        "ok": false,
+        "score": 3.15
+      },
+      {
+        "take": "music/reel-5.seed-503.wav",
+        "start": 8.544,
+        "ok": false,
+        "score": 2.977
+      }
+    ]
+  },
+  "linkedin-8": {
+    "take": "music/linkedin-8.seed-814.wav",
+    "start": 4.395,
+    "seconds": 20.0,
+    "ok": true,
+    "audit": {
+      "file": "linkedin-8.seed-814.wav",
+      "start": 4.394666666666667,
+      "seconds": 20.0,
+      "mood": {
+        "happy": 0.925,
+        "calm": 0.004,
+        "sad": 0.059,
+        "dark": 0.005,
+        "aggressive": 0.006
+      },
+      "clap_singing": 0.538,
+      "vocal_db": -51.7,
+      "key": "C major",
+      "major_margin": 0.029,
+      "tempo": 122.3,
+      "onsets_per_s": 7.65,
+      "onset_strength": 1.449,
+      "centroid_hz": 3085.0,
+      "dropout_db": 1.9,
+      "peak": 0.865,
+      "score": 3.318,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Happy, upbeat and energetic modern pop instrumental with a polished, premium sound: bright piano chords, sparkling plucked synths, hand claps, punchy driving drums, bouncy bass, joyful and optimistic, feel-good, major key, no vocals",
+    "bpm": 122,
+    "key": "C major",
+    "uses": [
+      {
+        "video": "08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4",
+        "offset": 0.0,
+        "seconds": 20.0
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/linkedin-8.seed-814.wav",
+        "start": 4.394666666666667,
+        "ok": true,
+        "score": 3.318
+      },
+      {
+        "take": "music/linkedin-8.seed-814.wav",
+        "start": 2.432,
+        "ok": true,
+        "score": 3.299
+      },
+      {
+        "take": "music/linkedin-8.seed-814.wav",
+        "start": 0.45866666666666667,
+        "ok": true,
+        "score": 3.276
+      },
+      {
+        "take": "music/linkedin-8.seed-815.wav",
+        "start": 2.4426666666666668,
+        "ok": true,
+        "score": 2.888
+      },
+      {
+        "take": "music/linkedin-8.seed-815.wav",
+        "start": 4.384,
+        "ok": true,
+        "score": 2.821
+      },
+      {
+        "take": "music/linkedin-8.seed-815.wav",
+        "start": 0.49066666666666664,
+        "ok": true,
+        "score": 2.768
+      },
+      {
+        "take": "music/linkedin-8.seed-816.wav",
+        "start": 1.984,
+        "ok": false,
+        "score": 3.664
+      },
+      {
+        "take": "music/linkedin-8.seed-816.wav",
+        "start": 0.16,
+        "ok": false,
+        "score": 3.605
+      },
+      {
+        "take": "music/linkedin-8.seed-816.wav",
+        "start": 3.957333333333333,
+        "ok": false,
+        "score": 3.598
+      },
+      {
+        "take": "music/linkedin-8.seed-811.wav",
+        "start": 4.181333333333333,
+        "ok": false,
+        "score": 3.326
+      },
+      {
+        "take": "music/linkedin-8.seed-811.wav",
+        "start": 2.2186666666666666,
+        "ok": false,
+        "score": 3.284
+      },
+      {
+        "take": "music/linkedin-8.seed-811.wav",
+        "start": 0.128,
+        "ok": false,
+        "score": 3.21
+      },
+      {
+        "take": "music/linkedin-8.seed-813.wav",
+        "start": 2.6986666666666665,
+        "ok": false,
+        "score": 3.132
+      },
+      {
+        "take": "music/linkedin-8.seed-813.wav",
+        "start": 0.736,
+        "ok": false,
+        "score": 3.072
+      },
+      {
+        "take": "music/linkedin-8.seed-813.wav",
+        "start": 4.672,
+        "ok": false,
+        "score": 3.024
+      },
+      {
+        "take": "music/linkedin-8.seed-812.wav",
+        "start": 4.938666666666666,
+        "ok": false,
+        "score": 2.912
+      },
+      {
+        "take": "music/linkedin-8.seed-812.wav",
+        "start": 2.965333333333333,
+        "ok": false,
+        "score": 2.904
+      },
+      {
+        "take": "music/linkedin-8.seed-812.wav",
+        "start": 1.0026666666666666,
+        "ok": false,
+        "score": 2.854
+      }
+    ]
+  },
+  "carousel-2": {
+    "take": "music/carousel-2.seed-204.wav",
+    "start": 4.651,
+    "seconds": 32.5,
+    "ok": true,
+    "audit": {
+      "file": "carousel-2.seed-204.wav",
+      "start": 4.650666666666667,
+      "seconds": 32.5,
+      "mood": {
+        "happy": 0.906,
+        "calm": 0.008,
+        "sad": 0.068,
+        "dark": 0.004,
+        "aggressive": 0.014
+      },
+      "clap_singing": 0.571,
+      "vocal_db": -45.6,
+      "key": "C major",
+      "major_margin": 0.125,
+      "tempo": 122.3,
+      "onsets_per_s": 7.2,
+      "onset_strength": 1.69,
+      "centroid_hz": 4764.0,
+      "dropout_db": 10.8,
+      "peak": 0.699,
+      "score": 3.4,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Upbeat happy electro-pop instrumental: driving kick and claps, warm synth chords, bouncy plucked arpeggios, cheerful, positive and energetic, major key, no vocals",
+    "bpm": 122,
+    "key": "C major",
+    "uses": [
+      {
+        "video": "02-carousel-what-29-includes/slide-1.1080x1350.mp4",
+        "offset": 0.0,
+        "seconds": 7.0
+      },
+      {
+        "video": "02-carousel-what-29-includes/slide-2.1080x1350.mp4",
+        "offset": 7.0,
+        "seconds": 6.0
+      },
+      {
+        "video": "02-carousel-what-29-includes/slide-3.1080x1350.mp4",
+        "offset": 13.0,
+        "seconds": 6.5
+      },
+      {
+        "video": "02-carousel-what-29-includes/slide-4.1080x1350.mp4",
+        "offset": 19.5,
+        "seconds": 7.0
+      },
+      {
+        "video": "02-carousel-what-29-includes/slide-5.1080x1350.mp4",
+        "offset": 26.5,
+        "seconds": 6.0
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/carousel-2.seed-204.wav",
+        "start": 4.650666666666667,
+        "ok": true,
+        "score": 3.4
+      },
+      {
+        "take": "music/carousel-2.seed-204.wav",
+        "start": 2.688,
+        "ok": true,
+        "score": 3.382
+      },
+      {
+        "take": "music/carousel-2.seed-204.wav",
+        "start": 0.7146666666666667,
+        "ok": true,
+        "score": 3.378
+      },
+      {
+        "take": "music/carousel-2.seed-203.wav",
+        "start": 0.9813333333333333,
+        "ok": false,
+        "score": 3.134
+      },
+      {
+        "take": "music/carousel-2.seed-203.wav",
+        "start": 2.9546666666666668,
+        "ok": false,
+        "score": 3.117
+      },
+      {
+        "take": "music/carousel-2.seed-203.wav",
+        "start": 4.917333333333334,
+        "ok": false,
+        "score": 3.021
+      },
+      {
+        "take": "music/carousel-2.seed-202.wav",
+        "start": 0.9813333333333333,
+        "ok": false,
+        "score": 2.798
+      },
+      {
+        "take": "music/carousel-2.seed-202.wav",
+        "start": 4.896,
+        "ok": false,
+        "score": 2.758
+      },
+      {
+        "take": "music/carousel-2.seed-202.wav",
+        "start": 2.944,
+        "ok": false,
+        "score": 2.754
+      },
+      {
+        "take": "music/carousel-2.seed-201.wav",
+        "start": 0.5013333333333333,
+        "ok": false,
+        "score": 2.645
+      },
+      {
+        "take": "music/carousel-2.seed-201.wav",
+        "start": 2.453333333333333,
+        "ok": false,
+        "score": 2.619
+      },
+      {
+        "take": "music/carousel-2.seed-201.wav",
+        "start": 4.405333333333333,
+        "ok": false,
+        "score": 2.554
+      }
+    ]
+  },
+  "carousel-4": {
+    "take": "music/carousel-4.seed-401.wav",
+    "start": 1.867,
+    "seconds": 31.0,
+    "ok": true,
+    "audit": {
+      "file": "carousel-4.seed-401.wav",
+      "start": 1.8666666666666667,
+      "seconds": 31.0,
+      "mood": {
+        "happy": 0.907,
+        "calm": 0.009,
+        "sad": 0.064,
+        "dark": 0.007,
+        "aggressive": 0.014
+      },
+      "clap_singing": 0.628,
+      "vocal_db": -46.2,
+      "key": "F major",
+      "major_margin": 0.001,
+      "tempo": 119.7,
+      "onsets_per_s": 5.74,
+      "onset_strength": 1.6,
+      "centroid_hz": 3159.0,
+      "dropout_db": 8.0,
+      "peak": 0.719,
+      "score": 3.066,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Cheerful upbeat pop instrumental with marimba and bright piano, tight drums, hand claps, bouncy bass, happy and energetic, major key, no vocals",
+    "bpm": 120,
+    "key": "F major",
+    "uses": [
+      {
+        "video": "04-carousel-how-it-works/slide-1.1080x1350.mp4",
+        "offset": 0.0,
+        "seconds": 7.0
+      },
+      {
+        "video": "04-carousel-how-it-works/slide-2.1080x1350.mp4",
+        "offset": 7.0,
+        "seconds": 6.0
+      },
+      {
+        "video": "04-carousel-how-it-works/slide-3.1080x1350.mp4",
+        "offset": 13.0,
+        "seconds": 6.0
+      },
+      {
+        "video": "04-carousel-how-it-works/slide-4.1080x1350.mp4",
+        "offset": 19.0,
+        "seconds": 6.0
+      },
+      {
+        "video": "04-carousel-how-it-works/slide-5.1080x1350.mp4",
+        "offset": 25.0,
+        "seconds": 6.0
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/carousel-4.seed-401.wav",
+        "start": 1.8666666666666667,
+        "ok": true,
+        "score": 3.066
+      },
+      {
+        "take": "music/carousel-4.seed-401.wav",
+        "start": 3.872,
+        "ok": true,
+        "score": 3.049
+      },
+      {
+        "take": "music/carousel-4.seed-402.wav",
+        "start": 2.816,
+        "ok": true,
+        "score": 3.047
+      },
+      {
+        "take": "music/carousel-4.seed-402.wav",
+        "start": 0.8106666666666666,
+        "ok": true,
+        "score": 3.043
+      },
+      {
+        "take": "music/carousel-4.seed-404.wav",
+        "start": 8.032,
+        "ok": false,
+        "score": 3.21
+      },
+      {
+        "take": "music/carousel-4.seed-404.wav",
+        "start": 6.176,
+        "ok": false,
+        "score": 3.208
+      },
+      {
+        "take": "music/carousel-4.seed-404.wav",
+        "start": 4.288,
+        "ok": false,
+        "score": 3.147
+      },
+      {
+        "take": "music/carousel-4.seed-403.wav",
+        "start": 8.032,
+        "ok": false,
+        "score": 3.128
+      },
+      {
+        "take": "music/carousel-4.seed-403.wav",
+        "start": 0.032,
+        "ok": false,
+        "score": 3.097
+      },
+      {
+        "take": "music/carousel-4.seed-403.wav",
+        "start": 4.032,
+        "ok": false,
+        "score": 3.096
+      },
+      {
+        "take": "music/carousel-4.seed-401.wav",
+        "start": 0.05333333333333334,
+        "ok": false,
+        "score": 3.022
+      },
+      {
+        "take": "music/carousel-4.seed-402.wav",
+        "start": 4.810666666666667,
+        "ok": false,
+        "score": 3.007
+      }
+    ]
+  },
+  "carousel-6": {
+    "take": "music/carousel-6.seed-612.wav",
+    "start": 2.891,
+    "seconds": 30.5,
+    "ok": true,
+    "audit": {
+      "file": "carousel-6.seed-612.wav",
+      "start": 2.8906666666666667,
+      "seconds": 30.5,
+      "mood": {
+        "happy": 0.891,
+        "calm": 0.012,
+        "sad": 0.062,
+        "dark": 0.009,
+        "aggressive": 0.027
+      },
+      "clap_singing": 0.681,
+      "vocal_db": -42.4,
+      "key": "E major",
+      "major_margin": 0.305,
+      "tempo": 125.0,
+      "onsets_per_s": 6.49,
+      "onset_strength": 1.494,
+      "centroid_hz": 2872.0,
+      "dropout_db": 11.2,
+      "peak": 0.762,
+      "score": 3.391,
+      "findings": [],
+      "ok": true
+    },
+    "brief": "Bright, happy feel-good pop instrumental: upbeat strummed electric guitar, sparkling synth plucks, hand claps, driving four-on-the-floor drums, bouncy bass, joyful, sunny and energetic, major key, no vocals",
+    "bpm": 124,
+    "key": "E major",
+    "uses": [
+      {
+        "video": "06-carousel-our-promises/slide-1.1080x1350.mp4",
+        "offset": 0.0,
+        "seconds": 6.5
+      },
+      {
+        "video": "06-carousel-our-promises/slide-2.1080x1350.mp4",
+        "offset": 6.5,
+        "seconds": 6.0
+      },
+      {
+        "video": "06-carousel-our-promises/slide-3.1080x1350.mp4",
+        "offset": 12.5,
+        "seconds": 6.0
+      },
+      {
+        "video": "06-carousel-our-promises/slide-4.1080x1350.mp4",
+        "offset": 18.5,
+        "seconds": 6.0
+      },
+      {
+        "video": "06-carousel-our-promises/slide-5.1080x1350.mp4",
+        "offset": 24.5,
+        "seconds": 6.0
+      }
+    ],
+    "candidates": [
+      {
+        "take": "music/carousel-6.seed-612.wav",
+        "start": 2.8906666666666667,
+        "ok": true,
+        "score": 3.391
+      },
+      {
+        "take": "music/carousel-6.seed-612.wav",
+        "start": 4.810666666666667,
+        "ok": true,
+        "score": 3.381
+      },
+      {
+        "take": "music/carousel-6.seed-612.wav",
+        "start": 6.730666666666667,
+        "ok": true,
+        "score": 3.344
+      },
+      {
+        "take": "music/carousel-6.seed-615.wav",
+        "start": 6.293333333333333,
+        "ok": true,
+        "score": 2.897
+      },
+      {
+        "take": "music/carousel-6.seed-616.wav",
+        "start": 0.05333333333333334,
+        "ok": true,
+        "score": 2.692
+      },
+      {
+        "take": "music/carousel-6.seed-614.wav",
+        "start": 7.733333333333333,
+        "ok": false,
+        "score": 3.406
+      },
+      {
+        "take": "music/carousel-6.seed-614.wav",
+        "start": 3.648,
+        "ok": false,
+        "score": 3.328
+      },
+      {
+        "take": "music/carousel-6.seed-614.wav",
+        "start": 0.042666666666666665,
+        "ok": false,
+        "score": 3.147
+      },
+      {
+        "take": "music/carousel-6.seed-611.wav",
+        "start": 2.4106666666666667,
+        "ok": false,
+        "score": 2.989
+      },
+      {
+        "take": "music/carousel-6.seed-611.wav",
+        "start": 6.261333333333333,
+        "ok": false,
+        "score": 2.976
+      },
+      {
+        "take": "music/carousel-6.seed-611.wav",
+        "start": 4.288,
+        "ok": false,
+        "score": 2.94
+      },
+      {
+        "take": "music/carousel-6.seed-615.wav",
+        "start": 2.453333333333333,
+        "ok": false,
+        "score": 2.899
+      },
+      {
+        "take": "music/carousel-6.seed-615.wav",
+        "start": 4.373333333333333,
+        "ok": false,
+        "score": 2.884
+      },
+      {
+        "take": "music/carousel-6.seed-616.wav",
+        "start": 1.9733333333333334,
+        "ok": false,
+        "score": 2.703
+      },
+      {
+        "take": "music/carousel-6.seed-616.wav",
+        "start": 3.8933333333333335,
+        "ok": false,
+        "score": 2.701
+      },
+      {
+        "take": "music/carousel-6.seed-613.wav",
+        "start": 4.896,
+        "ok": false,
+        "score": 2.688
+      },
+      {
+        "take": "music/carousel-6.seed-613.wav",
+        "start": 2.944,
+        "ok": false,
+        "score": 2.681
+      },
+      {
+        "take": "music/carousel-6.seed-613.wav",
+        "start": 1.0026666666666666,
+        "ok": false,
+        "score": 2.672
+      }
+    ]
+  }
+}

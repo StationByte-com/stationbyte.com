@@ -400,6 +400,96 @@ def mix(total: float, out, voice=None, bed=None, fx=None, bed_db: float = -17.0,
     return Path(out)
 
 
+def _rms_db(x: np.ndarray) -> float:
+    return float(20 * np.log10(np.sqrt(np.mean(np.square(x))) + 1e-12))
+
+
+def _hp100(x: np.ndarray) -> np.ndarray:
+    from scipy.signal import butter, sosfilt
+    return sosfilt(butter(2, 100.0, "highpass", fs=SR, output="sos"), x)
+
+
+def mix_measured(total: float, out, voice=None, music=None, fx=None, lines=(), vmr: float = 14.0, swell: float = 8.0,
+                 fx_db: float = -12.0, lufs: float = -14.0, stem_out=None) -> Path:
+    """Owner, 2026-12-10: the music under the narration must be heard ("bg sounds need to be happier").
+    The first mixes ducked it 30-44 dB under the voice, nearly silent. Here the music's level is set from
+    measurements: under each line it sits `vmr` dB below that line's voice (both high-passed at 100 Hz), and between
+    lines it comes back up by `swell` dB, with 120 ms ramps held 250 ms around the speech. Then two-pass loudness.
+    `lines`: [(start, end)] in seconds. Writes the music exactly as mixed to `stem_out` (for the audit)."""
+    n = int(round(total * SR))
+
+    def load(p, ch=2):
+        x, sr = sf.read(str(p), dtype="float64", always_2d=True)
+        if sr != SR:
+            raise ValueError(f"{p}: {sr} Hz, expected {SR}")
+        x = x if x.shape[1] == ch else np.repeat(x.mean(axis=1, keepdims=True), ch, axis=1)
+        return np.pad(x, ((0, max(0, n - len(x))), (0, 0)))[:n]
+    v = load(voice) if voice else np.zeros((n, 2))
+    m = load(music) if music else np.zeros((n, 2))
+    gain = np.ones(n)
+    if voice and len(lines):
+        under = []
+        for a, b in lines:
+            i0, i1 = int(a * SR), int(b * SR)
+            g = _rms_db(_hp100(v[i0:i1].mean(axis=1))) - _rms_db(_hp100(m[i0:i1].mean(axis=1))) - vmr
+            under.append((i0, i1, g))
+        g_free = 10 ** ((np.median([g for *_, g in under]) + swell) / 20)
+        target = np.full(n, g_free)
+        hold, ramp = int(0.25 * SR), int(0.12 * SR)
+        for i0, i1, g in under:
+            target[max(0, i0 - hold):min(n, i1 + hold)] = 10 ** (g / 20)
+        # smooth the steps into ramps (moving average of `ramp` samples, twice: an S-curve)
+        k = np.ones(ramp) / ramp
+        gain = np.convolve(np.convolve(target, k, mode="same"), k, mode="same")
+    else:
+        gain[:] = 1.0
+    music_mixed = m * gain[:, None]
+    y = v + music_mixed
+    if fx:
+        y += load(fx) * 10 ** (fx_db / 20)
+    if stem_out:
+        sf.write(str(stem_out), music_mixed.astype("float32"), SR)
+    raw = Path(out).with_name(Path(out).stem + "-raw.wav")
+    sf.write(str(raw), (y / max(1.0, np.abs(y).max())).astype("float32"), SR, subtype="FLOAT")
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(raw), "-af",
+                        f"loudnorm=I={lufs}:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True, check=True)
+    meas = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af",
+                    f"loudnorm=I={lufs}:TP=-1.5:LRA=11:measured_I={meas['input_i']}:measured_TP={meas['input_tp']}:"
+                    f"measured_LRA={meas['input_lra']}:measured_thresh={meas['input_thresh']}:"
+                    f"offset={meas['target_offset']}:linear=true", "-ar", str(SR), str(out)], check=True)
+    return Path(out)
+
+
+def cut(src, out, start: float, seconds: float, fade_in: float = 0.03, fade_out: float = 1.0,
+        width: float = 0.6) -> Path:
+    """A stretch of a music take, resampled to 48 kHz stereo, with short fades (a long one at the very end).
+    `width` scales the side (L-R) part: the generated tracks are wide enough to lose up to 2.2 dB and ripple 1 dB when
+    a phone speaker folds them to mono (audit, 2026-12-10); 0.6 keeps the stereo feel and survives the fold-down."""
+    x, sr = sf.read(str(src), dtype="float64", always_2d=True)
+    if sr != SR:
+        from math import gcd
+        from scipy.signal import resample_poly
+        g = gcd(SR, sr)
+        x = resample_poly(x, SR // g, sr // g, axis=0)
+        sr = SR
+    if x.shape[1] == 1:
+        x = np.repeat(x, 2, axis=1)
+    mid, side = (x[:, 0] + x[:, 1]) / 2, (x[:, 0] - x[:, 1]) / 2 * width
+    x = np.stack([mid + side, mid - side], axis=1)
+    a = int(start * sr)
+    y = x[a:a + int(round(seconds * sr))]
+    y = np.pad(y, ((0, max(0, int(round(seconds * sr)) - len(y))), (0, 0)))
+    fi, fo = int(fade_in * sr), int(fade_out * sr)
+    if fi:
+        y[:fi] *= np.linspace(0, 1, fi)[:, None]
+    if fo:
+        y[-fo:] *= (np.cos(np.linspace(0, np.pi / 2, fo)) ** 2)[:, None] ** 0.5
+    sf.write(str(out), y.astype("float32"), sr)
+    return Path(out)
+
+
 def ducked_music(total: float, out, voice, bed, bed_db: float = -17.0) -> Path:
     """The music exactly as it sits in the mix (same gain and ducking), before loudness normalisation."""
     key = Path(out).with_name(Path(out).stem + "-key.wav")

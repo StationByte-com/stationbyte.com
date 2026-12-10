@@ -107,12 +107,15 @@ def write(approved_on: dt.date | None = None):
         if audio and all((SOCIAL.parents[1] / f).exists() for f in audio):
             entry["silent_masters"] = [f for f in entry["files"] if f.endswith(".mp4")]
             entry["files"] = [f.replace(".mp4", ".audio.mp4") if f.replace(".mp4", ".audio.mp4") in audio else f for f in entry["files"]]
-            entry["sound"] = ("Original music generated in code (no licence or Content ID risk on any platform), "
+            entry["sound"] = ("Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, "
+                              "energetic, instrumental, checked from the audio), "
                               "-14 LUFS" + (", AI narration (Kokoro, phoneme-checked from the audio, see audit.md)" if it["id"] in VOICED else "")
                               + ". Post the .audio.mp4 files; keep the platform's own music off.")
         items.append(entry)
+    review = json.loads((HERE / "review.json").read_text()) if (HERE / "review.json").exists() else None
     batch = {
         "batch": brief["batch"], "status": "draft", "created": brief["created"],
+        **({"review": review} if review else {}),
         "approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner.",
         "slot_example_assumes_approval_on": example_day.isoformat(),
         "posting_order_note": "Grid order is newest top-left: post W50-06 first and W50-01 last so the grid reads 1-6 from the top left.",

@@ -333,6 +333,33 @@
       ],
       "status": "open",
       "supersedes": "S-0027"
+    },
+    {
+      "id": "S-0029",
+      "date": "2026-12-10",
+      "kind": "decision",
+      "platform": "all",
+      "status": "done",
+      "summary": "Owner reviewed the W50 starter grid (round 1): approved all 8 posts in content; asked for no zoom on phone recordings (Reel 3), happier and more energetic music on every post including the music under the voice, and the sample rating blurred on the Reel cover template. Voices kept: Heart (local Reels), Michael (LinkedIn). Posting starts the day after final approval.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/review.json"
+      ]
+    },
+    {
+      "id": "S-0030",
+      "date": "2026-12-10",
+      "kind": "asset",
+      "platform": "all",
+      "status": "draft",
+      "summary": "W50 round 2: new music on all 19 videos (7 original tracks from ACE-Step 1.5, 40 takes, each checked from the audio by music_audit.py); music now measured 14 dB under the narration (18 dB on LinkedIn) instead of 30-44 dB; Reel 3 phone without camera zoom and a shorter Spanish-page pause (23.2 s, no freezes); Reel cover template rating blurred. Narration audit: 0 fails on all 19; video QA all OK. Review page republished for final approval.",
+      "before": "Music generated in code, nearly inaudible under the voice; Reel 3 phone zoomed; template showed a readable sample rating",
+      "after": "ACE-Step tracks, audible ducked music, still phone, blurred template",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/music.json",
+        "audit.md",
+        "qa.json",
+        "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
+      ]
     }
   ]
 }

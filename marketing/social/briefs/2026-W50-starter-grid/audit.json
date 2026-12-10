@@ -1692,15 +1692,15 @@
     ],
     "mix": {
       "loudness": {
-        "lufs": -14.0,
-        "true_peak": -1.5
+        "lufs": -13.9,
+        "true_peak": -1.4
       },
       "mono": {
-        "corr": 0.999,
-        "comb_db": 0.0,
-        "level_db": -0.0
+        "corr": 0.985,
+        "comb_db": 0.08,
+        "level_db": -0.06
       },
-      "aac_residual_db": -40.1,
+      "aac_residual_db": -32.4,
       "durations": {
         "video": 16.5,
         "audio": 16.5
@@ -1708,7 +1708,7 @@
       "lines": [
         {
           "text": "StationByte.",
-          "vmr_db": 42.1,
+          "vmr_db": 14.0,
           "heard": "s t eɪ ʃ ə n b aɪ t",
           "findings": [],
           "whisper": "Stationbyte",
@@ -1717,7 +1717,7 @@
         },
         {
           "text": "Your website. No hidden fees.",
-          "vmr_db": 40.7,
+          "vmr_db": 14.0,
           "heard": "j ɔːɹ w ɛ b s aɪ t n oʊ h ɪ d ə n f iː z",
           "findings": [],
           "whisper": "Your website, no hidden fees.",
@@ -1726,36 +1726,52 @@
         },
         {
           "text": "Live in 48 hours, from $29 a month.",
-          "vmr_db": 43.4,
-          "heard": "l aɪ v ɪ n f oːɹ ɾ i eɪ ɾ aʊ ɚ z f ɹ ʌ m t w ɛ n i n aɪ n d ɑː l ɚ z ɐ m ʌ n θ",
-          "findings": [],
-          "whisper": "Live in 48 hours, from $29 a month.",
+          "vmr_db": 14.0,
+          "heard": "l aɪ v ɪ n f oːɹ ɾ i eɪ ɾ aʊ ɚ z f ɹ ʌ m t w ɛ n i n aɪ n d ɑː l ɚ z ɐ m ʌ n",
+          "findings": [
+            {
+              "level": "warn",
+              "stage": "mix",
+              "check": "vowel (near)",
+              "word": "29",
+              "detail": "/ɑː/ sounds like /aʊ/: almost as likely (-1.0)"
+            }
+          ],
+          "whisper": "Live in 48 hours from $29 a month.",
           "whisper_wer": 0.0,
           "whisper_low": []
         },
         {
           "text": "Built with your logo, your photos and your services.",
-          "vmr_db": 40.9,
-          "heard": "b ɪ l t w ɪ ð j ɜː l oʊ ɡ oʊ j ɔːɹ f oʊ ɾ oʊ z æ n d j ɔːɹ s ɜː v ɪ s ᵻ z",
+          "vmr_db": 14.0,
+          "heard": "b ɪ l t w ɪ ð j ɔːɹ l oʊ ɡ oʊ j ɔːɹ f oʊ ɾ oʊ z æ n d j ɔːɹ s ɜː v ɪ s ᵻ z",
           "findings": [],
-          "whisper": "built with your logo, your photos, and your services.",
+          "whisper": "Built with your logo, your photos, and your services,",
           "whisper_wer": 0.0,
           "whisper_low": []
         },
         {
           "text": "Get yours at stationbyte.com.",
-          "vmr_db": 44.2,
+          "vmr_db": 14.0,
           "heard": "ɡ ɛ t j oːɹ z æ t s t eɪ ʃ ə n b aɪ d ɑː t k ɑː m",
           "findings": [],
-          "whisper": "Get yours at StationByte .com",
+          "whisper": "Get yours at StationByte .com.",
           "whisper_wer": 0.0,
           "whisper_low": []
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "vowel (near)",
+          "word": "29",
+          "detail": "/ɑː/ sounds like /aʊ/: almost as likely (-1.0)"
+        }
+      ]
     },
     "fails": 0,
-    "warns": 0
+    "warns": 1
   },
   "03": {
     "video": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
@@ -4022,23 +4038,23 @@
     ],
     "mix": {
       "loudness": {
-        "lufs": -14.2,
+        "lufs": -14.0,
         "true_peak": -1.5
       },
       "mono": {
-        "corr": 0.998,
-        "comb_db": 0.01,
-        "level_db": -0.0
+        "corr": 0.997,
+        "comb_db": 0.12,
+        "level_db": -0.09
       },
-      "aac_residual_db": -37.5,
+      "aac_residual_db": -36.2,
       "durations": {
-        "video": 24.566667,
-        "audio": 24.633
+        "video": 23.2,
+        "audio": 23.233
       },
       "lines": [
         {
           "text": "A plumber's website, live in 48 hours.",
-          "vmr_db": 41.2,
+          "vmr_db": 14.0,
           "heard": "ɐ p l ʌ m ɚ z w ɛ b s aɪ t l aɪ v ɪ n f oːɹ ɾ i eɪ ɾ aʊ ɚ z",
           "findings": [],
           "whisper": "A plumber's website, live in 48 hours.",
@@ -4047,8 +4063,8 @@
         },
         {
           "text": "One tap, and they're calling you.",
-          "vmr_db": 34.4,
-          "heard": "w ʌ n t æ p æ n d ð ɛɹ k ɑː l ɪ ŋ j uː",
+          "vmr_db": 14.0,
+          "heard": "w ʌ n t æ p æ n ð ɛɹ k ɑː l ɪ ŋ j uː",
           "findings": [],
           "whisper": "One tap and they're calling you.",
           "whisper_wer": 0.0,
@@ -4056,7 +4072,7 @@
         },
         {
           "text": "WhatsApp on every service.",
-          "vmr_db": 42.7,
+          "vmr_db": 14.0,
           "heard": "w ʌ t s æ p ɔ n ɛ v ɹ i s ɜː v ɪ s",
           "findings": [],
           "whisper": "WhatsApp on every service.",
@@ -4065,8 +4081,8 @@
         },
         {
           "text": "Estimate requests come straight to you.",
-          "vmr_db": 33.9,
-          "heard": "ɛ s t ɪ m ə t ɹ ᵻ k w ɛ s s k ʌ m s t ɹ eɪ t t ə j uː",
+          "vmr_db": 14.0,
+          "heard": "ɛ s t ɪ m ə t ɹ ᵻ k w ɛ s t s k ʌ m s t ɹ eɪ t t ə j uː",
           "findings": [],
           "whisper": "Estimate requests come straight to you.",
           "whisper_wer": 0.0,
@@ -4074,7 +4090,7 @@
         },
         {
           "text": "And a second language is one tap away.",
-          "vmr_db": 41.7,
+          "vmr_db": 14.0,
           "heard": "æ n d ɐ s ɛ k ə n t l æ ŋ ɡ w ɪ dʒ ɪ z w ʌ n t æ p ɐ w eɪ",
           "findings": [],
           "whisper": "and a second language is one tap away.",
@@ -4083,8 +4099,8 @@
         },
         {
           "text": "Want yours live this week? Go to stationbyte.com.",
-          "vmr_db": 42.6,
-          "heard": "w ʌ n t j ɔːɹ z l aɪ v ð ɪ s w iː k ɡ oʊ ɾ ə s t eɪ ʃ ə n b aɪ d ɑː t k ɑː m",
+          "vmr_db": 14.0,
+          "heard": "w ʌ n t j ɔːɹ z l aɪ v ð ɪ s w iː k ɡ oʊ ɾ ə s t eɪ ʃ ə n b aɪ t d ɑː t k ɑː m",
           "findings": [],
           "whisper": "Want yours live this week? Go to stationbyte .com.",
           "whisper_wer": 0.0,
@@ -5997,15 +6013,15 @@
     ],
     "mix": {
       "loudness": {
-        "lufs": -14.3,
-        "true_peak": -1.5
+        "lufs": -14.2,
+        "true_peak": -1.4
       },
       "mono": {
-        "corr": 0.998,
-        "comb_db": 0.01,
-        "level_db": -0.0
+        "corr": 0.994,
+        "comb_db": 0.09,
+        "level_db": -0.07
       },
-      "aac_residual_db": -40.4,
+      "aac_residual_db": -32.3,
       "durations": {
         "video": 20.2,
         "audio": 20.2
@@ -6013,16 +6029,9 @@
       "lines": [
         {
           "text": "Pick a look. We make it yours.",
-          "vmr_db": 43.5,
+          "vmr_db": 14.0,
           "heard": "p ɪ k ɐ l ʊ k w iː m eɪ k ɪ t j oːɹ z",
           "findings": [
-            {
-              "level": "warn",
-              "stage": "mix",
-              "check": "vowel (near)",
-              "word": "look",
-              "detail": "/ʊ/ sounds like /ʌ/: almost as likely (-0.8)"
-            },
             {
               "level": "warn",
               "stage": "mix",
@@ -6031,13 +6040,13 @@
               "detail": "/ɔːɹ/ sounds like /oʊ/: almost as likely (-0.6)"
             }
           ],
-          "whisper": "Pick a look, we make it yours.",
+          "whisper": "Pick a look. We make it yours.",
           "whisper_wer": 0.0,
           "whisper_low": []
         },
         {
           "text": "Three designs for every trade.",
-          "vmr_db": 40.9,
+          "vmr_db": 14.0,
           "heard": "θ ɹ iː d ɪ z aɪ n z f ɜː ɹ ɛ v ɹ i t ɹ eɪ d",
           "findings": [],
           "whisper": "Three designs for every trade.",
@@ -6051,17 +6060,22 @@
         },
         {
           "text": "Each one ready for your name, logo, colors and photos.",
-          "vmr_db": 37.7,
+          "vmr_db": 14.0,
           "heard": "iː tʃ w ʌ n ɹ ɛ d i f ɜː j ɚ n eɪ m l oʊ ɡ oʊ k ʌ l ɚ z æ n d f oʊ ɾ oʊ z",
           "findings": [],
           "whisper": "each one ready for your name, logo, colors, and photos.",
           "whisper_wer": 0.0,
-          "whisper_low": []
+          "whisper_low": [
+            [
+              "each",
+              0.49
+            ]
+          ]
         },
         {
           "text": "And every design has a live demo you can try.",
-          "vmr_db": 35.4,
-          "heard": "æ n ɛ v ɹ i d ᵻ z aɪ n h ɐ z ɐ l aɪ v d ɛ m oʊ j uː k ə n t ɹ aɪ",
+          "vmr_db": 14.0,
+          "heard": "æ n d ɛ v ɹ i d ᵻ z aɪ n h ɐ z ɐ l aɪ v d ɛ m oʊ j uː k ə n t ɹ aɪ",
           "findings": [],
           "whisper": "And every design has a live demo you can try.",
           "whisper_wer": 0.0,
@@ -6069,22 +6083,23 @@
         },
         {
           "text": "Get yours at stationbyte.com.",
-          "vmr_db": 42.9,
-          "heard": "ɡ ɛ t j oːɹ z ɪ t s t eɪ ʃ ə n b aɪ d ɑː t k ɑː m",
-          "findings": [],
+          "vmr_db": 14.0,
+          "heard": "ɡ ɛ t j oʊ z æ t s t eɪ ʃ ə n v aɪ t d ɑː t k ɑː m",
+          "findings": [
+            {
+              "level": "warn",
+              "stage": "mix",
+              "check": "vowel (near)",
+              "word": "yours",
+              "detail": "/ɔːɹ/ sounds like /oʊ/: almost as likely (+0.5)"
+            }
+          ],
           "whisper": "Get yours at StationByte .com",
           "whisper_wer": 0.0,
           "whisper_low": []
         }
       ],
       "findings": [
-        {
-          "level": "warn",
-          "stage": "mix",
-          "check": "vowel (near)",
-          "word": "look",
-          "detail": "/ʊ/ sounds like /ʌ/: almost as likely (-0.8)"
-        },
         {
           "level": "warn",
           "stage": "mix",
@@ -6098,11 +6113,25 @@
           "check": "unclear word (Whisper)",
           "word": "Three",
           "detail": "confidence 0.4 in “Three designs for every trade.”"
+        },
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "unclear word (Whisper)",
+          "word": "each",
+          "detail": "confidence 0.49 in “Each one ready for your name, logo, colors and photos.”"
+        },
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "vowel (near)",
+          "word": "yours",
+          "detail": "/ɔːɹ/ sounds like /oʊ/: almost as likely (+0.5)"
         }
       ]
     },
     "fails": 0,
-    "warns": 5
+    "warns": 6
   },
   "08": {
     "video": "08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4",
@@ -8443,15 +8472,15 @@
     ],
     "mix": {
       "loudness": {
-        "lufs": -14.4,
-        "true_peak": -1.4
+        "lufs": -14.5,
+        "true_peak": -1.3
       },
       "mono": {
-        "corr": 0.999,
-        "comb_db": 0.0,
-        "level_db": -0.0
+        "corr": 0.997,
+        "comb_db": 0.03,
+        "level_db": -0.02
       },
-      "aac_residual_db": -43.6,
+      "aac_residual_db": -35.3,
       "durations": {
         "video": 20.0,
         "audio": 20.0
@@ -8459,17 +8488,26 @@
       "lines": [
         {
           "text": "Calenspot. Booking that runs itself.",
-          "vmr_db": 36.9,
+          "vmr_db": 18.0,
           "heard": "k æ l ə n s p ɑː t b ʊ k ɪ ŋ ð æ t ɹ ʌ n z ɪ t s ɛ l f",
           "findings": [],
-          "whisper": "Callenspot Booking That Runs Itself",
+          "whisper": "Cal and Spot, booking that runs itself.",
           "whisper_wer": 0.0,
-          "whisper_low": []
+          "whisper_low": [
+            [
+              "Cal",
+              0.38
+            ],
+            [
+              "and",
+              0.28
+            ]
+          ]
         },
         {
           "text": "A client picks a service, then a real free time.",
-          "vmr_db": 39.7,
-          "heard": "ɐ k l aɪ ə n t p ɪ k s ɐ s ɜː v ɪ s ð ɛ n ɐ ɹ iː əl f ɹ iː t aɪ m",
+          "vmr_db": 18.1,
+          "heard": "ɐ k l aɪ ə n t p ɪ k s ɐ s ɜː v ɪ s ð ɛ n ɐ ɹ iː l f ɹ iː t aɪ m",
           "findings": [],
           "whisper": "A client picks a service, then a real free time.",
           "whisper_wer": 0.0,
@@ -8477,7 +8515,7 @@
         },
         {
           "text": "It's booked right away, and the reminders go out on their own.",
-          "vmr_db": 30.5,
+          "vmr_db": 18.0,
           "heard": "ɪ t s b ʊ k t ɹ aɪ ɾ ɐ w eɪ æ n d ð ə ɹ ə m aɪ n d ɚ z ɡ oʊ aʊ ɾ ɔ n ð ɛ ɹ oʊ n",
           "findings": [],
           "whisper": "It's booked right away, and the reminders go out on their own.",
@@ -8486,8 +8524,8 @@
         },
         {
           "text": "Billing is tested like it's money, because it is.",
-          "vmr_db": 37.3,
-          "heard": "b ɪ l ɪ ŋ ɪ z t ɛ s t ᵻ d l aɪ k ɪ t m ʌ n i b ɪ k ʌ z ɪ ɾ ɪ z",
+          "vmr_db": 18.0,
+          "heard": "b ɪ l ɪ ŋ ɪ z t ɛ s t ᵻ d l aɪ k ɪ t s m ʌ n i b ɪ k ʌ z ɪ ɾ ɪ z",
           "findings": [],
           "whisper": "Billing is tested like it's money because it is.",
           "whisper_wer": 0.0,
@@ -8495,33 +8533,77 @@
         },
         {
           "text": "StationByte designed it, built it and runs it.",
-          "vmr_db": 39.2,
-          "heard": "s t eɪ ʃ ə n b aɪ t d ᵻ z aɪ n d ɪ t b ɪ l t ɪ ɾ æ n d ɹ ʌ n z ɪ t",
-          "findings": [],
-          "whisper": "Station Byte designed it, built it, and runs it.",
+          "vmr_db": 18.0,
+          "heard": "s t eɪ ʃ ə n b aɪ d ᵻ z aɪ n d b ɪ l t ᵻ ɾ æ n d ɹ ʌ n z ɚ",
+          "findings": [
+            {
+              "level": "warn",
+              "stage": "mix",
+              "check": "phones heard",
+              "word": "it",
+              "detail": "intended /ɪt/, heard /d/ (1 of 2 phones off)"
+            },
+            {
+              "level": "warn",
+              "stage": "mix",
+              "check": "phones heard",
+              "word": "it",
+              "detail": "intended /ɪt/, heard /ɚ/ (2 of 2 phones off)"
+            }
+          ],
+          "whisper": "Stationbyte designed it, built it, and runs it.",
           "whisper_wer": 0.0,
           "whisper_low": []
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "unclear word (Whisper)",
+          "word": "Cal",
+          "detail": "confidence 0.38 in “Calenspot. Booking that runs itself.”"
+        },
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "unclear word (Whisper)",
+          "word": "and",
+          "detail": "confidence 0.28 in “Calenspot. Booking that runs itself.”"
+        },
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "phones heard",
+          "word": "it",
+          "detail": "intended /ɪt/, heard /d/ (1 of 2 phones off)"
+        },
+        {
+          "level": "warn",
+          "stage": "mix",
+          "check": "phones heard",
+          "word": "it",
+          "detail": "intended /ɪt/, heard /ɚ/ (2 of 2 phones off)"
+        }
+      ]
     },
     "fails": 0,
-    "warns": 0
+    "warns": 4
   },
   "02-1": {
     "video": "02-carousel-what-29-includes/slide-1.1080x1350.mp4",
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.6,
-        "true_peak": -4.2
+        "lufs": -14.5,
+        "true_peak": -1.3
       },
       "mono": {
-        "corr": 0.966,
-        "comb_db": 0.35,
-        "level_db": -0.15
+        "corr": 0.895,
+        "comb_db": 0.48,
+        "level_db": -0.87
       },
-      "aac_residual_db": -44.1,
+      "aac_residual_db": -23.8,
       "durations": {
         "video": 7.0,
         "audio": 7.0
@@ -8537,15 +8619,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.1,
+        "true_peak": -1.4
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.939,
+        "comb_db": 0.36,
+        "level_db": -0.67
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -24.0,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8561,15 +8643,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.5
+        "lufs": -14.2,
+        "true_peak": -2.1
       },
       "mono": {
-        "corr": 0.966,
+        "corr": 0.975,
         "comb_db": 0.37,
-        "level_db": -0.16
+        "level_db": -0.54
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -29.5,
       "durations": {
         "video": 6.5,
         "audio": 6.5
@@ -8585,15 +8667,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.6,
-        "true_peak": -4.2
+        "lufs": -14.0,
+        "true_peak": -1.5
       },
       "mono": {
-        "corr": 0.966,
-        "comb_db": 0.35,
-        "level_db": -0.15
+        "corr": 0.984,
+        "comb_db": 0.18,
+        "level_db": -0.22
       },
-      "aac_residual_db": -44.1,
+      "aac_residual_db": -28.8,
       "durations": {
         "video": 7.0,
         "audio": 7.0
@@ -8610,14 +8692,14 @@
     "mix": {
       "loudness": {
         "lufs": -13.8,
-        "true_peak": -4.6
+        "true_peak": -1.9
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.978,
+        "comb_db": 0.34,
+        "level_db": -0.24
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -28.9,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8633,15 +8715,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.6,
-        "true_peak": -4.2
+        "lufs": -14.1,
+        "true_peak": -1.9
       },
       "mono": {
-        "corr": 0.966,
-        "comb_db": 0.35,
-        "level_db": -0.15
+        "corr": 0.96,
+        "comb_db": 0.43,
+        "level_db": -0.75
       },
-      "aac_residual_db": -44.1,
+      "aac_residual_db": -28.8,
       "durations": {
         "video": 7.0,
         "audio": 7.0
@@ -8657,15 +8739,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.0,
+        "true_peak": -1.7
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.959,
+        "comb_db": 0.38,
+        "level_db": -0.47
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -30.4,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8681,15 +8763,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.0,
+        "true_peak": -2.7
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.96,
+        "comb_db": 0.34,
+        "level_db": -0.5
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -29.8,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8705,15 +8787,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.0,
+        "true_peak": -1.5
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.953,
+        "comb_db": 0.4,
+        "level_db": -0.66
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -31.0,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8729,15 +8811,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.0,
+        "true_peak": -1.6
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.947,
+        "comb_db": 0.53,
+        "level_db": -0.96
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -30.0,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8753,15 +8835,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.5
+        "lufs": -14.1,
+        "true_peak": -1.4
       },
       "mono": {
-        "corr": 0.966,
-        "comb_db": 0.37,
-        "level_db": -0.16
+        "corr": 0.977,
+        "comb_db": 0.35,
+        "level_db": -0.47
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -32.9,
       "durations": {
         "video": 6.5,
         "audio": 6.5
@@ -8777,15 +8859,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.0,
+        "true_peak": -1.4
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.986,
+        "comb_db": 0.46,
+        "level_db": -0.43
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -34.8,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8801,15 +8883,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.2,
+        "true_peak": -2.8
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.975,
+        "comb_db": 0.25,
+        "level_db": -0.39
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -28.7,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8825,15 +8907,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -14.1,
+        "true_peak": -2.7
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.969,
+        "comb_db": 0.28,
+        "level_db": -0.4
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -26.0,
       "durations": {
         "video": 6.0,
         "audio": 6.0
@@ -8849,15 +8931,15 @@
     "lines": [],
     "mix": {
       "loudness": {
-        "lufs": -13.8,
-        "true_peak": -4.6
+        "lufs": -13.9,
+        "true_peak": -1.5
       },
       "mono": {
-        "corr": 0.968,
-        "comb_db": 0.33,
-        "level_db": -0.15
+        "corr": 0.956,
+        "comb_db": 0.31,
+        "level_db": -0.49
       },
-      "aac_residual_db": -44.3,
+      "aac_residual_db": -24.2,
       "durations": {
         "video": 6.0,
         "audio": 6.0
