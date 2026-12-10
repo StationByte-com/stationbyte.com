@@ -350,7 +350,7 @@
       "date": "2026-12-10",
       "kind": "asset",
       "platform": "all",
-      "status": "draft",
+      "status": "done",
       "summary": "W50 round 2: new music on all 19 videos (7 original tracks from ACE-Step 1.5, 40 takes, each checked from the audio by music_audit.py); music now measured 14 dB under the narration (18 dB on LinkedIn) instead of 30-44 dB; Reel 3 phone without camera zoom and a shorter Spanish-page pause (23.2 s, no freezes); Reel cover template rating blurred. Narration audit: 0 fails on all 19; video QA all OK. Review page republished for final approval.",
       "before": "Music generated in code, nearly inaudible under the voice; Reel 3 phone zoomed; template showed a readable sample rating",
       "after": "ACE-Step tracks, audible ducked music, still phone, blurred template",
@@ -359,6 +359,18 @@
         "audit.md",
         "qa.json",
         "https://claude.ai/artifact/YGkK9BBJXFrjhgmXp282eg"
+      ]
+    },
+    {
+      "id": "S-0031",
+      "date": "2026-12-10",
+      "kind": "decision",
+      "platform": "all",
+      "status": "done",
+      "summary": "Owner approved the W50 starter grid round 2 in chat: \"Approve, start posting\". batch.json status approved (approval.json). Slots: W50-06 11 Dec 10:00, W50-05 12 Dec 13:00, W50-04 13 Dec 10:00, W50-03 14 Dec 13:00, W50-02 15 Dec 10:00, W50-01 16 Dec 13:00 (Instagram and Facebook; Reels also YouTube Shorts and TikTok); LinkedIn W50-07 15 Dec 09:00, W50-08 17 Dec 09:00; Madrid time.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/approval.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json"
       ]
     }
   ]

@@ -1,4 +1,4 @@
-"""Write batch.json (status "draft") from brief.json and the rendered files listed in out/.../manifest.json.
+"""Write batch.json (status "draft", or "approved" once approval.json records the owner's words) from brief.json and the rendered files listed in out/.../manifest.json.
 
     python batch.py                         # slots shown relative to the approval day, with an example
     python batch.py --approved-on 2026-12-12 # example dates from that approval day
@@ -113,10 +113,11 @@ def write(approved_on: dt.date | None = None):
                               + ". Post the .audio.mp4 files; keep the platform's own music off.")
         items.append(entry)
     review = json.loads((HERE / "review.json").read_text()) if (HERE / "review.json").exists() else None
+    appr = json.loads((HERE / "approval.json").read_text()) if (HERE / "approval.json").exists() else None
     batch = {
-        "batch": brief["batch"], "status": "draft", "created": brief["created"],
+        "batch": brief["batch"], "status": "approved" if appr else "draft", "created": brief["created"],
         **({"review": review} if review else {}),
-        "approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner.",
+        **({"approved": appr} if appr else {"approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner."}),
         "slot_example_assumes_approval_on": example_day.isoformat(),
         "posting_order_note": "Grid order is newest top-left: post W50-06 first and W50-01 last so the grid reads 1-6 from the top left.",
         "links_note": "TikTok captions don't make links clickable; the profile link carries the same UTM.",
@@ -129,6 +130,8 @@ def write(approved_on: dt.date | None = None):
 
 if __name__ == "__main__":
     day = None
+    if (HERE / "approval.json").exists():  # the owner's approval fixes the dates
+        day = dt.date.fromisoformat(json.loads((HERE / "approval.json").read_text())["date"])
     if "--approved-on" in sys.argv:
         day = dt.date.fromisoformat(sys.argv[sys.argv.index("--approved-on") + 1])
     write(day)

@@ -1,6 +1,6 @@
 {
   "batch": "2026-W50-starter-grid",
-  "status": "draft",
+  "status": "approved",
   "created": "2026-12-09",
   "review": {
     "received": "2026-12-10",
@@ -26,7 +26,14 @@
       "brand-kit": "Reel cover template: blur the sample rating and label it, like the posts."
     }
   },
-  "approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner.",
+  "approved": {
+    "status": "approved",
+    "date": "2026-12-10",
+    "by": "owner (chat, 2026-12-10)",
+    "owner_words": "Approve, start posting",
+    "approved_version": "Round 2 review page, artifact fd3e25bf-a890-45b9-a352-ef0db93442b5 version 1796905856-fc5b (commit 29142ec): new ACE-Step music on all 19 videos, Reel 3 without phone zoom, blurred Reel cover template, voices Heart (local Reels) and Michael (LinkedIn).",
+    "dates": "Start the day after approval, as planned (owner's round-1 choice): local posts 11-16 December, LinkedIn 15 and 17 December."
+  },
   "slot_example_assumes_approval_on": "2026-12-10",
   "posting_order_note": "Grid order is newest top-left: post W50-06 first and W50-01 last so the grid reads 1-6 from the top left.",
   "links_note": "TikTok captions don't make links clickable; the profile link carries the same UTM.",
