@@ -372,6 +372,72 @@
         "marketing/social/briefs/2026-W50-starter-grid/approval.json",
         "marketing/social/briefs/2026-W50-starter-grid/batch.json"
       ]
+    },
+    {
+      "id": "S-0032",
+      "date": "2026-12-10",
+      "kind": "publish",
+      "platform": "youtube",
+      "status": "scheduled",
+      "summary": "Scheduled the three W50 Reels as YouTube Shorts on the StationByte channel, public at 13:00 Madrid: W50-05 \"Pick a look\" 12 Dec (HvHDVGz-NHk), W50-03 plumber tour 14 Dec (J7piLJhmB_M), W50-01 \"No hidden fees\" 16 Dec (kBMYZ5AnA1c). Not made for kids; AI use Yes. Checked in YouTube Studio's Shorts list.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json",
+        "https://youtube.com/shorts/HvHDVGz-NHk",
+        "https://youtube.com/shorts/J7piLJhmB_M",
+        "https://youtube.com/shorts/kBMYZ5AnA1c"
+      ]
+    },
+    {
+      "id": "S-0033",
+      "date": "2026-12-10",
+      "kind": "publish",
+      "platform": "tiktok",
+      "status": "scheduled",
+      "summary": "Scheduled the three W50 Reels on TikTok (@stationbyte) at 13:00 Madrid: W50-05 12 Dec, W50-03 14 Dec, W50-01 16 Dec, each with its designed cover and TikTok's AI-generated content label. Brand-content disclosure left off (own account, own service); TikTok's automatic content checks prompt declined (account setting, left to the owner). Checked in TikTok Studio's Posts list.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json",
+        "https://www.tiktok.com/@stationbyte/video/7717658867529764118",
+        "https://www.tiktok.com/@stationbyte/video/7717659337799322902",
+        "https://www.tiktok.com/@stationbyte/video/7717659729752804630"
+      ]
+    },
+    {
+      "id": "S-0034",
+      "date": "2026-12-10",
+      "kind": "publish",
+      "platform": "linkedin",
+      "status": "scheduled",
+      "summary": "Scheduled both W50 studio posts on the StationByte LinkedIn page (147100976): W50-07 document post (7-page PDF \"From idea to running software in four stages\") Tue 15 Dec 09:00 and W50-08 Calenspot case video with poster thumbnail Thu 17 Dec 09:00, Madrid time. Checked in the page's scheduled posts list.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json"
+      ]
+    },
+    {
+      "id": "S-0035",
+      "date": "2026-12-10",
+      "kind": "publish",
+      "platform": "instagram",
+      "status": "scheduled",
+      "summary": "W50-02 carousel scheduled on Instagram and Facebook together through Meta Business Suite for 15 Dec 10:00 Madrid; slide order checked in the Instagram preview. Earlier W50-06 and W50-04 attempts came back with slides out of order and were deleted before going out.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json"
+      ]
+    },
+    {
+      "id": "S-0036",
+      "date": "2026-12-10",
+      "kind": "finding",
+      "platform": "instagram",
+      "status": "open",
+      "summary": "Meta Business Suite is refusing video uploads for StationByte (error 1390008, \"We limit how often you can post\"); still refused on the retry at about 14:40, with images still accepted. Not yet scheduled on Instagram and Facebook: W50-06 carousel (due 11 Dec 10:00), W50-05 Reel (12 Dec 13:00), W50-04 carousel (13 Dec 10:00), W50-03 Reel (14 Dec 13:00), W50-01 Reel (16 Dec 13:00). Retry once the limit lifts, uploading carousel slides one at a time from out/2026-W50-starter-grid/upload/; slots that have passed move to the next free day, keeping the grid order.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json"
+      ]
     }
   ]
 }

@@ -1,7 +1,13 @@
 {
   "batch": "2026-W50-starter-grid",
-  "status": "approved",
+  "status": "partly scheduled",
   "created": "2026-12-09",
+  "schedule_note": "Times are Europe/Madrid (CET, +01:00). Every 'scheduled' entry was checked afterwards in the platform's own scheduled list. 'blocked' means not scheduled yet.",
+  "schedule_settings": {
+    "youtube_shorts": "Not made for kids; altered or synthetic content (AI use) Yes",
+    "tiktok": "AI-generated content label on; designed cover uploaded; brand-content disclosure off (own account, own service); automatic content checks prompt declined",
+    "linkedin": "Posted as the StationByte page; no boost"
+  },
   "review": {
     "received": "2026-12-10",
     "outcome": "changes_requested",
@@ -86,7 +92,31 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "youtube_shorts": {
+          "status": "scheduled",
+          "when": "2026-12-16T13:00:00+01:00",
+          "id": "kBMYZ5AnA1c",
+          "url": "https://youtube.com/shorts/kBMYZ5AnA1c"
+        },
+        "tiktok": {
+          "status": "scheduled",
+          "when": "2026-12-16T13:00:00+01:00",
+          "id": "7717659729752804630",
+          "url": "https://www.tiktok.com/@stationbyte/video/7717659729752804630"
+        },
+        "instagram": {
+          "status": "blocked",
+          "when": "2026-12-16T13:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        },
+        "facebook": {
+          "status": "blocked",
+          "when": "2026-12-16T13:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        }
+      }
     },
     {
       "id": "W50-02",
@@ -143,7 +173,19 @@
         "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-4.1080x1350.mp4",
         "marketing/social/out/2026-W50-starter-grid/02-carousel-what-29-includes/slide-5.1080x1350.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "instagram": {
+          "status": "scheduled",
+          "when": "2026-12-15T10:00:00+01:00",
+          "via": "Meta Business Suite planner, slide order checked in the Instagram preview"
+        },
+        "facebook": {
+          "status": "scheduled",
+          "when": "2026-12-15T10:00:00+01:00",
+          "via": "Meta Business Suite planner"
+        }
+      }
     },
     {
       "id": "W50-03",
@@ -193,7 +235,31 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "youtube_shorts": {
+          "status": "scheduled",
+          "when": "2026-12-14T13:00:00+01:00",
+          "id": "J7piLJhmB_M",
+          "url": "https://youtube.com/shorts/J7piLJhmB_M"
+        },
+        "tiktok": {
+          "status": "scheduled",
+          "when": "2026-12-14T13:00:00+01:00",
+          "id": "7717659337799322902",
+          "url": "https://www.tiktok.com/@stationbyte/video/7717659337799322902"
+        },
+        "instagram": {
+          "status": "blocked",
+          "when": "2026-12-14T13:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        },
+        "facebook": {
+          "status": "blocked",
+          "when": "2026-12-14T13:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        }
+      }
     },
     {
       "id": "W50-04",
@@ -250,7 +316,19 @@
         "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-4.1080x1350.mp4",
         "marketing/social/out/2026-W50-starter-grid/04-carousel-how-it-works/slide-5.1080x1350.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "instagram": {
+          "status": "blocked",
+          "when": "2026-12-13T10:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008); first try's slides came back out of order and that post was deleted"
+        },
+        "facebook": {
+          "status": "blocked",
+          "when": "2026-12-13T10:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        }
+      }
     },
     {
       "id": "W50-05",
@@ -300,7 +378,31 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/05-reel-pick-a-look/reel-pick-a-look.1080x1920.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "youtube_shorts": {
+          "status": "scheduled",
+          "when": "2026-12-12T13:00:00+01:00",
+          "id": "HvHDVGz-NHk",
+          "url": "https://youtube.com/shorts/HvHDVGz-NHk"
+        },
+        "tiktok": {
+          "status": "scheduled",
+          "when": "2026-12-12T13:00:00+01:00",
+          "id": "7717658867529764118",
+          "url": "https://www.tiktok.com/@stationbyte/video/7717658867529764118"
+        },
+        "instagram": {
+          "status": "blocked",
+          "when": "2026-12-12T13:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        },
+        "facebook": {
+          "status": "blocked",
+          "when": "2026-12-12T13:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        }
+      }
     },
     {
       "id": "W50-06",
@@ -356,7 +458,19 @@
         "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-4.1080x1350.mp4",
         "marketing/social/out/2026-W50-starter-grid/06-carousel-our-promises/slide-5.1080x1350.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "instagram": {
+          "status": "blocked",
+          "when": "2026-12-11T10:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008); first try's slides came back out of order and that post was deleted"
+        },
+        "facebook": {
+          "status": "blocked",
+          "when": "2026-12-11T10:00:00+01:00",
+          "reason": "Meta video-upload rate limit (error 1390008)"
+        }
+      }
     },
     {
       "id": "W50-07",
@@ -393,7 +507,14 @@
       },
       "notes": "English only (spec D12). Upload the PDF as a document post; the cover MP4 is a preview for the review page (LinkedIn document posts show the PDF itself).",
       "qa": true,
-      "reshare_personal_profile": "How we run a build at StationByte: discover, design, build, operate. A clickable prototype before production code, a release to staging every week, and we stay on after launch. Your accounts and your code are yours from day one. The four stages, page by page, in the document below."
+      "reshare_personal_profile": "How we run a build at StationByte: discover, design, build, operate. A clickable prototype before production code, a release to staging every week, and we stay on after launch. Your accounts and your code are yours from day one. The four stages, page by page, in the document below.",
+      "scheduled": {
+        "linkedin": {
+          "status": "scheduled",
+          "when": "2026-12-15T09:00:00+01:00",
+          "via": "StationByte company page 147100976, document post (7-page PDF)"
+        }
+      }
     },
     {
       "id": "W50-08",
@@ -433,7 +554,14 @@
       "silent_masters": [
         "marketing/social/out/2026-W50-starter-grid/08-linkedin-calenspot-case/calenspot-booking-that-runs-itself.1080x1350.mp4"
       ],
-      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off."
+      "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS, AI narration (Kokoro, phoneme-checked from the audio, see audit.md). Post the .audio.mp4 files; keep the platform's own music off.",
+      "scheduled": {
+        "linkedin": {
+          "status": "scheduled",
+          "when": "2026-12-17T09:00:00+01:00",
+          "via": "StationByte company page 147100976, video with poster thumbnail"
+        }
+      }
     }
   ]
 }

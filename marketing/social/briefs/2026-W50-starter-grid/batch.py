@@ -112,10 +112,19 @@ def write(approved_on: dt.date | None = None):
                               "-14 LUFS" + (", AI narration (Kokoro, phoneme-checked from the audio, see audit.md)" if it["id"] in VOICED else "")
                               + ". Post the .audio.mp4 files; keep the platform's own music off.")
         items.append(entry)
-    review = json.loads((HERE / "review.json").read_text()) if (HERE / "review.json").exists() else None
+    sched = json.loads((HERE / "schedule.json").read_text()) if (HERE / "schedule.json").exists() else None
+    if sched:
+        for entry in items:
+            if entry["id"] in sched["items"]:
+                entry["scheduled"] = sched["items"][entry["id"]]
+    review =json.loads((HERE / "review.json").read_text()) if (HERE / "review.json").exists() else None
     appr = json.loads((HERE / "approval.json").read_text()) if (HERE / "approval.json").exists() else None
     batch = {
-        "batch": brief["batch"], "status": "approved" if appr else "draft", "created": brief["created"],
+        "batch": brief["batch"],
+        "status": ("scheduled" if sched and all(p["status"] == "scheduled" for v in sched["items"].values() for p in v.values())
+                   else "partly scheduled" if sched else "approved" if appr else "draft"),
+        "created": brief["created"],
+        **({"schedule_note": sched["note"], "schedule_settings": sched["settings"]} if sched else {}),
         **({"review": review} if review else {}),
         **({"approved": appr} if appr else {"approval": "Not approved. Nothing is published or scheduled until the owner approves this batch on its review page (spec D7); then status becomes \"approved\" with an \"approved\" object quoting the owner."}),
         "slot_example_assumes_approval_on": example_day.isoformat(),
