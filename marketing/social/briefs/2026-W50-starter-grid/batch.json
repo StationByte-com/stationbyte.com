@@ -461,14 +461,14 @@
       "sound": "Original music made for this post with ACE-Step 1.5 (MIT licence, run locally; happy, energetic, instrumental, checked from the audio), -14 LUFS. Post the .audio.mp4 files; keep the platform's own music off.",
       "scheduled": {
         "instagram": {
-          "status": "blocked",
+          "status": "missed",
           "when": "2026-12-11T10:00:00+01:00",
-          "reason": "Meta video-upload rate limit (error 1390008); first try's slides came back out of order and that post was deleted"
+          "reason": "Meta video-upload rate limit (error 1390008); first try's slides came back out of order and that post was deleted; the 11 Dec 10:00 slot passed unscheduled. Move to the next free day before W50-05 so the grid stays in order"
         },
         "facebook": {
-          "status": "blocked",
+          "status": "missed",
           "when": "2026-12-11T10:00:00+01:00",
-          "reason": "Meta video-upload rate limit (error 1390008)"
+          "reason": "Meta video-upload rate limit (error 1390008); the 11 Dec 10:00 slot passed unscheduled. Move to the next free day before W50-05 so the grid stays in order"
         }
       }
     },

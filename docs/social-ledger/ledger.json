@@ -438,6 +438,17 @@
         "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
         "marketing/social/briefs/2026-W50-starter-grid/batch.json"
       ]
+    },
+    {
+      "id": "S-0037",
+      "date": "2026-12-11",
+      "kind": "finding",
+      "platform": "instagram",
+      "status": "open",
+      "summary": "Retried Meta at 11:40 Madrid on the owner's request: still blocked. The post composer drops a video without any message, and the Reel composer accepts the file but sits at 0%: Meta answers the upload start request and no video data is sent. W50-06 missed its 11 Dec 10:00 slot on Instagram and Facebook. Drafts were discarded and nothing was posted. Still waiting: W50-06, W50-05, W50-04, W50-03 and W50-01 on Instagram and Facebook.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json"
+      ]
     }
   ]
 }
