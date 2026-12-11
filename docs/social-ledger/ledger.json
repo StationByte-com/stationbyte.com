@@ -449,6 +449,19 @@
       "evidence": [
         "marketing/social/briefs/2026-W50-starter-grid/schedule.json"
       ]
+    },
+    {
+      "id": "S-0038",
+      "date": "2026-12-11",
+      "kind": "publish",
+      "platform": "instagram",
+      "status": "scheduled",
+      "summary": "Meta's video limit lifted at the 15:45 retry. Scheduled the rest of W50 on Instagram and Facebook together, Madrid time: W50-06 carousel 12 Dec 10:00 (moved from the missed 11 Dec slot), W50-05 Reel 12 Dec 13:00, W50-04 carousel 13 Dec 10:00, W50-03 Reel 14 Dec 13:00, W50-01 Reel 16 Dec 13:00. Carousel slides uploaded one at a time with the order checked in the Instagram preview; Reels have their designed covers; Facebook captions carry the UTM link, Instagram says 'link in bio'. Meta's copyright check found no issues. All ten entries checked in the Business Suite planner, so every W50 post on every platform is now scheduled.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json",
+        "marketing/social/briefs/2026-W50-starter-grid/batch.json"
+      ],
+      "supersedes": "S-0037"
     }
   ]
 }
