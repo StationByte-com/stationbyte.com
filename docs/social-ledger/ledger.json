@@ -462,6 +462,17 @@
         "marketing/social/briefs/2026-W50-starter-grid/batch.json"
       ],
       "supersedes": "S-0037"
+    },
+    {
+      "id": "S-0039",
+      "date": "2026-12-11",
+      "kind": "change",
+      "platform": "all",
+      "status": "open",
+      "summary": "Owner decision (2026-12-10, confirmed 2026-12-11 \"Yes, remove them\"): no AI labels. Removed the \"AI voice\" line from the scheduled captions, keeping \"Example businesses and data.\" in all three languages, with times unchanged: Facebook and Instagram W50-05, W50-03 and W50-01 (Meta Business Suite edits), the three YouTube Shorts descriptions, and \"Narration: AI voice.\" on LinkedIn W50-08. Checked afterwards on each site. Still open: TikTok does not allow editing scheduled posts, so the three TikTok posts keep the line until they are deleted and scheduled again (waiting for the owner); YouTube's \"AI use\" setting is still Yes on the three Shorts (not changed). The W50 brief and batch.json still hold the original captions.",
+      "evidence": [
+        "marketing/social/briefs/2026-W50-starter-grid/schedule.json"
+      ]
     }
   ]
 }
