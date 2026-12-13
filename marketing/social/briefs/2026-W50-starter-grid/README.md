@@ -18,7 +18,8 @@ needs ffmpeg, ffprobe, tesseract and poppler's pdfinfo/pdftotext):
 Pieces: `build.py reel1 car2 reel3 car4 reel5 car6 li7 li8` (single items), `takes.py [--retake]` (demo
 recordings), `batch.py [--approved-on YYYY-MM-DD]` (captions and slots), `qa.py`.
 
-Renders go to `marketing/social/out/2026-W50-starter-grid/` (gitignored): one folder per item, plus `takes/`
+Renders go to `marketing/social/out/2026-W50-starter-grid/` (gitignored; `out` must be a link to the Kingston SSD,
+`/Volumes/Kingston/Media/Squad/stationbyte/toolkit-out`, see AGENTS.md): one folder per item, plus `takes/`
 (raw recordings), `clips/`, `pages/` (the generated scene HTML) and `manifest.json` (what QA checks).
 
 ## Files

@@ -156,3 +156,9 @@ Loudness -14.1 LUFS, true peak -2.7 dBTP; mono fold-down ripple 0.28 dB, level -
 ## 06-5 · 06-carousel-our-promises/slide-5.1080x1350.mp4 · 0 fail, 0 warn
 Loudness -13.9 LUFS, true peak -1.5 dBTP; mono fold-down ripple 0.31 dB, level -0.49 dB; AAC vs mix -24.2 dB.
 
+## t01 · 01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4 · 0 fail, 0 warn
+Loudness -13.9 LUFS, true peak -1.4 dBTP; mono fold-down ripple 0.53 dB, level -0.71 dB; AAC vs mix -27.9 dB.
+
+## t03 · 03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4 · 0 fail, 0 warn
+Loudness -14.0 LUFS, true peak -1.5 dBTP; mono fold-down ripple 0.23 dB, level -0.33 dB; AAC vs mix -28.1 dB.
+

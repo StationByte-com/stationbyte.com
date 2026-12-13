@@ -1,31 +1,31 @@
 {
   "reel-1": {
-    "take": "music/reel-1.seed-103.wav",
-    "start": 7.904,
+    "take": "music/reel-1.seed-101.wav",
+    "start": 0.736,
     "seconds": 16.5,
     "ok": true,
     "audit": {
-      "file": "reel-1.seed-103.wav",
-      "start": 7.904,
+      "file": "reel-1.seed-101.wav",
+      "start": 0.736,
       "seconds": 16.5,
       "mood": {
-        "happy": 0.959,
-        "calm": 0.004,
-        "sad": 0.031,
-        "dark": 0.003,
-        "aggressive": 0.004
+        "happy": 0.819,
+        "calm": 0.022,
+        "sad": 0.095,
+        "dark": 0.012,
+        "aggressive": 0.051
       },
-      "clap_singing": 0.652,
-      "vocal_db": -46.2,
+      "clap_singing": 0.66,
+      "vocal_db": -44.5,
       "key": "D major",
-      "major_margin": 0.132,
-      "tempo": 122.3,
-      "onsets_per_s": 6.24,
-      "onset_strength": 1.365,
-      "centroid_hz": 2719.0,
-      "dropout_db": 6.5,
-      "peak": 0.794,
-      "score": 3.285,
+      "major_margin": 0.012,
+      "tempo": 125.0,
+      "onsets_per_s": 6.42,
+      "onset_strength": 1.685,
+      "centroid_hz": 3442.0,
+      "dropout_db": 4.0,
+      "peak": 0.737,
+      "score": 3.014,
       "findings": [],
       "ok": true
     },
@@ -41,106 +41,106 @@
     ],
     "candidates": [
       {
-        "take": "music/reel-1.seed-103.wav",
-        "start": 7.904,
+        "take": "music/reel-1.seed-101.wav",
+        "start": 0.736,
         "ok": true,
-        "score": 3.285
-      },
-      {
-        "take": "music/reel-1.seed-104.wav",
-        "start": 7.722666666666667,
-        "ok": true,
-        "score": 3.224
-      },
-      {
-        "take": "music/reel-1.seed-104.wav",
-        "start": 3.8826666666666667,
-        "ok": true,
-        "score": 3.159
-      },
-      {
-        "take": "music/reel-1.seed-104.wav",
-        "start": 5.802666666666667,
-        "ok": true,
-        "score": 3.141
+        "score": 3.014
       },
       {
         "take": "music/reel-1.seed-102.wav",
-        "start": 0.23466666666666666,
+        "start": 0.05333333333333334,
         "ok": true,
-        "score": 3.064
+        "score": 2.932
       },
       {
-        "take": "music/reel-1.seed-103.wav",
-        "start": 5.973333333333334,
-        "ok": false,
-        "score": 3.157
+        "take": "music/reel-1.seed-104.wav",
+        "start": 2.421333333333333,
+        "ok": true,
+        "score": 2.825
+      },
+      {
+        "take": "music/reel-1.seed-104.wav",
+        "start": 0.5013333333333333,
+        "ok": true,
+        "score": 2.807
       },
       {
         "take": "music/reel-1.seed-102.wav",
-        "start": 6.101333333333334,
-        "ok": false,
-        "score": 3.156
+        "start": 9.653333333333334,
+        "ok": true,
+        "score": 2.794
       },
       {
         "take": "music/reel-1.seed-102.wav",
-        "start": 2.1973333333333334,
-        "ok": false,
-        "score": 3.102
+        "start": 1.9733333333333334,
+        "ok": true,
+        "score": 2.768
       },
       {
         "take": "music/reel-1.seed-103.wav",
-        "start": 0.042666666666666665,
+        "start": 6.848,
         "ok": false,
-        "score": 2.925
+        "score": 3.196
       },
       {
         "take": "music/reel-1.seed-101.wav",
-        "start": 6.026666666666666,
+        "start": 4.576,
         "ok": false,
-        "score": 2.885
+        "score": 3.09
       },
       {
         "take": "music/reel-1.seed-101.wav",
-        "start": 2.4106666666666667,
+        "start": 8.416,
         "ok": false,
-        "score": 2.857
+        "score": 3.083
       },
       {
-        "take": "music/reel-1.seed-101.wav",
-        "start": 4.330666666666667,
+        "take": "music/reel-1.seed-103.wav",
+        "start": 2.944,
         "ok": false,
-        "score": 2.855
+        "score": 3.072
+      },
+      {
+        "take": "music/reel-1.seed-103.wav",
+        "start": 0.9813333333333333,
+        "ok": false,
+        "score": 2.89
+      },
+      {
+        "take": "music/reel-1.seed-104.wav",
+        "start": 4.341333333333333,
+        "ok": false,
+        "score": 2.785
       }
     ]
   },
   "reel-3": {
-    "take": "music/reel-3.seed-303.wav",
-    "start": 6.048,
-    "seconds": 24.633,
+    "take": "music/reel-3.seed-302.wav",
+    "start": 4.811,
+    "seconds": 23.266,
     "ok": true,
     "audit": {
-      "file": "reel-3.seed-303.wav",
-      "start": 6.048,
-      "seconds": 24.63,
+      "file": "reel-3.seed-302.wav",
+      "start": 4.810666666666667,
+      "seconds": 23.27,
       "mood": {
-        "happy": 0.88,
-        "calm": 0.019,
-        "sad": 0.075,
+        "happy": 0.904,
+        "calm": 0.008,
+        "sad": 0.064,
         "dark": 0.008,
-        "aggressive": 0.018
+        "aggressive": 0.015
       },
-      "clap_singing": 0.58,
-      "vocal_db": -39.5,
-      "key": "C major",
-      "major_margin": 0.091,
+      "clap_singing": 0.541,
+      "vocal_db": -50.9,
+      "key": "D major",
+      "major_margin": 0.061,
       "tempo": 119.7,
-      "onsets_per_s": 5.48,
-      "onset_strength": 1.7,
-      "centroid_hz": 1628.0,
-      "dropout_db": 10.2,
-      "peak": 0.654,
-      "score": 3.103,
+      "onsets_per_s": 5.97,
+      "onset_strength": 1.65,
+      "centroid_hz": 2473.0,
+      "dropout_db": 2.6,
+      "peak": 0.626,
+      "score": 3.165,
       "findings": [],
       "ok": true
     },
@@ -151,81 +151,81 @@
       {
         "video": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
         "offset": 0.0,
-        "seconds": 24.633
+        "seconds": 23.266
       }
     ],
     "candidates": [
       {
-        "take": "music/reel-3.seed-303.wav",
-        "start": 6.048,
+        "take": "music/reel-3.seed-302.wav",
+        "start": 4.810666666666667,
         "ok": true,
-        "score": 3.103
+        "score": 3.165
       },
       {
-        "take": "music/reel-3.seed-303.wav",
-        "start": 4.042666666666666,
+        "take": "music/reel-3.seed-302.wav",
+        "start": 2.8053333333333335,
         "ok": true,
-        "score": 3.024
-      },
-      {
-        "take": "music/reel-3.seed-303.wav",
-        "start": 2.048,
-        "ok": false,
-        "score": 3.084
-      },
-      {
-        "take": "music/reel-3.seed-302.wav",
-        "start": 4.224,
-        "ok": false,
-        "score": 3.052
-      },
-      {
-        "take": "music/reel-3.seed-302.wav",
-        "start": 0.224,
-        "ok": false,
-        "score": 3.042
-      },
-      {
-        "take": "music/reel-3.seed-304.wav",
-        "start": 2.784,
-        "ok": false,
-        "score": 3.037
-      },
-      {
-        "take": "music/reel-3.seed-301.wav",
-        "start": 2.2933333333333334,
-        "ok": false,
-        "score": 3.03
-      },
-      {
-        "take": "music/reel-3.seed-304.wav",
-        "start": 4.8,
-        "ok": false,
-        "score": 3.029
-      },
-      {
-        "take": "music/reel-3.seed-302.wav",
-        "start": 2.2293333333333334,
-        "ok": false,
-        "score": 3.024
-      },
-      {
-        "take": "music/reel-3.seed-301.wav",
-        "start": 4.298666666666667,
-        "ok": false,
-        "score": 3.016
+        "score": 3.162
       },
       {
         "take": "music/reel-3.seed-304.wav",
         "start": 0.7786666666666666,
-        "ok": false,
-        "score": 2.998
+        "ok": true,
+        "score": 3.16
+      },
+      {
+        "take": "music/reel-3.seed-304.wav",
+        "start": 4.789333333333333,
+        "ok": true,
+        "score": 3.158
+      },
+      {
+        "take": "music/reel-3.seed-304.wav",
+        "start": 2.784,
+        "ok": true,
+        "score": 3.148
+      },
+      {
+        "take": "music/reel-3.seed-302.wav",
+        "start": 0.8,
+        "ok": true,
+        "score": 3.123
       },
       {
         "take": "music/reel-3.seed-301.wav",
-        "start": 0.24533333333333332,
+        "start": 8.053333333333333,
         "ok": false,
-        "score": 2.983
+        "score": 3.141
+      },
+      {
+        "take": "music/reel-3.seed-301.wav",
+        "start": 4.053333333333334,
+        "ok": false,
+        "score": 3.095
+      },
+      {
+        "take": "music/reel-3.seed-301.wav",
+        "start": 0.05333333333333334,
+        "ok": false,
+        "score": 3.056
+      },
+      {
+        "take": "music/reel-3.seed-303.wav",
+        "start": 6.474666666666667,
+        "ok": false,
+        "score": 2.505
+      },
+      {
+        "take": "music/reel-3.seed-303.wav",
+        "start": 8.469333333333333,
+        "ok": false,
+        "score": 2.501
+      },
+      {
+        "take": "music/reel-3.seed-303.wav",
+        "start": 4.48,
+        "ok": false,
+        "score": 2.355
       }
     ]
   },

@@ -777,5 +777,49 @@
       "true_peak": -1.5
     },
     "ok": true
+  },
+  "t01": {
+    "video": "01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4",
+    "total": 16.5,
+    "mood": "upbeat",
+    "voice": null,
+    "lines": [],
+    "music": {
+      "track": "reel-1",
+      "take": "music/reel-1.seed-101.wav",
+      "start": 0.736,
+      "seconds": 16.5,
+      "last": true,
+      "first": true,
+      "ok": true
+    },
+    "out": "01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.tiktok.mp4",
+    "loudness": {
+      "lufs": -13.9,
+      "true_peak": -1.4
+    },
+    "ok": true
+  },
+  "t03": {
+    "video": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
+    "total": 23.266,
+    "mood": "upbeat",
+    "voice": null,
+    "lines": [],
+    "music": {
+      "track": "reel-3",
+      "take": "music/reel-3.seed-302.wav",
+      "start": 4.811,
+      "seconds": 23.266,
+      "last": true,
+      "first": true,
+      "ok": true
+    },
+    "out": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.tiktok.mp4",
+    "loudness": {
+      "lufs": -14.0,
+      "true_peak": -1.5
+    },
+    "ok": true
   }
 }

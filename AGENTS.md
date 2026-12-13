@@ -29,6 +29,11 @@ StationByte's profiles (`stationbyte` on Instagram, Facebook, LinkedIn, YouTube,
 - LinkedIn is its own track (spec D12): the software studio for founders and growing teams, English only, never
   the `/websites` offer.
 - Claims only from `src/content/` and the live site; no invented clients, reviews or numbers.
+- Media lives on the Kingston SSD (owner rule, 2026-12-13): `marketing/social/out` is a link to
+  `/Volumes/Kingston/Media/Squad/stationbyte/toolkit-out`, and posted files are kept in
+  `/Volumes/Kingston/Media/Squad/stationbyte/<run>/`. Never render or keep media, takes, music or voice on the
+  Mac's own disk. If `/Volumes/Kingston` is not connected, stop and ask the owner to connect it. Never run
+  `git worktree remove --force` on a worktree that holds renders: it deletes gitignored files.
 - The Chrome profile signed in as contact@stationbyte.com also runs Calenspot's accounts: confirm the acting profile
   is `@stationbyte`/StationByte before any change, and never touch `@calenspot` from StationByte work.
 - Owner-only actions (creating accounts, passwords, phone or ID verification, app-only settings): open the exact

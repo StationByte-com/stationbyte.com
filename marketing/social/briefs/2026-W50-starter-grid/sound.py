@@ -65,6 +65,13 @@ ITEMS = {
                      (16.8, "StationByte designed it, built it and runs it.", (16.5, 20.0))]},  # brand first: Michael
                      # faded the final t of a line-ending "StationByte." ("Station Bye"); site: "We designed, built, and run it"
 }
+# TikTok cuts (owner, 2026-12-13): the same Reels with their original music and tap clicks, no AI narration, so
+# nothing in them needs TikTok's AI label (squad gate 3: no AI labels, so no post that would need one). The burned-in
+# text carries every line. Written as <master>.tiktok.mp4.
+for key in ("01", "03"):
+    ITEMS["t" + key] = {**{k: v for k, v in ITEMS[key].items() if k not in ("voice", "lines")}, "lines": [],
+                        "suffix": ".tiktok.mp4"}
+
 for car in ("02-carousel-what-29-includes", "04-carousel-how-it-works", "06-carousel-our-promises"):
     for i in range(1, 6):
         ITEMS[f"{car[:2]}-{i}"] = {"video": f"{car}/slide-{i}.1080x1350.mp4", "mood": "calm", "lines": []}
@@ -162,7 +169,7 @@ def build(key: str, spec: dict) -> tuple[dict, dict]:
                                lines=[(l["at"], l["end"]) for l in rep["lines"]], vmr=spec.get("vmr", VMR), swell=SWELL,
                                stem_out=ducked)
     ducked = ducked if vo else None
-    out = video.with_name(video.name.replace(".mp4", ".audio.mp4"))
+    out = video.with_name(video.name.replace(".mp4", spec.get("suffix", ".audio.mp4")))
     sound.mux(video, mixed, out)
     rep["out"] = str(out.relative_to(OUT))
     rep["loudness"] = sound.loudness(out)

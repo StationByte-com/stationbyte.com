@@ -8949,5 +8949,53 @@
     },
     "fails": 0,
     "warns": 0
+  },
+  "t01": {
+    "video": "01-reel-no-hidden-fees/reel-no-hidden-fees.1080x1920.mp4",
+    "lines": [],
+    "mix": {
+      "loudness": {
+        "lufs": -13.9,
+        "true_peak": -1.4
+      },
+      "mono": {
+        "corr": 0.95,
+        "comb_db": 0.53,
+        "level_db": -0.71
+      },
+      "aac_residual_db": -27.9,
+      "durations": {
+        "video": 16.5,
+        "audio": 16.5
+      },
+      "lines": [],
+      "findings": []
+    },
+    "fails": 0,
+    "warns": 0
+  },
+  "t03": {
+    "video": "03-reel-plumber-tour/reel-plumber-tour.1080x1920.mp4",
+    "lines": [],
+    "mix": {
+      "loudness": {
+        "lufs": -14.0,
+        "true_peak": -1.5
+      },
+      "mono": {
+        "corr": 0.965,
+        "comb_db": 0.23,
+        "level_db": -0.33
+      },
+      "aac_residual_db": -28.1,
+      "durations": {
+        "video": 23.2,
+        "audio": 23.266021
+      },
+      "lines": [],
+      "findings": []
+    },
+    "fails": 0,
+    "warns": 0
   }
 }
